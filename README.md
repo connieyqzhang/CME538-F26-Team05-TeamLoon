@@ -75,12 +75,12 @@ data/                       processed data read by the notebooks
   stop_infrastructure_priority.csv   stop ranking output
 deliverables/               proposal, progress report, final report and presentation
 notebooks/
-  TTC Bus Delay Creation.ipynb   clean, label and geocode weather delays
-  rain gauges/                   hourly rain per gauge and the precipitation map
-  WeatherData.ipynb              hourly temperature and daily snow from ECCC
+  TTC Bus Delay Creation.ipynb   Part 1: clean and geocode all 2014-2024 delays; Part 2: weather delays 2015-2026
+  WeatherData.ipynb              hourly rain per gauge, hourly temperature and daily snow
+  rain gauges/                   interactive precipitation map
   Delay Modelling v2.ipynb       features, when/where models, baselines
   Weather Delay Insights.ipynb   exploratory analysis and stop infrastructure priority
-  Bus Delay/                     pre-2025 delay cleaning and EDA
+  Bus Delay/                     early EDA of all pre-2025 delays
 index.html                  interactive precipitation map (GitHub Pages)
 ```
 
@@ -92,7 +92,7 @@ index.html                  interactive precipitation map (GitHub Pages)
 pip install -r notebooks/requirements.txt
 ```
 
-Run the notebooks from the repository root (or from `notebooks/`) in this order: TTC Bus Delay Creation, rain gauges, WeatherData, Delay Modelling v2, Weather Delay Insights. The processed files in `data/` let the last two run without repeating the downloads.
+Run the notebooks from the repository root (or from `notebooks/`) in this order: TTC Bus Delay Creation, WeatherData, Delay Modelling v2, Weather Delay Insights. The processed files in `data/` let the last two run without repeating the downloads.
 
 ---
 

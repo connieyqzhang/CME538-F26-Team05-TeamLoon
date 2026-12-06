@@ -7,3 +7,10 @@ seaborn
 requests
 gtfs-realtime-bindings
 protobuf
+scipy
+nltk
+openpyxl
+folium
+branca
+ipywidgets
+shapely

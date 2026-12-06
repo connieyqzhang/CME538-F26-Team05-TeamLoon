@@ -100,16 +100,7 @@ Run the notebooks from the repository root (or from `notebooks/`) in this order:
 - The risk score ranks hours well but is not a calibrated probability.
 - Temperature and snow come from single stations; freezing rain and road conditions are not included.
 - Delay length could not be predicted.
-
----
-
-## Future Work
-
-- Recalibrate the risk score as more TTC-coded seasons become available.
-- Add freezing rain, road condition and snow-clearing data.
-- Site checks of the top stop locations.
-- Extend to streetcars and the subway, and to climate projections.
-
+  
 ---
 
 ## References

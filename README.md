@@ -77,10 +77,8 @@ deliverables/               proposal, progress report, final report and presenta
 notebooks/
   TTC Bus Delay Creation.ipynb   Part 1: clean and geocode all 2014-2024 delays; Part 2: weather delays 2015-2026
   WeatherData.ipynb              hourly rain per gauge, hourly temperature and daily snow
-  rain gauges/                   interactive precipitation map
   Delay Modelling v2.ipynb       features, when/where models, baselines
   Weather Delay Insights.ipynb   exploratory analysis and stop infrastructure priority
-  Bus Delay/                     early EDA of all pre-2025 delays
 index.html                  interactive precipitation map (GitHub Pages)
 ```
 

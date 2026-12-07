@@ -18,14 +18,27 @@
     "rider": 0.5,
     "ttc_staff": 0.7
   },
-  "daily_calibration": {
-    "intercept": -2.284763482839794,
-    "slope": 1.2378412914929124,
-    "formula": "chance = 1 / (1 + exp(-(intercept + slope * logit(highest hourly risk of the day))))"
+  "risk_levels": {
+    "Low": "highest hourly risk of the day below 0.5",
+    "Medium": "0.5 to below 0.7 (rider alert)",
+    "High": "0.7 or more (rider and TTC staff alert)"
   },
-  "hourly_calibration": {
-    "intercept": -3.2083500897461787,
-    "slope": 1.0806825905117516
+  "level_results_on_test": {
+    "Low": {
+      "days": 342,
+      "share_with_delay": 0.01,
+      "share_of_all_delay_days": 0.09
+    },
+    "Medium": {
+      "days": 29,
+      "share_with_delay": 0.38,
+      "share_of_all_delay_days": 0.19
+    },
+    "High": {
+      "days": 60,
+      "share_with_delay": 0.7,
+      "share_of_all_delay_days": 0.72
+    }
   },
   "trained_on": "hours before 2025-07-01",
   "sklearn_version": "1.9.0",

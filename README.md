@@ -41,10 +41,10 @@ The final report and presentation are in [`deliverables/final-report/`](delivera
 ## Research question
 **Given the weather of the past hours and days, will a weather-related TTC bus delay start in the coming hour? And which stops fail most often in storms?**
 
-- **Target:** a weather-related bus delay starting anywhere in the city in a given hour (yes / no). The model output is a risk score from 0 to 1.
+- **Target:** a weather-related bus delay starting anywhere in the city in a given hour (yes / no). The model output is a risk score from 0 to 1, shown to users as a **Low / Medium / High** risk level for the day.
 - **Users:**
-  - **Riders** check the risk before travelling and leave extra time (alert threshold 0.5).
-  - **TTC operations staff** use it to stage crews and spare buses before a storm (alert threshold 0.7, fewer false alarms).
+  - **Riders** check the risk level before travelling and leave extra time on Medium or High days (threshold 0.5).
+  - **TTC operations staff** stage crews and spare buses on High days (threshold 0.7, fewer false alarms).
   - **TTC and City infrastructure planners** use the stop ranking to decide where to check road grade, drainage and snow clearing first.
 
 ---
@@ -68,6 +68,14 @@ All results are on **July 2025 to September 2026**, a period the model never saw
 | Rule: 1+ cm snow or 10+ mm rain | 53% | 46% | 36 |
 | **Model, rider threshold (0.5)** | **91%** | **60%** | 36 |
 | **Model, TTC staff threshold (0.7)** | **72%** | **70%** | 18 |
+
+**Risk levels** (a day's level comes from its highest hourly risk):
+
+| Level | Risk score | Test days | Share of those days with a weather delay | Share of all delay days |
+|---|---|---|---|---|
+| Low | below 0.5 | 342 | 1% | 9% |
+| Medium | 0.5 to 0.7 | 29 | 38% | 19% |
+| High | 0.7 or more | 60 | 70% | 72% |
 
 **What we learned**
 - **Snow on the ground is the main trigger.** It is the model's strongest input; every day with 5+ cm of snow had weather delays, and dry days with old snow cover still had delays about a quarter of the time.
@@ -95,12 +103,12 @@ notebooks/
                                    Part 2: label and place the weather delays, 2015-2026
   WeatherData.ipynb                rain gauges (hourly), ECCC temperature, daily snow, present weather
   Delay Modelling v2.ipynb         features, when and where models, baselines, confidence intervals,
-                                   error analysis, thresholds, calibration; saves the model
+                                   error analysis, thresholds, risk levels; saves the model
   Weather Delay Insights.ipynb     exploratory analysis and stop infrastructure priority
   Cleaned_up_model_20261205.ipynb  earlier version of the model (kept for reference)
 data/                              processed data read by the notebooks
 models/
-  delay_model.joblib               trained hourly model, its 13 inputs, thresholds and calibration
+  delay_model.joblib               trained hourly model, its 13 inputs, thresholds and risk levels
   model_info.json                  the same information in readable form
 deliverables/
   deliverable-1/                   proposal and architecture diagram
@@ -194,7 +202,7 @@ All four notebooks were rerun from top to bottom on 6 December 2026. Steps 1 and
   Weekday, month, season, yesterday's rain and the 1 and 3 hour rain totals were removed because they did not change the cross-validation score; the freezing rain flag was added because it raised it (0.887 to 0.890).
 - **Evaluation:** ROC-AUC, PR-AUC, daily alerts caught and real; baselines (never alert, two weather rules); bootstrap confidence intervals; error analysis of missed days and false alarms.
 - **Thresholds:** rider 0.5 and TTC staff 0.7, set in advance. As a check, thresholds were chosen on July–December 2025 and scored on January–September 2026: the rider choice (0.55) performed the same as 0.5.
-- **Calibration:** a logistic (Platt) fit on July–December 2025 turns the risk into a daily chance of a weather delay (Brier score 0.094 → 0.074 on 2026). It underestimates winter days, so treat it as approximate.
+- **Risk levels instead of a percentage:** a logistic (Platt) calibration fitted on July–December 2025 was tested for turning the risk into a chance of a delay. It ran too low on 2026 days (days given about 18% had a delay 39% of the time), because validation had 8% delay days and 2026 had 17%. The ranking is reliable, so results are shown as Low (below 0.5), Medium (0.5 to 0.7) and High (0.7 or more).
 
 ### Where model (location within a storm)
 500 m cells (2,558) on each storm day, ranked within the day by past delays nearby, bus stops, local rain compared with the city and gauge distance. Compared with ranking by past delays and by bus stops.
@@ -207,7 +215,6 @@ Storm days (distinct days with a weather delay) at each location divided by the 
 ## Using the saved model
 ```python
 import joblib
-import numpy as np
 
 bundle = joblib.load("models/delay_model.joblib")
 model, features = bundle["model"], bundle["features"]
@@ -217,10 +224,9 @@ risk = model.predict_proba(x[features])[:, 1]          # ranking score, 0 to 1
 alert_rider = risk >= bundle["thresholds"]["rider"]     # 0.5
 alert_staff = risk >= bundle["thresholds"]["ttc_staff"] # 0.7
 
-# approximate chance of a weather delay today, from the day's highest hourly risk
-c = bundle["daily_calibration"]
-p = np.clip(risk.max(), 1e-4, 1 - 1e-4)
-chance_today = 1 / (1 + np.exp(-(c["intercept"] + c["slope"] * np.log(p / (1 - p)))))
+# risk level for the day, from the day's highest hourly risk
+day_risk = risk.max()
+level = "High" if day_risk >= 0.7 else "Medium" if day_risk >= 0.5 else "Low"
 ```
 **Inputs for live use:** rain windows end the hour before; `snow_on_ground` is the morning reading; `era_2025` is 1; `icing_6H` is 1 if freezing rain, freezing drizzle or ice pellets were reported or forecast in the past 6 hours. For a live feed, Open-Meteo weather codes 56–57 (freezing drizzle), 66–67 (freezing rain) and 77/79 (snow grains / ice pellets) can stand in for the ECCC reports. The file was saved with scikit-learn 1.9.0; load it with the same version.
 
@@ -228,7 +234,7 @@ chance_today = 1 / (1 + np.exp(-(c["intercept"] + c["slope"] * np.log(p / (1 - p
 
 ## Limitations
 - Before 2025, weather delays are matched from TTC posts, so older counts are incomplete, and the share of delay hours rose from 0.7% (training) to 2.4% (test).
-- The raw risk score ranks hours well but is not a probability; the calibrated chance is approximate.
+- The risk score ranks hours well but is not a probability, which is why it is shown as a risk level.
 - The model is weakest on short summer downpours that citywide rain totals understate.
 - Temperature comes from Toronto City, and snow and freezing rain from Pearson, so differences across the city are not captured.
 - Results use the weather that actually happened; on forecasts the model will do somewhat worse.

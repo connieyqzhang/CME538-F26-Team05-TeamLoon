@@ -6,104 +6,104 @@ rank,location_id,location,lat,lon,routes,routes_serving,weekday_trips,storm_days
 5,125,Dufferin St at Holmesdale Rd,43.68817,-79.44719,4,"29, 161, 329, 929",1940,0.825,"29, 929",16,23,17,2026-01-26,242.0,Weather Related,0.0,4.0,2.587,False
 6,202,Eastdale Ave at Goodwood Park Cres North Side,43.69459,-79.30271,3,"62, 87, 404",1636,0.733,"62, 64, 87",12,13,8,2026-02-03,600.0,Weather Related,0.077,4.0,2.352,False
 7,473,Yonge St at Eglinton Ave East (Eglinton Station),43.70589,-79.39854,9,"13, 34, 61, 74, 97, 103, 320, 334, 354",2358,1.103,"32, 34, 52, 54, 56, 63, 68, 82, 97, 103, 903, 929",26,35,24,2026-09-03,1267.0,Weather Related,0.0,2.889,2.343,True
-8,278,Wineva Ave at Queen St East,43.671,-79.29582,1,64,306,1.961,64,6,8,5,2026-02-18,749.0,Weather Related,0.0,6.0,2.028,False
-9,655,Cummer Ave at Snowcrest Ave (West),43.79388,-79.38706,1,42,191,3.141,42,6,8,2,2026-01-06,1068.0,General Delay,0.25,6.0,2.028,False
+8,655,Cummer Ave at Snowcrest Ave (West),43.79388,-79.38706,1,42,191,3.141,42,6,8,2,2026-01-06,1068.0,General Delay,0.25,6.0,2.028,False
+9,278,Wineva Ave at Queen St East,43.671,-79.29582,1,64,306,1.961,64,6,8,5,2026-02-18,749.0,Weather Related,0.0,6.0,2.028,False
 10,100,Leslie St at McNicoll Ave,43.80127,-79.37066,2,"42, 151",308,2.597,"42, 51",8,8,5,2026-03-13,968.0,Weather Related,0.125,4.0,2.022,False
 11,57,Davenport Rd at Dufferin St,43.67303,-79.44104,4,"29, 127, 329, 929",652,1.84,"29, 168, 929",12,20,10,2026-02-22,873.0,Weather Related,0.25,3.0,2.016,False
 12,111,Duncan Mill Rd at Don Mills Rd,43.76201,-79.34682,4,"25, 122, 325, 925",984,1.118,"25, 122, 925",11,12,10,2026-02-18,346.0,Weather Related,0.167,2.75,1.873,False
-13,54,Main Street Station at Bus Bay 2,43.68879,-79.30182,8,"20, 23, 62, 64, 87, 113, 135, 300",1600,1.125,"20, 64, 87",18,19,4,2025-02-19,1228.0,Utilized Off Route,0.105,2.25,1.828,True
+13,54,Main Street Station at Bus Bay 2,43.68879,-79.30182,8,"20, 23, 62, 64, 87, 113, 135, 300",1600,1.125,"20, 64, 87",18,19,4,2025-02-19,1228.0,Mechanical,0.105,2.25,1.828,True
 14,482,York Mills Station at Bus Bay 2,43.74472,-79.40631,12,"78, 95, 96, 97, 115, 122, 165, 320, 395, 396, 995, 996",3091,0.809,"78, 95, 96, 97, 115, 122, 165, 995, 996",25,38,13,2026-02-18,2642.0,Weather Related,0.158,2.083,1.807,True
-15,82,McCowan Rd at Martindale Rd,43.73312,-79.2358,1,9,246,2.033,9,5,6,5,2026-01-15,125.0,Weather Related,0.0,5.0,1.778,False
-16,600,Bayview Ave at Nesbitt Dr,43.69411,-79.36631,1,28,88,5.682,"14, 28",5,5,1,2025-04-08,437.0,Diversion,0.8,5.0,1.778,False
+15,600,Bayview Ave at Nesbitt Dr,43.69411,-79.36631,1,28,88,5.682,"14, 28",5,5,1,2025-04-08,437.0,Diversion,0.8,5.0,1.778,False
+16,82,McCowan Rd at Martindale Rd,43.73312,-79.2358,1,9,246,2.033,9,5,6,5,2026-01-15,125.0,Weather Related,0.0,5.0,1.778,False
 17,205,York Mills Rd at Old Yonge St,43.74482,-79.39949,5,"78, 95, 115, 122, 395",1711,0.701,"78, 95, 115, 122, 995",12,21,3,2026-01-15,1823.0,Diversion,0.429,2.4,1.764,False
 18,4,Bathurst Station at Bus Bay 3,43.66626,-79.41131,3,"7, 300, 307",479,1.67,"7, 300",8,8,4,2026-01-27,167.0,Weather Related,0.125,2.667,1.685,True
 19,96,Davisville Station at Bus Bay 3,43.69771,-79.39696,5,"11, 14, 28, 97, 320",1358,0.81,"11, 14, 97",11,12,5,2026-01-25,1205.0,Weather Related,0.083,2.2,1.639,True
-20,47,Glencairn Ave at Caledonia Rd East Side,43.70432,-79.46425,2,"14, 18",316,1.899,"14, 29",6,7,4,2026-01-25,117.0,Weather Related,0.286,3.0,1.622,False
-21,166,Finch Ave West at Chesswood Dr West Side,43.76647,-79.47736,2,"36, 336",419,1.432,"36, 336, 939",6,6,3,2026-09-03,754.0,Diversion,0.5,3.0,1.622,False
+20,166,Finch Ave West at Chesswood Dr West Side,43.76647,-79.47736,2,"36, 336",419,1.432,"36, 336, 939",6,6,3,2026-09-03,754.0,Diversion,0.5,3.0,1.622,False
+21,47,Glencairn Ave at Caledonia Rd East Side,43.70432,-79.46425,2,"14, 18",316,1.899,"14, 29",6,7,4,2026-01-25,117.0,Weather Related,0.286,3.0,1.622,False
 22,63,Dufferin St at Dupont St,43.66909,-79.43856,4,"26, 29, 329, 929",1057,0.851,"29, 329, 929",9,10,9,2026-04-07,109.0,Weather Related,0.1,2.25,1.587,False
 23,95,Wilson Station at Lower Bus Bay 2,43.73448,-79.45136,14,"29, 96, 101, 104, 118, 119, 120, 160, 165, 184, 329, 396, 929, 996",2444,0.982,"7, 29, 63, 78, 89, 96, 101, 118, 119, 120, 165, 929, 996",24,32,14,2026-09-02,431.0,Weather Related,0.062,1.714,1.536,True
-24,544,Underwood Ave at Varsity Rd,43.66046,-79.49504,1,55,144,2.778,55,4,4,1,2026-09-02,247.0,General Delay,0.25,4.0,1.528,False
-25,50,Caledonia Rd at Summit Ave,43.68655,-79.45949,1,47,362,1.105,47,4,4,3,2026-01-15,655.0,Weather Related,0.25,4.0,1.528,False
+24,50,Caledonia Rd at Summit Ave,43.68655,-79.45949,1,47,362,1.105,47,4,4,3,2026-01-15,655.0,Weather Related,0.25,4.0,1.528,False
+25,544,Underwood Ave at Varsity Rd,43.66046,-79.49504,1,55,144,2.778,55,4,4,1,2026-09-02,247.0,General Delay,0.25,4.0,1.528,False
 26,97,Hospital Rd at Wellness Way East Side - Sunnybrook Main Entr,43.72167,-79.37702,3,"11, 52, 352",1254,0.558,11,7,9,6,2026-03-13,326.0,Weather Related,0.111,2.333,1.518,False
-27,573,Humberwood Blvd at Topbank Dr,43.73043,-79.61976,4,"37, 336, 906, 996",671,1.192,"36, 37, 906",8,11,11,2026-01-17,601.0,Weather Related,0.0,2.0,1.444,False
-28,59,Davenport Rd at Ossington Ave,43.67456,-79.43193,4,"63, 127, 161, 363",1311,0.61,"7, 29, 63, 161",8,12,3,2026-01-25,591.0,General Delay,0.25,2.0,1.444,False
-29,46,Eglinton Ave West at Caledonia Rd,43.69241,-79.46191,4,"18, 34, 47, 334",1131,0.707,"32, 47",8,10,5,2026-01-15,1380.0,Weather Related,0.3,2.0,1.444,False
+27,59,Davenport Rd at Ossington Ave,43.67456,-79.43193,4,"63, 127, 161, 363",1311,0.61,"7, 29, 63, 161",8,12,3,2026-01-25,591.0,General Delay,0.25,2.0,1.444,False
+28,46,Eglinton Ave West at Caledonia Rd,43.69241,-79.46191,4,"18, 34, 47, 334",1131,0.707,"32, 47",8,10,5,2026-01-15,1380.0,Weather Related,0.3,2.0,1.444,False
+29,573,Humberwood Blvd at Topbank Dr,43.73043,-79.61976,4,"37, 336, 906, 996",671,1.192,"36, 37, 906",8,11,11,2026-01-17,601.0,Weather Related,0.0,2.0,1.444,False
 30,195,Rexleigh Dr at Ferris Rd North Side,43.70439,-79.30561,2,"8, 23",938,0.533,23,5,6,4,2026-02-18,435.0,Weather Related,0.167,2.5,1.422,False
 31,523,Starspray Loop at Lawrence Ave East,43.78863,-79.12311,3,"54, 354, 954",281,2.135,"54, 954",6,8,6,2025-02-19,920.0,Weather Related,0.125,2.0,1.352,False
 32,12,Chaplin Cres at Eglinton Ave West,43.70217,-79.42019,6,"7, 14, 33, 34, 307, 334",1444,0.693,"14, 32, 33, 34",10,13,7,2026-03-15,1152.0,Weather Related,0.231,1.667,1.346,False
 33,399,Sheppard Ave East at Meadowvale Rd,43.80872,-79.17077,6,"85, 86, 385, 386, 985, 986",1163,0.86,"68, 85, 86, 985, 986",10,14,9,2026-02-18,523.0,Weather Related,0.0,1.667,1.346,False
 34,606,Broadview Station at Bus Bay 3,43.67695,-79.35828,7,"8, 25, 62, 87, 300, 322, 925",989,1.112,"8, 25, 64, 87, 100, 925",11,13,4,2025-04-08,85.0,Utilized Off Route,0.0,1.571,1.311,True
-35,212,Chaplin Cres at Warren Rd,43.70098,-79.41251,1,14,174,1.724,14,3,3,1,2025-02-27,342.0,General Delay,0.0,3.0,1.278,False
-36,369,Ranee Ave at Varna Dr West Side,43.72379,-79.44805,1,109,172,1.744,"47, 109",3,4,3,2025-04-08,64.0,Weather Related,0.0,3.0,1.278,False
-37,266,St Dennis Dr at Linkwood Lane,43.71965,-79.32787,1,100,339,0.885,"34, 100",3,3,1,2025-02-13,425.0,Diversion,0.333,3.0,1.278,False
-38,268,Avenue Rd at Roselawn Ave,43.70961,-79.4108,1,61,393,0.763,"32, 61",3,4,4,2026-09-02,52.0,Weather Related,0.0,3.0,1.278,False
+35,268,Avenue Rd at Roselawn Ave,43.70961,-79.4108,1,61,393,0.763,"32, 61",3,4,4,2026-09-02,52.0,Weather Related,0.0,3.0,1.278,False
+36,212,Chaplin Cres at Warren Rd,43.70098,-79.41251,1,14,174,1.724,14,3,3,1,2025-02-27,342.0,General Delay,0.0,3.0,1.278,False
+37,218,Dundas St West at Old Dundas St West Side,43.66182,-79.50739,1,40,100,3.0,"26, 55",3,3,0,2023-03-03,958.0,Diversion,0.667,3.0,1.278,False
+38,369,Ranee Ave at Varna Dr West Side,43.72379,-79.44805,1,109,172,1.744,"47, 109",3,4,3,2025-04-08,64.0,Weather Related,0.0,3.0,1.278,False
 39,405,Spadina Rd at Davenport Rd,43.67698,-79.4079,1,127,100,3.0,127,3,3,2,2026-01-15,82.0,Weather Related,0.0,3.0,1.278,False
-40,434,Tournament Dr at Upper Highland Cres West Side,43.75079,-79.40038,1,78,194,1.546,78,3,4,1,2026-03-13,21.0,General Delay,0.0,3.0,1.278,False
-41,562,St Clair Ave West at Caledonia Rd,43.67544,-79.45469,1,47,362,0.829,47,3,5,0,2024-03-22,30.0,General Delay,0.2,3.0,1.278,False
-42,218,Dundas St West at Old Dundas St West Side,43.66182,-79.50739,1,40,100,3.0,"26, 55",3,3,0,2023-03-03,958.0,Diversion,0.667,3.0,1.278,False
-43,347,Progress Ave at Roadway to Centennial College,43.78352,-79.23168,2,"102, 134",274,1.46,"902, 903, 904",4,6,6,2026-02-18,786.0,Weather Related,0.0,2.0,1.222,False
+40,562,St Clair Ave West at Caledonia Rd,43.67544,-79.45469,1,47,362,0.829,47,3,5,0,2024-03-22,30.0,General Delay,0.2,3.0,1.278,False
+41,266,St Dennis Dr at Linkwood Lane,43.71965,-79.32787,1,100,339,0.885,"34, 100",3,3,1,2025-02-13,425.0,Diversion,0.333,3.0,1.278,False
+42,434,Tournament Dr at Upper Highland Cres West Side,43.75079,-79.40038,1,78,194,1.546,78,3,4,1,2026-03-13,21.0,General Delay,0.0,3.0,1.278,False
+43,213,Cliff St at Cordella Ave,43.6795,-79.48352,2,"161, 171",254,1.575,161,4,4,1,2025-04-02,623.0,General Delay,0.25,2.0,1.222,False
 44,170,Finch Ave West at Sentinel Rd,43.76103,-79.49999,2,"106, 336",251,1.594,"36, 106",4,6,4,2025-04-08,298.0,Weather Related,0.167,2.0,1.222,False
 45,183,Humberline Loop at Albion Rd,43.74715,-79.62252,2,"73, 96",422,0.948,96,4,5,1,2026-01-16,925.0,General Delay,0.2,2.0,1.222,False
-46,459,Weston Rd at Lambton Ave,43.6841,-79.4841,2,"71, 89",635,0.63,"71, 79, 89",4,4,2,2026-01-06,341.0,Weather Related,0.25,2.0,1.222,False
-47,213,Cliff St at Cordella Ave,43.6795,-79.48352,2,"161, 171",254,1.575,161,4,4,1,2025-04-02,623.0,General Delay,0.25,2.0,1.222,False
-48,260,Progress Ave at Bellamy Rd North,43.78031,-79.24323,2,"9, 134",439,0.911,"9, 134, 903",4,4,3,2026-02-18,15.0,Weather Related,0.0,2.0,1.222,False
-49,435,Underhill Dr at Brookbanks Dr,43.7533,-79.32759,2,"91, 191",145,2.759,"91, 191",4,5,5,2026-02-21,171.0,Weather Related,0.0,2.0,1.222,False
-50,388,Rockcliffe Blvd at Lambton Ave,43.68234,-79.4916,2,"71, 171",223,1.794,"71, 161",4,4,1,2025-02-08,1206.0,Diversion,0.75,2.0,1.222,False
-51,24,Queens Quay East at Yonge St,43.64192,-79.37563,2,"114, 320",829,0.483,"19, 65, 72, 121, 320",4,5,1,2025-02-16,94.0,Diversion,0.8,2.0,1.222,False
+46,260,Progress Ave at Bellamy Rd North,43.78031,-79.24323,2,"9, 134",439,0.911,"9, 134, 903",4,4,3,2026-02-18,15.0,Weather Related,0.0,2.0,1.222,False
+47,347,Progress Ave at Roadway to Centennial College,43.78352,-79.23168,2,"102, 134",274,1.46,"902, 903, 904",4,6,6,2026-02-18,786.0,Weather Related,0.0,2.0,1.222,False
+48,24,Queens Quay East at Yonge St,43.64192,-79.37563,2,"114, 320",829,0.483,"19, 65, 72, 121, 320",4,5,1,2025-02-16,94.0,Diversion,0.8,2.0,1.222,False
+49,388,Rockcliffe Blvd at Lambton Ave,43.68234,-79.4916,2,"71, 171",223,1.794,"71, 161",4,4,1,2025-02-08,1206.0,Diversion,0.75,2.0,1.222,False
+50,435,Underhill Dr at Brookbanks Dr,43.7533,-79.32759,2,"91, 191",145,2.759,"91, 191",4,5,5,2026-02-21,171.0,Weather Related,0.0,2.0,1.222,False
+51,459,Weston Rd at Lambton Ave,43.6841,-79.4841,2,"71, 89",635,0.63,"71, 79, 89",4,4,2,2026-01-06,341.0,Weather Related,0.25,2.0,1.222,False
 52,9,Davenport Rd at Bathurst St,43.67669,-79.41583,3,"7, 127, 307",500,1.0,7,5,5,3,2026-01-25,251.0,Weather Related,0.4,1.667,1.185,False
 53,26,Bayview Ave at Finch Ave East,43.78514,-79.39225,4,"11, 39, 339, 939",768,0.781,"39, 939",6,6,4,2026-02-24,232.0,Weather Related,0.0,1.5,1.159,False
-54,32,Parkette Pl at Birchmount Rd,43.69796,-79.26402,4,"12, 20, 69, 117",1107,0.542,"20, 69",6,8,4,2026-01-25,163.0,Weather Related,0.125,1.5,1.159,False
-55,138,Eglinton Ave East at Leslie St West Side,43.71718,-79.35036,4,"34, 51, 334, 354",382,1.571,"34, 51, 54",6,7,4,2026-01-25,143.0,Weather Related,0.143,1.5,1.159,False
+54,138,Eglinton Ave East at Leslie St West Side,43.71718,-79.35036,4,"34, 51, 334, 354",382,1.571,"34, 51, 54",6,7,4,2026-01-25,143.0,Weather Related,0.143,1.5,1.159,False
+55,32,Parkette Pl at Birchmount Rd,43.69796,-79.26402,4,"12, 20, 69, 117",1107,0.542,"20, 69",6,8,4,2026-01-25,163.0,Weather Related,0.125,1.5,1.159,False
 56,38,Dufferin St at Bloor St West - Dufferin Station,43.6599,-79.43545,5,"29, 300, 329, 402, 929",624,1.122,"29, 300, 904, 929, 939",7,8,6,2026-01-15,71.0,Weather Related,0.0,1.4,1.139,True
 57,332,Midland Ave at Sheppard Ave East,43.78529,-79.27894,5,"57, 85, 385, 904, 985",1177,0.595,"57, 85, 904, 985",7,9,8,2026-02-18,80.0,Weather Related,0.0,1.4,1.139,False
-58,68,Ossington Ave at Dupont St,43.6666,-79.42762,6,"26, 63, 94, 161, 300, 363",2895,0.276,"7, 29, 63",8,10,7,2026-01-27,200.0,Weather Related,0.3,1.333,1.123,False
-59,300,Lawrence West Station,43.71587,-79.44442,6,"52, 59, 109, 352, 400, 952",1600,0.5,"52, 59, 109",8,10,6,2026-01-15,840.0,Weather Related,0.0,1.333,1.123,True
+58,300,Lawrence West Station,43.71587,-79.44442,6,"52, 59, 109, 352, 400, 952",1600,0.5,"52, 59, 109",8,10,6,2026-01-15,840.0,Weather Related,0.0,1.333,1.123,True
+59,68,Ossington Ave at Dupont St,43.6666,-79.42762,6,"26, 63, 94, 161, 300, 363",2895,0.276,"7, 29, 63",8,10,7,2026-01-27,200.0,Weather Related,0.3,1.333,1.123,False
 60,513,Steeles Ave East at Silver Star Blvd,43.82456,-79.303,7,"43, 53, 57, 343, 353, 943, 953",2586,0.348,"43, 53, 57, 343, 353",9,13,8,2026-01-25,2401.0,Weather Related,0.154,1.286,1.111,False
 61,235,Finch West Station Bus Bay 2,43.76543,-79.49114,8,"36, 41, 101, 107, 336, 341, 939, 941",1637,0.611,"36, 41, 101, 107, 336, 939, 941",10,15,12,2026-02-19,288.0,Weather Related,0.0,1.25,1.101,True
-62,489,Arleta Ave at Grandravine Dr,43.74797,-79.50784,1,108,430,0.465,108,2,2,0,2022-02-04,636.0,Collision - Ttc,0.0,2.0,1.028,False
-63,317,Markham Rd at Stevenwood Rd North Side,43.75595,-79.22398,1,102,392,0.51,"102, 902",2,2,2,2026-02-18,25.0,Weather Related,0.0,2.0,1.028,False
-64,485,Spanbridge Rd at Grenoble Dr,43.71308,-79.32674,1,100,339,0.59,34,2,4,4,2026-01-15,53.0,Weather Related,0.0,2.0,1.028,False
-65,412,Windermere Ave at St Olaves Rd,43.64315,-79.47494,1,77,132,1.515,77,2,2,2,2026-01-15,119.0,Weather Related,0.0,2.0,1.028,False
-66,364,Berry Rd at Park Lawn Rd,43.63654,-79.49172,1,66,419,0.477,"66, 80",2,2,0,2022-01-24,467.0,General Delay,0.0,2.0,1.028,False
-67,389,Runnymede Rd at Deforest Rd,43.64875,-79.47531,1,77,132,1.515,77,2,2,1,2026-02-02,729.0,General Delay,0.0,2.0,1.028,False
+62,493,1235 Ormont Dr,43.76458,-79.55042,1,165,173,1.156,165,2,2,2,2026-09-02,10.0,Weather Related,0.0,2.0,1.028,False
+63,489,Arleta Ave at Grandravine Dr,43.74797,-79.50784,1,108,430,0.465,108,2,2,0,2022-02-04,636.0,Collision - Ttc,0.0,2.0,1.028,False
+64,422,Bermondsey Rd at Hollinger Rd,43.71397,-79.31343,1,91,236,0.847,91,2,2,0,2024-07-16,200.0,Diversion,1.0,2.0,1.028,False
+65,364,Berry Rd at Park Lawn Rd,43.63654,-79.49172,1,66,419,0.477,"66, 80",2,2,0,2022-01-24,467.0,General Delay,0.0,2.0,1.028,False
+66,31,Birchmount Rd at Harleyford Gate,43.7768,-79.296,1,17,180,1.111,95,2,2,0,2020-01-18,70.0,General Delay,0.0,2.0,1.028,False
+67,574,Clayson Rd at Huxley Rd,43.72484,-79.52517,1,119,33,6.061,119,2,2,2,2025-02-27,20.0,Weather Related,0.0,2.0,1.028,False
 68,214,Crow Trail at Tapscott Rd,43.80857,-79.23242,1,134,273,0.733,134,2,2,2,2026-01-16,13.0,Weather Related,0.0,2.0,1.028,False
-69,422,Bermondsey Rd at Hollinger Rd,43.71397,-79.31343,1,91,236,0.847,91,2,2,0,2024-07-16,200.0,Diversion,1.0,2.0,1.028,False
-70,453,Welland Ave at Heath St East,43.6939,-79.38081,1,88,170,1.176,88,2,2,0,2022-02-17,108.0,Diversion,0.5,2.0,1.028,False
-71,493,1235 Ormont Dr,43.76458,-79.55042,1,165,173,1.156,165,2,2,2,2026-09-02,10.0,Weather Related,0.0,2.0,1.028,False
-72,581,Keele St at The Pond Rd South Side,43.77173,-79.49326,1,107,83,2.41,41,2,2,0,2024-01-01,780.0,Collision - Ttc,0.5,2.0,1.028,False
-73,88,Mill Rd at Rathburn Rd Loop,43.64536,-79.59008,1,48,101,1.98,48,2,2,2,2026-01-26,45.0,Weather Related,0.0,2.0,1.028,False
-74,574,Clayson Rd at Huxley Rd,43.72484,-79.52517,1,119,33,6.061,119,2,2,2,2025-02-27,20.0,Weather Related,0.0,2.0,1.028,False
+69,626,Front St East at Cherry St,43.65196,-79.35776,1,121,181,1.105,121,2,2,0,2019-07-13,36.0,Mechanical,0.5,2.0,1.028,False
+70,581,Keele St at The Pond Rd South Side,43.77173,-79.49326,1,107,83,2.41,41,2,2,0,2024-01-01,780.0,Collision - Ttc,0.5,2.0,1.028,False
+71,317,Markham Rd at Stevenwood Rd North Side,43.75595,-79.22398,1,102,392,0.51,"102, 902",2,2,2,2026-02-18,25.0,Weather Related,0.0,2.0,1.028,False
+72,88,Mill Rd at Rathburn Rd Loop,43.64536,-79.59008,1,48,101,1.98,48,2,2,2,2026-01-26,45.0,Weather Related,0.0,2.0,1.028,False
+73,349,Rogers Rd at Prospect Cemetery,43.68358,-79.45447,1,161,142,1.408,161,2,2,0,2020-02-06,35.0,General Delay,0.0,2.0,1.028,False
+74,389,Runnymede Rd at Deforest Rd,43.64875,-79.47531,1,77,132,1.515,77,2,2,1,2026-02-02,729.0,General Delay,0.0,2.0,1.028,False
 75,561,Sewells Rd at Hupfield Trail West Side,43.81442,-79.21354,1,132,100,2.0,130,2,2,1,2025-12-26,50.0,Operations,0.0,2.0,1.028,False
 76,262,Spadina Rd at St Clair Ave West,43.6846,-79.41125,1,33,104,1.923,33,2,2,0,2022-01-21,0.0,Diversion,1.0,2.0,1.028,False
-77,626,Front St East at Cherry St,43.65196,-79.35776,1,121,181,1.105,121,2,2,0,2019-07-13,36.0,Mechanical,0.5,2.0,1.028,False
-78,31,Birchmount Rd at Harleyford Gate,43.7768,-79.296,1,17,180,1.111,95,2,2,0,2020-01-18,70.0,General Delay,0.0,2.0,1.028,False
-79,349,Rogers Rd at Prospect Cemetery,43.68358,-79.45447,1,161,142,1.408,161,2,2,0,2020-02-06,35.0,General Delay,0.0,2.0,1.028,False
-80,428,Sentinel Rd at Grandravine Dr,43.75169,-79.49585,2,"106, 108",252,1.19,"84, 108",3,3,0,2022-02-03,218.0,General Delay,0.0,1.5,1.022,False
-81,518,Brenyon Way at Sewells Rd,43.80776,-79.21545,2,"131, 132",249,1.205,132,3,3,2,2026-03-13,46.0,Weather Related,0.0,1.5,1.022,False
-82,56,Davenport Rd at Christie St,43.6756,-79.42304,2,"126, 127",194,1.546,126,3,4,2,2026-03-13,190.0,Weather Related,0.25,1.5,1.022,False
-83,521,Ingram Dr at Kincort St,43.70081,-79.46933,2,"59, 164",200,1.5,59,3,3,0,2024-09-23,503.0,Diversion,0.667,1.5,1.022,False
+77,485,Spanbridge Rd at Grenoble Dr,43.71308,-79.32674,1,100,339,0.59,34,2,4,4,2026-01-15,53.0,Weather Related,0.0,2.0,1.028,False
+78,453,Welland Ave at Heath St East,43.6939,-79.38081,1,88,170,1.176,88,2,2,0,2022-02-17,108.0,Diversion,0.5,2.0,1.028,False
+79,412,Windermere Ave at St Olaves Rd,43.64315,-79.47494,1,77,132,1.515,77,2,2,2,2026-01-15,119.0,Weather Related,0.0,2.0,1.028,False
+80,518,Brenyon Way at Sewells Rd,43.80776,-79.21545,2,"131, 132",249,1.205,132,3,3,2,2026-03-13,46.0,Weather Related,0.0,1.5,1.022,False
+81,417,Carluke Cres at Fifeshire Rd (East) West Side,43.76069,-79.38832,2,"11, 78",305,0.984,78,3,3,0,2023-03-04,31.0,General Delay,0.0,1.5,1.022,False
+82,273,Danforth Rd at Winter Ave,43.72941,-79.25165,2,"16, 300",657,0.457,16,3,3,0,2017-05-31,222.0,Diversion,1.0,1.5,1.022,False
+83,56,Davenport Rd at Christie St,43.6756,-79.42304,2,"126, 127",194,1.546,126,3,4,2,2026-03-13,190.0,Weather Related,0.25,1.5,1.022,False
 84,160,Finch Ave East at Page Ave,43.78652,-79.38531,2,"39, 339",690,0.435,"39, 939",3,3,2,2025-04-02,22.0,Weather Related,0.0,1.5,1.022,False
-85,417,Carluke Cres at Fifeshire Rd (East) West Side,43.76069,-79.38832,2,"11, 78",305,0.984,78,3,3,0,2023-03-04,31.0,General Delay,0.0,1.5,1.022,False
-86,430,Steeles Ave East at Henderson Ave,43.80111,-79.40622,2,"53, 353",396,0.758,53,3,3,2,2026-01-15,201.0,Weather Related,0.333,1.5,1.022,False
+85,521,Ingram Dr at Kincort St,43.70081,-79.46933,2,"59, 164",200,1.5,59,3,3,0,2024-09-23,503.0,Diversion,0.667,1.5,1.022,False
+86,346,Queen St West at Shaw St,43.64438,-79.41716,2,"63, 363",806,0.372,63,3,3,2,2026-02-13,31.0,Weather Related,0.0,1.5,1.022,False
 87,208,Rockcliffe Blvd at Alliance Ave,43.67698,-79.48933,2,"71, 171",273,1.099,"71, 161",3,3,1,2025-02-27,169.0,Diversion,0.333,1.5,1.022,False
-88,346,Queen St West at Shaw St,43.64438,-79.41716,2,"63, 363",806,0.372,63,3,3,2,2026-02-13,31.0,Weather Related,0.0,1.5,1.022,False
-89,273,Danforth Rd at Winter Ave,43.72941,-79.25165,2,"16, 300",657,0.457,16,3,3,0,2017-05-31,222.0,Diversion,1.0,1.5,1.022,False
+88,428,Sentinel Rd at Grandravine Dr,43.75169,-79.49585,2,"106, 108",252,1.19,"84, 108",3,3,0,2022-02-03,218.0,General Delay,0.0,1.5,1.022,False
+89,430,Steeles Ave East at Henderson Ave,43.80111,-79.40622,2,"53, 353",396,0.758,53,3,3,2,2026-01-15,201.0,Weather Related,0.333,1.5,1.022,False
 90,16,Bathurst St at Glencairn Ave,43.71227,-79.42808,3,"7, 14, 307",1018,0.393,"7, 14",4,6,1,2026-01-16,400.0,Diversion,0.333,1.333,1.018,False
-91,539,Signal Hill Ave at Steinway Blvd North Side,43.75184,-79.62443,3,"60, 927, 960",473,0.846,"60, 960",4,6,2,2026-01-16,28.0,Late Leaving Garage,0.0,1.333,1.018,False
-92,175,Keele St at Grandravine Dr,43.75125,-79.48795,3,"41, 108, 341",599,0.668,"101, 108",4,4,2,2026-02-21,20.0,Weather Related,0.25,1.333,1.018,False
-93,616,St Clair West Station at Bay 6,43.68419,-79.41568,3,"33, 90, 126",458,0.873,"33, 90",4,4,2,2025-11-09,153.0,Weather Related,0.25,1.333,1.018,True
-94,36,Bloor St West at Colborne Lodge Dr,43.65365,-79.46542,3,"30, 189, 300",238,1.681,"168, 203",4,4,4,2026-09-04,935.0,Weather Related,0.0,1.333,1.018,False
-95,607,Castle Frank Station at Bus Bay 1,43.67369,-79.36893,3,"65, 94, 300",538,0.743,"65, 75, 94",4,4,2,2026-02-13,52.0,Weather Related,0.25,1.333,1.018,True
-96,255,Lansdowne Ave at Wade Ave - Lansdowne Station,43.65901,-79.44267,3,"47, 300, 402",1149,0.348,47,4,4,4,2026-06-18,7.0,Weather Related,0.0,1.333,1.018,True
-97,390,Scarlett Rd at La Rose Ave,43.68688,-79.51358,3,"73, 79, 405",327,1.223,73,4,8,4,2026-03-13,1118.0,Weather Related,0.125,1.333,1.018,False
-98,162,Finch Ave East at Leslie St - Old Cummer GO Station,43.78998,-79.36845,4,"39, 151, 339, 939",940,0.532,"39, 939",5,5,4,2026-01-15,1024.0,Weather Related,0.0,1.25,1.016,True
-99,480,Yonge St at St Clair Ave West - St Clair Station,43.68815,-79.39382,4,"74, 88, 97, 320",616,0.812,"5, 74, 97",5,5,3,2026-01-21,296.0,Weather Related,0.2,1.25,1.016,True
-100,21,St Clair Ave West at Vaughan Rd West Side,43.68296,-79.41939,4,"7, 90, 126, 307",973,0.514,"7, 90, 126",5,5,3,2026-01-25,682.0,Weather Related,0.2,1.25,1.016,False
-101,598,Princes' Gates Loop at Canada Blvd - CNE East Entrance,43.63494,-79.41113,4,"29, 307, 329, 363",292,1.712,"29, 307, 509",5,5,3,2026-01-26,62.0,Weather Related,0.0,1.25,1.016,False
-102,425,Silverdale Cres at York Mills Rd,43.75667,-79.3411,4,"91, 95, 191, 395",371,1.348,"91, 95",5,6,3,2026-02-18,426.0,Weather Related,0.167,1.25,1.016,False
-103,640,Centennial College Bus Terminal,43.78618,-79.22953,4,"102, 134, 902, 903",538,0.929,"102, 134, 902, 903",5,8,7,2026-03-17,774.0,Weather Related,0.125,1.25,1.016,False
-104,658,Bayview Ave at Eglinton Ave East,43.71107,-79.37712,4,"11, 34, 334, 354",410,1.22,"11, 34, 54, 56, 100",5,10,5,2025-02-27,888.0,Weather Related,0.3,1.25,1.016,False
-105,120,Dufferin St at Briar Hill Ave,43.70206,-79.45204,4,"29, 164, 329, 929",1111,0.45,"29, 929",5,5,5,2026-02-18,47.0,Weather Related,0.0,1.25,1.016,False
+91,36,Bloor St West at Colborne Lodge Dr,43.65365,-79.46542,3,"30, 189, 300",238,1.681,"168, 203",4,4,4,2026-09-04,935.0,Weather Related,0.0,1.333,1.018,False
+92,607,Castle Frank Station at Bus Bay 1,43.67369,-79.36893,3,"65, 94, 300",538,0.743,"65, 75, 94",4,4,2,2026-02-13,52.0,Weather Related,0.25,1.333,1.018,True
+93,175,Keele St at Grandravine Dr,43.75125,-79.48795,3,"41, 108, 341",599,0.668,"101, 108",4,4,2,2026-02-21,20.0,Weather Related,0.25,1.333,1.018,False
+94,255,Lansdowne Ave at Wade Ave - Lansdowne Station,43.65901,-79.44267,3,"47, 300, 402",1149,0.348,47,4,4,4,2026-06-18,7.0,Weather Related,0.0,1.333,1.018,True
+95,390,Scarlett Rd at La Rose Ave,43.68688,-79.51358,3,"73, 79, 405",327,1.223,73,4,8,4,2026-03-13,1118.0,Weather Related,0.125,1.333,1.018,False
+96,539,Signal Hill Ave at Steinway Blvd North Side,43.75184,-79.62443,3,"60, 927, 960",473,0.846,"60, 960",4,6,2,2026-01-16,28.0,Late Leaving Garage,0.0,1.333,1.018,False
+97,616,St Clair West Station at Bay 6,43.68419,-79.41568,3,"33, 90, 126",458,0.873,"33, 90",4,4,2,2025-11-09,153.0,Weather Related,0.25,1.333,1.018,True
+98,658,Bayview Ave at Eglinton Ave East,43.71107,-79.37712,4,"11, 34, 334, 354",410,1.22,"11, 34, 54, 56, 100",5,10,5,2025-02-27,888.0,Weather Related,0.3,1.25,1.016,False
+99,640,Centennial College Bus Terminal,43.78618,-79.22953,4,"102, 134, 902, 903",538,0.929,"102, 134, 902, 903",5,8,7,2026-03-17,774.0,Weather Related,0.125,1.25,1.016,False
+100,120,Dufferin St at Briar Hill Ave,43.70206,-79.45204,4,"29, 164, 329, 929",1111,0.45,"29, 929",5,5,5,2026-02-18,47.0,Weather Related,0.0,1.25,1.016,False
+101,162,Finch Ave East at Leslie St - Old Cummer GO Station,43.78998,-79.36845,4,"39, 151, 339, 939",940,0.532,"39, 939",5,5,4,2026-01-15,1024.0,Weather Related,0.0,1.25,1.016,True
+102,598,Princes' Gates Loop at Canada Blvd - CNE East Entrance,43.63494,-79.41113,4,"29, 307, 329, 363",292,1.712,"29, 307, 509",5,5,3,2026-01-26,62.0,Weather Related,0.0,1.25,1.016,False
+103,425,Silverdale Cres at York Mills Rd,43.75667,-79.3411,4,"91, 95, 191, 395",371,1.348,"91, 95",5,6,3,2026-02-18,426.0,Weather Related,0.167,1.25,1.016,False
+104,21,St Clair Ave West at Vaughan Rd West Side,43.68296,-79.41939,4,"7, 90, 126, 307",973,0.514,"7, 90, 126",5,5,3,2026-01-25,682.0,Weather Related,0.2,1.25,1.016,False
+105,480,Yonge St at St Clair Ave West - St Clair Station,43.68815,-79.39382,4,"74, 88, 97, 320",616,0.812,"5, 74, 97",5,5,3,2026-01-21,296.0,Weather Related,0.2,1.25,1.016,True
 106,158,Finch Ave East at Linus Rd East Side,43.79217,-79.35667,6,"25, 39, 325, 339, 925, 939",1430,0.49,"39, 339, 939",7,8,5,2026-01-27,1215.0,Weather Related,0.125,1.167,1.012,False
 107,110,Overlea Blvd at Don Mills Rd West Side,43.70999,-79.33514,6,"25, 72, 100, 325, 403, 925",1402,0.499,"25, 100, 925",7,8,6,2026-02-18,10.0,Weather Related,0.0,1.167,1.012,False
 108,479,Lawrence Station at Bus Bay 2,43.72571,-79.4025,7,"11, 52, 97, 162, 320, 352, 952",1485,0.471,"52, 97, 124, 162, 320",7,14,13,2026-01-25,596.0,Weather Related,0.071,1.0,0.911,True
@@ -111,568 +111,568 @@ rank,location_id,location,lat,lon,routes,routes_serving,weekday_trips,storm_days
 110,81,McCowan Rd at Milner Ave,43.78608,-79.25657,6,"129, 130, 131, 132, 169, 316",1317,0.456,"129, 130, 132",6,9,5,2026-03-13,687.0,Weather Related,0.0,1.0,0.901,False
 111,124,Dufferin St at Ramsden Rd South Side,43.69564,-79.45026,5,"29, 34, 329, 334, 929",708,0.706,"29, 32, 929",5,6,3,2025-04-08,66.0,Weather Related,0.0,1.0,0.889,False
 112,476,Finch Station at Bus Bay 11,43.7806,-79.41524,13,"36, 39, 42, 53, 60, 97, 125, 320, 336, 339, 939, 953, 960",3711,0.323,"39, 60, 125, 939, 960",12,14,6,2026-02-19,111.0,Weather Related,0.0,0.923,0.882,True
-113,33,Runnymede Station at Bus Bay 2,43.65171,-79.47592,4,"71, 77, 79, 300",638,0.627,"71, 77, 79",4,4,3,2026-01-15,1208.0,Weather Related,0.25,1.0,0.873,True
-114,549,Humberwood Blvd Loop at View Green Cres,43.72515,-79.62161,4,"37, 336, 906, 996",827,0.484,"36, 37",4,5,2,2025-02-18,1033.0,General Delay,0.0,1.0,0.873,False
-115,146,Eglinton Ave West at Oriole Pkwy,43.70535,-79.40471,4,"13, 34, 61, 334",768,0.521,"32, 52, 61",4,5,4,2025-04-08,2.0,Weather Related,0.0,1.0,0.873,False
+113,146,Eglinton Ave West at Oriole Pkwy,43.70535,-79.40471,4,"13, 34, 61, 334",768,0.521,"32, 52, 61",4,5,4,2025-04-08,2.0,Weather Related,0.0,1.0,0.873,False
+114,457,Humber Blvd at Weston Rd,43.68311,-79.48029,4,"89, 161, 168, 171",513,0.78,"161, 171",4,4,2,2026-01-15,69.0,Weather Related,0.0,1.0,0.873,False
+115,549,Humberwood Blvd Loop at View Green Cres,43.72515,-79.62161,4,"37, 336, 906, 996",827,0.484,"36, 37",4,5,2,2025-02-18,1033.0,General Delay,0.0,1.0,0.873,False
 116,316,Markham Rd at Progress Ave,43.78171,-79.23372,4,"102, 134, 902, 903",949,0.421,"102, 903",4,5,3,2026-01-16,534.0,Weather Related,0.2,1.0,0.873,False
-117,457,Humber Blvd at Weston Rd,43.68311,-79.48029,4,"89, 161, 168, 171",513,0.78,"161, 171",4,4,2,2026-01-15,69.0,Weather Related,0.0,1.0,0.873,False
-118,394,Sheppard Ave East at Brimley Rd,43.78777,-79.2677,4,"21, 85, 385, 985",671,0.596,"21, 985, 995",4,4,3,2026-02-18,20.0,Weather Related,0.0,1.0,0.873,False
-119,80,McCowan Rd at Huntingwood Dr,43.79882,-79.26259,4,"129, 130, 316, 830",429,0.932,"17, 129, 903, 939",4,7,6,2025-11-30,138.0,Weather Related,0.0,1.0,0.873,False
-120,676,Pape Station at Temporary Bus Bay 2,43.67989,-79.34497,4,"72, 100, 300, 325",1010,0.396,"25, 72",4,5,0,2023-03-04,66.0,Operations,0.0,1.0,0.873,True
-121,226,Islington Ave at Rexdale Blvd North Side,43.71572,-79.55544,3,"37, 337, 937",739,0.406,37,3,3,2,2026-01-15,93.0,Weather Related,0.333,1.0,0.852,False
-122,352,Rogers Rd at Oakwood Ave,43.68706,-79.439,3,"63, 161, 363",477,0.629,"63, 161",3,3,3,2026-01-15,14.0,Weather Related,0.0,1.0,0.852,False
-123,8,Bathurst St at Danby Ave,43.7484,-79.43674,3,"7, 160, 307",684,0.439,"7, 160",3,3,3,2026-01-16,0.0,Weather Related,0.0,1.0,0.852,False
-124,123,Dufferin St at Dundas St West,43.64963,-79.43142,3,"29, 329, 929",554,0.542,"29, 929",3,3,3,2026-03-13,0.0,Weather Related,0.0,1.0,0.852,False
-125,551,195-205-215 Wynford Dr,43.7243,-79.32441,3,"34, 100, 334",490,0.612,"34, 100",3,3,1,2026-01-15,907.0,Diversion,0.667,1.0,0.852,False
-126,121,Dufferin St at Springhurst Ave,43.63475,-79.42582,3,"29, 329, 929",870,0.345,"29, 72",3,3,1,2025-02-26,16.0,Operations,0.0,1.0,0.852,False
+117,80,McCowan Rd at Huntingwood Dr,43.79882,-79.26259,4,"129, 130, 316, 830",429,0.932,"17, 129, 903, 939",4,7,6,2025-11-30,138.0,Weather Related,0.0,1.0,0.873,False
+118,676,Pape Station at Temporary Bus Bay 2,43.67989,-79.34497,4,"72, 100, 300, 325",1010,0.396,"25, 72",4,5,0,2023-03-04,66.0,Operations,0.0,1.0,0.873,True
+119,33,Runnymede Station at Bus Bay 2,43.65171,-79.47592,4,"71, 77, 79, 300",638,0.627,"71, 77, 79",4,4,3,2026-01-15,1208.0,Weather Related,0.25,1.0,0.873,True
+120,394,Sheppard Ave East at Brimley Rd,43.78777,-79.2677,4,"21, 85, 385, 985",671,0.596,"21, 985, 995",4,4,3,2026-02-18,20.0,Weather Related,0.0,1.0,0.873,False
+121,551,195-205-215 Wynford Dr,43.7243,-79.32441,3,"34, 100, 334",490,0.612,"34, 100",3,3,1,2026-01-15,907.0,Diversion,0.667,1.0,0.852,False
+122,8,Bathurst St at Danby Ave,43.7484,-79.43674,3,"7, 160, 307",684,0.439,"7, 160",3,3,3,2026-01-16,0.0,Weather Related,0.0,1.0,0.852,False
+123,123,Dufferin St at Dundas St West,43.64963,-79.43142,3,"29, 329, 929",554,0.542,"29, 929",3,3,3,2026-03-13,0.0,Weather Related,0.0,1.0,0.852,False
+124,121,Dufferin St at Springhurst Ave,43.63475,-79.42582,3,"29, 329, 929",870,0.345,"29, 72",3,3,1,2025-02-26,16.0,Operations,0.0,1.0,0.852,False
+125,226,Islington Ave at Rexdale Blvd North Side,43.71572,-79.55544,3,"37, 337, 937",739,0.406,37,3,3,2,2026-01-15,93.0,Weather Related,0.333,1.0,0.852,False
+126,352,Rogers Rd at Oakwood Ave,43.68706,-79.439,3,"63, 161, 363",477,0.629,"63, 161",3,3,3,2026-01-15,14.0,Weather Related,0.0,1.0,0.852,False
 127,466,Wilson Ave at Jane St,43.72091,-79.50858,9,"35, 96, 118, 119, 165, 335, 396, 935, 996",1479,0.541,"35, 96, 118, 935",8,10,4,2025-12-26,627.0,Weather Related,0.2,0.889,0.843,False
 128,637,Warden Station at Temporary Bus Bay 3,43.71139,-79.27962,8,"8, 9, 16, 17, 68, 69, 135, 968",1097,0.638,"17, 68, 69, 102",7,9,7,2026-01-26,219.0,Weather Related,0.0,0.875,0.828,True
-129,671,Kingston Rd at Rylander Blvd,43.79734,-79.1494,2,"95, 395",374,0.535,95,2,2,1,2026-02-10,15.0,Mechanical,0.0,1.0,0.822,False
-130,25,Bayview Ave at Cummer Ave,43.79225,-79.39359,2,"11, 42",309,0.647,"11, 42",2,3,0,2023-03-10,569.0,Diversion,0.667,1.0,0.822,False
-131,665,Emmett Ave at Verona Ave,43.68878,-79.50403,2,"73, 405",121,1.653,32,2,2,0,2022-02-17,23.0,Mechanical,0.0,1.0,0.822,False
-132,151,Eglinton Ave West at Richardson Ave,43.691,-79.47133,2,"34, 334",154,1.299,"32, 120, 332",2,4,2,2026-01-15,156.0,Diversion,0.5,1.0,0.822,False
-133,132,Eglinton Ave East at Lebovic Ave,43.72702,-79.29148,2,"34, 334",151,1.325,"34, 334",2,2,1,2026-01-24,180.0,Mechanical,0.0,1.0,0.822,False
-134,505,McLevin Ave at Tapscott Rd,43.80501,-79.22692,2,"131, 134",310,0.645,134,2,2,2,2026-01-21,0.0,Weather Related,0.0,1.0,0.822,False
-135,621,Leslie St at Queen St East,43.66303,-79.33007,2,"31, 83",373,0.536,31,2,2,1,2026-01-26,64.0,Diversion,0.5,1.0,0.822,False
-136,261,Roselawn Ave at Chaplin Cres,43.70556,-79.42419,2,"14, 33",241,0.83,14,2,4,0,2022-02-17,504.0,General Delay,0.0,1.0,0.822,False
-137,588,Fenelon Dr at Graydon Hall Dr,43.76348,-79.33898,2,"25, 122",162,1.235,"25, 925",2,2,2,2026-01-28,16.0,Weather Related,0.0,1.0,0.822,False
-138,276,East Ave at Ridgewood Rd North Side,43.79232,-79.13638,2,"85, 385",148,1.351,85,2,4,0,2017-12-22,219.0,Mechanical,0.5,1.0,0.822,False
-139,348,Rogers Rd at Caledonia Rd,43.68308,-79.458,2,"47, 161",827,0.242,"47, 161",2,2,0,2024-07-16,27.0,Investigation,0.0,1.0,0.822,False
-140,368,The Esplanade at Lower Sherbourne St,43.64895,-79.3689,2,"75, 121",515,0.388,"114, 121, 320",2,4,4,2025-12-27,42.0,Weather Related,0.0,1.0,0.822,False
-141,23,Bay St at Adelaide St West North Side,43.64964,-79.38072,2,"19, 97",232,0.862,"19, 144",2,2,1,2025-02-19,26.0,Diversion,0.5,1.0,0.822,False
-142,345,Ossington Ave at Dundas St West,43.64941,-79.4208,2,"63, 363",403,0.496,63,2,2,1,2025-02-06,336.0,General Delay,0.0,1.0,0.822,False
-143,508,185 Graydon Hall Dr,43.76354,-79.34323,2,"25, 122",162,1.235,122,2,2,2,2026-01-07,12.0,Weather Related,0.0,1.0,0.822,False
-144,387,Rockcliffe Blvd at Corbett Ave North Side,43.67178,-79.48706,2,"71, 79",363,0.551,71,2,2,2,2026-01-15,20.0,Weather Related,0.0,1.0,0.822,False
-145,381,Pharmacy Ave at St Clair Ave East,43.70986,-79.29093,2,"8, 67",485,0.412,67,2,2,2,2026-01-14,25.0,Weather Related,0.0,1.0,0.822,False
-146,413,Southport St at Windermere Pl,43.63817,-79.47189,2,"77, 80",364,0.549,"71, 77",2,3,1,2025-02-13,269.0,Diversion,0.333,1.0,0.822,False
-147,216,Deauville Lane at St Dennis Dr,43.71836,-79.3311,2,"100, 403",302,0.662,100,2,2,0,2024-03-22,193.0,Diversion,0.5,1.0,0.822,False
-148,443,Victoria Park Ave at Ruscica Dr,43.73476,-79.30694,2,"24, 324",346,0.578,24,2,2,0,2020-02-06,35.0,General Delay,0.0,1.0,0.822,False
-149,414,Bayview Ave at Moore Ave North Side,43.69706,-79.37185,2,"28, 88",258,0.775,"14, 28",2,3,2,2026-01-15,458.0,Weather Related,0.333,1.0,0.822,False
-150,416,Brookbanks Dr at Valley Woods Rd,43.75223,-79.33179,2,"91, 191",97,2.062,91,2,2,2,2026-01-25,50.0,Weather Related,0.0,1.0,0.822,False
-151,404,South Dr at Glen Rd,43.67763,-79.37534,2,"75, 82",214,0.935,"75, 82",2,3,3,2026-09-04,1462.0,Weather Related,0.0,1.0,0.822,False
-152,526,Kennedy Rd at Passmore Ave North Side,43.81868,-79.30446,2,"43, 343",272,0.735,"43, 53",2,2,1,2025-12-09,10.0,General Delay,0.0,1.0,0.822,False
-153,181,Lawrence Ave East at Blaine Dr,43.73455,-79.35759,2,"51, 162",410,0.488,"54, 162",2,2,1,2026-01-21,30.0,General Delay,0.0,1.0,0.822,False
-154,185,McNicoll Ave at Birchmount Rd,43.80854,-79.31145,2,"17, 42",364,0.549,"17, 42",2,2,2,2026-02-18,20.0,Weather Related,0.0,1.0,0.822,False
-155,475,Yonge St at Churchill Ave,43.77304,-79.41393,2,"97, 320",294,0.68,320,2,2,2,2026-01-07,0.0,Weather Related,0.0,1.0,0.822,False
-156,477,Yonge St at Glenforest Rd North Side,43.73064,-79.40354,2,"97, 320",153,1.307,97,2,2,1,2025-02-18,27.0,General Delay,0.0,1.0,0.822,False
-157,537,Markham Rd at Turbina Ave,43.82796,-79.2481,2,"102, 134",274,0.73,"102, 134",2,2,1,2026-02-18,10.0,Mechanical,0.0,1.0,0.822,False
-158,106,Davisville Ave at Bayview Ave West Side,43.70296,-79.37436,2,"11, 28",447,0.447,"11, 28",2,2,1,2026-07-09,183.0,Diversion,0.5,1.0,0.822,False
-159,52,Cosburn Ave at Todmorden Lane,43.69032,-79.34484,2,"87, 322",260,0.769,"64, 87",2,2,2,2026-01-27,0.0,Weather Related,0.0,1.0,0.822,False
-160,156,Finch Ave East at Adirondack Gate,43.80037,-79.29975,2,"39, 339",296,0.676,39,2,2,0,2020-01-18,70.0,General Delay,0.0,1.0,0.822,False
+129,508,185 Graydon Hall Dr,43.76354,-79.34323,2,"25, 122",162,1.235,122,2,2,2,2026-01-07,12.0,Weather Related,0.0,1.0,0.822,False
+130,23,Bay St at Adelaide St West North Side,43.64964,-79.38072,2,"19, 97",232,0.862,"19, 144",2,2,1,2025-02-19,26.0,Diversion,0.5,1.0,0.822,False
+131,25,Bayview Ave at Cummer Ave,43.79225,-79.39359,2,"11, 42",309,0.647,"11, 42",2,3,0,2023-03-10,569.0,Diversion,0.667,1.0,0.822,False
+132,414,Bayview Ave at Moore Ave North Side,43.69706,-79.37185,2,"28, 88",258,0.775,"14, 28",2,3,2,2026-01-15,458.0,Weather Related,0.333,1.0,0.822,False
+133,416,Brookbanks Dr at Valley Woods Rd,43.75223,-79.33179,2,"91, 191",97,2.062,91,2,2,2,2026-01-25,50.0,Weather Related,0.0,1.0,0.822,False
+134,52,Cosburn Ave at Todmorden Lane,43.69032,-79.34484,2,"87, 322",260,0.769,"64, 87",2,2,2,2026-01-27,0.0,Weather Related,0.0,1.0,0.822,False
+135,106,Davisville Ave at Bayview Ave West Side,43.70296,-79.37436,2,"11, 28",447,0.447,"11, 28",2,2,1,2026-07-09,183.0,Diversion,0.5,1.0,0.822,False
+136,216,Deauville Lane at St Dennis Dr,43.71836,-79.3311,2,"100, 403",302,0.662,100,2,2,0,2024-03-22,193.0,Diversion,0.5,1.0,0.822,False
+137,276,East Ave at Ridgewood Rd North Side,43.79232,-79.13638,2,"85, 385",148,1.351,85,2,4,0,2017-12-22,219.0,Mechanical,0.5,1.0,0.822,False
+138,132,Eglinton Ave East at Lebovic Ave,43.72702,-79.29148,2,"34, 334",151,1.325,"34, 334",2,2,1,2026-01-24,180.0,Mechanical,0.0,1.0,0.822,False
+139,151,Eglinton Ave West at Richardson Ave,43.691,-79.47133,2,"34, 334",154,1.299,"32, 120, 332",2,4,2,2026-01-15,156.0,Diversion,0.5,1.0,0.822,False
+140,665,Emmett Ave at Verona Ave,43.68878,-79.50403,2,"73, 405",121,1.653,32,2,2,0,2022-02-17,23.0,Mechanical,0.0,1.0,0.822,False
+141,588,Fenelon Dr at Graydon Hall Dr,43.76348,-79.33898,2,"25, 122",162,1.235,"25, 925",2,2,2,2026-01-28,16.0,Weather Related,0.0,1.0,0.822,False
+142,156,Finch Ave East at Adirondack Gate,43.80037,-79.29975,2,"39, 339",296,0.676,39,2,2,0,2020-01-18,70.0,General Delay,0.0,1.0,0.822,False
+143,526,Kennedy Rd at Passmore Ave North Side,43.81868,-79.30446,2,"43, 343",272,0.735,"43, 53",2,2,1,2025-12-09,10.0,General Delay,0.0,1.0,0.822,False
+144,671,Kingston Rd at Rylander Blvd,43.79734,-79.1494,2,"95, 395",374,0.535,95,2,2,1,2026-02-10,15.0,Mechanical,0.0,1.0,0.822,False
+145,181,Lawrence Ave East at Blaine Dr,43.73455,-79.35759,2,"51, 162",410,0.488,"54, 162",2,2,1,2026-01-21,30.0,General Delay,0.0,1.0,0.822,False
+146,621,Leslie St at Queen St East,43.66303,-79.33007,2,"31, 83",373,0.536,31,2,2,1,2026-01-26,64.0,Diversion,0.5,1.0,0.822,False
+147,537,Markham Rd at Turbina Ave,43.82796,-79.2481,2,"102, 134",274,0.73,"102, 134",2,2,1,2026-02-18,10.0,Mechanical,0.0,1.0,0.822,False
+148,505,McLevin Ave at Tapscott Rd,43.80501,-79.22692,2,"131, 134",310,0.645,134,2,2,2,2026-01-21,0.0,Weather Related,0.0,1.0,0.822,False
+149,185,McNicoll Ave at Birchmount Rd,43.80854,-79.31145,2,"17, 42",364,0.549,"17, 42",2,2,2,2026-02-18,20.0,Weather Related,0.0,1.0,0.822,False
+150,345,Ossington Ave at Dundas St West,43.64941,-79.4208,2,"63, 363",403,0.496,63,2,2,1,2025-02-06,336.0,General Delay,0.0,1.0,0.822,False
+151,381,Pharmacy Ave at St Clair Ave East,43.70986,-79.29093,2,"8, 67",485,0.412,67,2,2,2,2026-01-14,25.0,Weather Related,0.0,1.0,0.822,False
+152,387,Rockcliffe Blvd at Corbett Ave North Side,43.67178,-79.48706,2,"71, 79",363,0.551,71,2,2,2,2026-01-15,20.0,Weather Related,0.0,1.0,0.822,False
+153,348,Rogers Rd at Caledonia Rd,43.68308,-79.458,2,"47, 161",827,0.242,"47, 161",2,2,0,2024-07-16,27.0,Investigation,0.0,1.0,0.822,False
+154,261,Roselawn Ave at Chaplin Cres,43.70556,-79.42419,2,"14, 33",241,0.83,14,2,4,0,2022-02-17,504.0,General Delay,0.0,1.0,0.822,False
+155,404,South Dr at Glen Rd,43.67763,-79.37534,2,"75, 82",214,0.935,"75, 82",2,3,3,2026-09-04,1462.0,Weather Related,0.0,1.0,0.822,False
+156,413,Southport St at Windermere Pl,43.63817,-79.47189,2,"77, 80",364,0.549,"71, 77",2,3,1,2025-02-13,269.0,Diversion,0.333,1.0,0.822,False
+157,368,The Esplanade at Lower Sherbourne St,43.64895,-79.3689,2,"75, 121",515,0.388,"114, 121, 320",2,4,4,2025-12-27,42.0,Weather Related,0.0,1.0,0.822,False
+158,443,Victoria Park Ave at Ruscica Dr,43.73476,-79.30694,2,"24, 324",346,0.578,24,2,2,0,2020-02-06,35.0,General Delay,0.0,1.0,0.822,False
+159,475,Yonge St at Churchill Ave,43.77304,-79.41393,2,"97, 320",294,0.68,320,2,2,2,2026-01-07,0.0,Weather Related,0.0,1.0,0.822,False
+160,477,Yonge St at Glenforest Rd North Side,43.73064,-79.40354,2,"97, 320",153,1.307,97,2,2,1,2025-02-18,27.0,General Delay,0.0,1.0,0.822,False
 161,40,Islington Station at Bus Bay 12,43.64493,-79.52418,7,"37, 50, 110, 149, 300, 337, 937",1690,0.355,"37, 50, 55, 110, 149, 166",6,8,3,2026-01-15,1123.0,Diversion,0.375,0.857,0.811,True
-162,293,Lawrence Ave East at Victoria Park Ave,43.74199,-79.30976,7,"24, 54, 91, 324, 354, 924, 954",982,0.611,"24, 54, 324, 924",6,6,6,2026-02-18,59.0,Weather Related,0.0,0.857,0.811,False
-163,152,Keelesdale Station at Bus Bay 1,43.69043,-79.47515,7,"34, 41, 158, 164, 334, 341, 941",1123,0.534,"32, 41, 164, 941",6,13,13,2026-01-26,207.0,Weather Related,0.0,0.857,0.811,True
-164,359,St Clair Ave East at Birchmount Rd East Side,43.71417,-79.27116,6,"9, 16, 17, 102, 117, 902",1193,0.419,"17, 102",5,6,4,2026-01-25,362.0,Weather Related,0.333,0.833,0.79,False
-165,17,Bathurst St at Steeles Ave West,43.79213,-79.44553,6,"7, 60, 160, 307, 353, 960",1579,0.317,"7, 60, 960",5,6,2,2026-02-10,69.0,General Delay,0.0,0.833,0.79,False
-166,334,Mt Pleasant Rd at Lawrence Ave East,43.72606,-79.39677,6,"11, 52, 74, 103, 162, 352",937,0.534,"11, 74, 162",5,6,4,2025-04-08,80.0,Weather Related,0.0,0.833,0.79,False
-167,174,Glenorchy Rd at Suncrest Dr,43.72576,-79.36401,1,162,144,0.694,162,1,3,3,2025-02-13,954.0,Weather Related,0.0,1.0,0.778,False
-168,495,Milner Ave at Scunthorpe Rd,43.78886,-79.2401,1,132,97,1.031,132,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
-169,171,Finch Ave West at Tobermory Dr,43.75927,-79.50788,1,336,34,2.941,36,1,1,1,2025-04-08,0.0,Weather Related,0.0,1.0,0.778,False
-170,186,McNicoll Ave at Innislawn Rd,43.80751,-79.31633,1,42,190,0.526,42,1,1,1,2026-01-15,16.0,Weather Related,0.0,1.0,0.778,False
-171,169,Finch Ave West at Pearldale Ave,43.74811,-79.56011,1,336,32,3.125,36,1,1,1,2025-02-13,0.0,Weather Related,0.0,1.0,0.778,False
-172,28,Bayview Ave at Newton Dr,43.79923,-79.3953,1,11,118,0.847,11,1,1,0,2020-12-09,13.0,Mechanical,0.0,1.0,0.778,False
-173,27,Bayview Ave at McKee Ave,43.77802,-79.39059,1,11,176,0.568,11,1,1,1,2025-12-09,0.0,Weather Related,0.0,1.0,0.778,False
-174,649,Roselawn Ave at Times Rd,43.7033,-79.4458,1,164,90,1.111,929,1,1,1,2025-04-08,10.0,Weather Related,0.0,1.0,0.778,False
-175,309,Maple Leaf Dr at Bourdon Ave,43.71118,-79.49611,1,59,112,0.893,59,1,1,1,2025-02-27,0.0,Weather Related,0.0,1.0,0.778,False
-176,324,Martin Grove Rd at Vulcan St,43.70477,-79.5769,1,46,150,0.667,46,1,1,0,2019-07-17,382.0,Diversion,1.0,1.0,0.778,False
-177,327,Midland Ave at Boarhill Dr,43.79994,-79.28455,1,57,187,0.535,57,1,1,0,2023-03-08,0.0,General Delay,0.0,1.0,0.778,False
-178,605,Markham Rd at Select Ave,43.83346,-79.25098,1,102,274,0.365,53,1,1,0,2020-01-18,5.0,Mechanical,0.0,1.0,0.778,False
-179,601,550 Bayview Ave - Evergreen Brick Works,43.68384,-79.36485,1,28,88,1.136,28,1,1,0,2024-04-04,258.0,Diversion,1.0,1.0,0.778,False
-180,53,Danforth Ave at Monarch Park Ave,43.68258,-79.32717,1,300,72,1.389,31,1,1,1,2025-02-08,0.0,Weather Related,0.0,1.0,0.778,False
-181,42,Brimley Rd at St Andrews Rd,43.76193,-79.25815,1,21,132,0.758,21,1,1,1,2026-01-15,20.0,Weather Related,0.0,1.0,0.778,False
-182,49,Caledonia Rd at Leswyn Rd,43.71578,-79.46763,1,18,143,0.699,47,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
-183,58,Davenport Rd at New St,43.6747,-79.39311,1,19,95,1.053,6,1,1,0,2020-02-06,15.0,General Delay,0.0,1.0,0.778,False
-184,585,Markham Rd at Highway 7,43.87423,-79.26003,1,102,129,0.775,102,1,1,1,2026-01-15,24.0,Weather Related,0.0,1.0,0.778,False
-185,337,125 Norfinch Dr,43.76342,-79.52887,1,84,37,2.703,36,1,1,1,2025-04-08,0.0,Weather Related,0.0,1.0,0.778,False
-186,638,Varsity Rd at Grandpark Crt North Side,43.66166,-79.4986,1,55,240,0.417,55,1,1,0,2020-01-18,30.0,Diversion,1.0,1.0,0.778,False
-187,1,Avenue Rd at Cottingham St South Side,43.67988,-79.39869,1,13,101,0.99,13,1,4,4,2025-02-08,243.0,Weather Related,0.0,1.0,0.778,False
-188,331,Midland Ave at Salome Dr,43.78164,-79.2764,1,57,187,0.535,904,1,1,1,2025-01-28,0.0,Weather Related,0.0,1.0,0.778,False
-189,333,Midland Ave at Silver Star Blvd,43.8081,-79.28879,1,57,187,0.535,939,1,1,1,2026-01-15,0.0,Weather Related,0.0,1.0,0.778,False
-190,30,Birchmount Rd at Chaldean St,43.795,-79.30414,1,17,180,0.556,17,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
-191,335,Mt Pleasant Rd at Soudan Ave,43.70633,-79.39049,1,74,116,0.862,82,1,2,2,2026-09-03,128.0,Weather Related,0.0,1.0,0.778,False
-192,2,Avenue Rd at St Clair Ave West,43.68674,-79.40173,1,13,101,0.99,13,1,1,1,2025-01-11,24.0,Weather Related,0.0,1.0,0.778,False
-193,584,The Bridle Walk at Major Mackenzie Dr East,43.89991,-79.30903,1,129,59,1.695,102,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
-194,563,Parkside Dr at High Park Blvd,43.64488,-79.45622,1,80,98,1.02,80,1,1,0,2021-12-11,197.0,Diversion,1.0,1.0,0.778,False
-195,73,Jones Ave at Myrtle Ave,43.67128,-79.33647,1,83,141,0.709,83,1,1,1,2026-02-18,23.0,Weather Related,0.0,1.0,0.778,False
-196,572,Ellis Ave at Lake Shore Blvd West,43.63679,-79.46567,1,80,147,0.68,80,1,2,0,2024-07-16,537.0,General Delay,0.5,1.0,0.778,False
-197,383,Pharmacy Ave at Surrey Ave,43.73739,-79.30227,1,67,157,0.637,67,1,1,1,2026-01-25,0.0,Weather Related,0.0,1.0,0.778,False
-198,384,Pharmacy Ave at Teesdale Place,43.69699,-79.28538,1,67,182,0.549,67,1,1,1,2026-03-13,0.0,Weather Related,0.0,1.0,0.778,False
-199,597,Warden Ave at Roper Rd,43.7141,-79.28191,1,68,226,0.442,68,1,2,2,2025-02-12,60.0,Weather Related,0.0,1.0,0.778,False
-200,407,Summerhill Ave at Maclennan Ave,43.68573,-79.37769,1,82,91,1.099,82,1,1,0,2024-02-15,733.0,General Delay,0.0,1.0,0.778,False
+162,152,Keelesdale Station at Bus Bay 1,43.69043,-79.47515,7,"34, 41, 158, 164, 334, 341, 941",1123,0.534,"32, 41, 164, 941",6,13,13,2026-01-26,207.0,Weather Related,0.0,0.857,0.811,True
+163,293,Lawrence Ave East at Victoria Park Ave,43.74199,-79.30976,7,"24, 54, 91, 324, 354, 924, 954",982,0.611,"24, 54, 324, 924",6,6,6,2026-02-18,59.0,Weather Related,0.0,0.857,0.811,False
+164,17,Bathurst St at Steeles Ave West,43.79213,-79.44553,6,"7, 60, 160, 307, 353, 960",1579,0.317,"7, 60, 960",5,6,2,2026-02-10,69.0,General Delay,0.0,0.833,0.79,False
+165,334,Mt Pleasant Rd at Lawrence Ave East,43.72606,-79.39677,6,"11, 52, 74, 103, 162, 352",937,0.534,"11, 74, 162",5,6,4,2025-04-08,80.0,Weather Related,0.0,0.833,0.79,False
+166,359,St Clair Ave East at Birchmount Rd East Side,43.71417,-79.27116,6,"9, 16, 17, 102, 117, 902",1193,0.419,"17, 102",5,6,4,2026-01-25,362.0,Weather Related,0.333,0.833,0.79,False
+167,337,125 Norfinch Dr,43.76342,-79.52887,1,84,37,2.703,36,1,1,1,2025-04-08,0.0,Weather Related,0.0,1.0,0.778,False
+168,644,170 Emmett Ave - West Park Healthcare Centre - Main Entrance,43.68966,-79.50605,1,405,18,5.556,935,1,1,1,2026-01-26,15.0,Weather Related,0.0,1.0,0.778,False
+169,386,400 Rockcliffe Blvd - Rockcliffe Middle School,43.67444,-79.4884,1,71,172,0.581,71,1,1,1,2026-01-15,15.0,Weather Related,0.0,1.0,0.778,False
+170,601,550 Bayview Ave - Evergreen Brick Works,43.68384,-79.36485,1,28,88,1.136,28,1,1,0,2024-04-04,258.0,Diversion,1.0,1.0,0.778,False
+171,198,555 Trethewey Dr,43.69658,-79.49108,1,158,168,0.595,32,1,1,1,2026-01-15,14.0,Weather Related,0.0,1.0,0.778,False
+172,595,Angus Glen Community Centre Loop at Major Mackenzie Dr East,43.89459,-79.33737,1,68,125,0.8,68,1,1,0,2023-03-04,39.0,Diversion,1.0,1.0,0.778,False
+173,492,Antibes Dr (North) at Torresdale Ave,43.78067,-79.45088,1,125,95,1.053,125,1,1,1,2025-02-27,0.0,Weather Related,0.0,1.0,0.778,False
+174,1,Avenue Rd at Cottingham St South Side,43.67988,-79.39869,1,13,101,0.99,13,1,4,4,2025-02-08,243.0,Weather Related,0.0,1.0,0.778,False
+175,548,Avenue Rd at Old Orchard Grove,43.7317,-79.41931,1,61,197,0.508,61,1,1,1,2025-02-13,23.0,Weather Related,0.0,1.0,0.778,False
+176,2,Avenue Rd at St Clair Ave West,43.68674,-79.40173,1,13,101,0.99,13,1,1,1,2025-01-11,24.0,Weather Related,0.0,1.0,0.778,False
+177,7,Bathurst St at College St,43.65645,-79.40764,1,307,20,5.0,127,1,1,1,2026-09-02,24.0,Weather Related,0.0,1.0,0.778,False
+178,27,Bayview Ave at McKee Ave,43.77802,-79.39059,1,11,176,0.568,11,1,1,1,2025-12-09,0.0,Weather Related,0.0,1.0,0.778,False
+179,28,Bayview Ave at Newton Dr,43.79923,-79.3953,1,11,118,0.847,11,1,1,0,2020-12-09,13.0,Mechanical,0.0,1.0,0.778,False
+180,363,Bergamot Ave at Rexdale Blvd North Side,43.71369,-79.55981,1,37,123,0.813,37,1,1,1,2025-12-23,21.0,Weather Related,0.0,1.0,0.778,False
+181,30,Birchmount Rd at Chaldean St,43.795,-79.30414,1,17,180,0.556,17,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
+182,42,Brimley Rd at St Andrews Rd,43.76193,-79.25815,1,21,132,0.758,21,1,1,1,2026-01-15,20.0,Weather Related,0.0,1.0,0.778,False
+183,270,Brimorton Dr at Mid Pines Rd,43.77117,-79.21184,1,154,174,0.575,154,1,3,3,2026-01-15,64.0,Weather Related,0.0,1.0,0.778,False
+184,49,Caledonia Rd at Leswyn Rd,43.71578,-79.46763,1,18,143,0.699,47,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
+185,650,Castlefield Ave at Ronald Ave,43.6988,-79.45953,1,164,90,1.111,164,1,1,1,2026-09-02,408.0,Weather Related,0.0,1.0,0.778,False
+186,656,Cummer Ave at Beardmore Ave,43.79481,-79.38286,1,42,191,0.524,42,1,1,1,2025-02-16,22.0,Weather Related,0.0,1.0,0.778,False
+187,104,Danforth Ave at Eastwood Ave,43.69532,-79.26908,1,20,121,0.826,20,1,1,1,2025-02-13,18.0,Weather Related,0.0,1.0,0.778,False
+188,53,Danforth Ave at Monarch Park Ave,43.68258,-79.32717,1,300,72,1.389,31,1,1,1,2025-02-08,0.0,Weather Related,0.0,1.0,0.778,False
+189,365,Davean Dr at Woodsworth Rd West Side,43.76265,-79.36462,1,115,90,1.111,115,1,1,0,2022-02-17,15.0,General Delay,0.0,1.0,0.778,False
+190,58,Davenport Rd at New St,43.6747,-79.39311,1,19,95,1.053,6,1,1,0,2020-02-06,15.0,General Delay,0.0,1.0,0.778,False
+191,535,Dovercourt Rd at Hallam St,43.66719,-79.4317,1,161,140,0.714,161,1,2,2,2025-04-08,0.0,Weather Related,0.0,1.0,0.778,False
+192,657,Downsview Park Trail at Downsview Park Station,43.75331,-79.47869,1,101,86,1.163,101,1,1,1,2026-01-15,230.0,Weather Related,0.0,1.0,0.778,True
+193,491,Drewry Ave at Fairchild Ave,43.78616,-79.42167,1,125,183,0.546,125,1,1,1,2025-04-02,0.0,Weather Related,0.0,1.0,0.778,False
+194,509,Duncan Mill Rd at Lesmill Rd,43.76075,-79.35848,1,122,156,0.641,122,1,1,0,2022-10-18,89.0,Diversion,1.0,1.0,0.778,False
+195,572,Ellis Ave at Lake Shore Blvd West,43.63679,-79.46567,1,80,147,0.68,80,1,2,0,2024-07-16,537.0,General Delay,0.5,1.0,0.778,False
+196,367,Elm Ave at Sherbourne St,43.67516,-79.37771,1,75,246,0.407,75,1,1,0,2022-01-18,0.0,General Delay,0.0,1.0,0.778,False
+197,155,Ferris Rd at Plaxton Dr,43.70406,-79.30066,1,23,116,0.862,23,1,1,1,2026-03-31,0.0,Weather Related,0.0,1.0,0.778,False
+198,169,Finch Ave West at Pearldale Ave,43.74811,-79.56011,1,336,32,3.125,36,1,1,1,2025-02-13,0.0,Weather Related,0.0,1.0,0.778,False
+199,171,Finch Ave West at Tobermory Dr,43.75927,-79.50788,1,336,34,2.941,36,1,1,1,2025-04-08,0.0,Weather Related,0.0,1.0,0.778,False
+200,174,Glenorchy Rd at Suncrest Dr,43.72576,-79.36401,1,162,144,0.694,162,1,3,3,2025-02-13,954.0,Weather Related,0.0,1.0,0.778,False
 201,370,Goulding Ave at Cactus Ave,43.78872,-79.43325,1,98,207,0.483,98,1,1,1,2026-01-15,32.0,Weather Related,0.0,1.0,0.778,False
 202,225,Horner Ave at Connorvale Ave,43.60548,-79.5288,1,110,126,0.794,110,1,1,1,2026-01-15,0.0,Weather Related,0.0,1.0,0.778,False
-203,380,Pharmacy Ave at Rannock St,43.72896,-79.29898,1,67,182,0.549,91,1,1,0,2023-03-04,25.0,General Delay,0.0,1.0,0.778,False
-204,363,Bergamot Ave at Rexdale Blvd North Side,43.71369,-79.55981,1,37,123,0.813,37,1,1,1,2025-12-23,21.0,Weather Related,0.0,1.0,0.778,False
-205,386,400 Rockcliffe Blvd - Rockcliffe Middle School,43.67444,-79.4884,1,71,172,0.581,71,1,1,1,2026-01-15,15.0,Weather Related,0.0,1.0,0.778,False
-206,198,555 Trethewey Dr,43.69658,-79.49108,1,158,168,0.595,32,1,1,1,2026-01-15,14.0,Weather Related,0.0,1.0,0.778,False
-207,199,Trethewey Dr at Paulson Rd,43.69374,-79.4822,1,158,168,0.595,32,1,1,0,2024-01-12,182.0,Diversion,1.0,1.0,0.778,False
-208,437,Vaughan Rd at Maplewood Ave,43.68565,-79.42183,1,90,309,0.324,90,1,1,1,2025-02-20,0.0,Weather Related,0.0,1.0,0.778,False
-209,406,Stephen Dr at Berry Rd,43.63744,-79.48708,1,66,171,0.585,66,1,1,0,2024-03-22,352.0,Diversion,1.0,1.0,0.778,False
-210,447,Warden Ave at Bertrand Ave,43.73308,-79.28972,1,68,225,0.444,68,1,1,1,2025-12-10,0.0,Weather Related,0.0,1.0,0.778,False
-211,436,Upper Canada Dr at Fairmeadow Ave,43.75798,-79.39933,1,78,97,1.031,78,1,1,0,2017-01-11,190.0,Diversion,1.0,1.0,0.778,False
-212,365,Davean Dr at Woodsworth Rd West Side,43.76265,-79.36462,1,115,90,1.111,115,1,1,0,2022-02-17,15.0,General Delay,0.0,1.0,0.778,False
-213,367,Elm Ave at Sherbourne St,43.67516,-79.37771,1,75,246,0.407,75,1,1,0,2022-01-18,0.0,General Delay,0.0,1.0,0.778,False
-214,580,Morningview Trail at Rangeley Dr,43.81703,-79.20153,1,131,82,1.22,131,1,1,1,2026-01-15,13.0,Weather Related,0.0,1.0,0.778,False
-215,555,Thistle Down Blvd at Kenhill Dr,43.74127,-79.55379,1,118,48,2.083,118,1,1,0,2024-08-17,0.0,General Delay,0.0,1.0,0.778,False
-216,155,Ferris Rd at Plaxton Dr,43.70406,-79.30066,1,23,116,0.862,23,1,1,1,2026-03-31,0.0,Weather Related,0.0,1.0,0.778,False
-217,520,Sheffield St at Hafis Rd,43.70626,-79.47105,1,59,220,0.455,59,1,1,1,2026-09-03,117.0,Weather Related,0.0,1.0,0.778,False
-218,519,Murison Blvd at Split Maple Crt South Side,43.79964,-79.20315,1,132,194,0.515,132,1,1,1,2025-04-02,24.0,Weather Related,0.0,1.0,0.778,False
-219,660,Lawrence Ave East at The Bridle Path,43.73357,-79.36493,1,162,72,1.389,162,1,1,0,2024-02-15,238.0,Diversion,1.0,1.0,0.778,False
-220,306,Leslie St at Old Cummer Ave North Side,43.79465,-79.36959,1,151,118,0.847,42,1,1,1,2026-03-13,16.0,Weather Related,0.0,1.0,0.778,False
-221,650,Castlefield Ave at Ronald Ave,43.6988,-79.45953,1,164,90,1.111,164,1,1,1,2026-09-02,408.0,Weather Related,0.0,1.0,0.778,False
-222,656,Cummer Ave at Beardmore Ave,43.79481,-79.38286,1,42,191,0.524,42,1,1,1,2025-02-16,22.0,Weather Related,0.0,1.0,0.778,False
-223,651,Stanley Greene Blvd at Downsview Park Blvd,43.73616,-79.47907,1,101,134,0.746,101,1,1,1,2025-02-17,26.0,Weather Related,0.0,1.0,0.778,False
-224,535,Dovercourt Rd at Hallam St,43.66719,-79.4317,1,161,140,0.714,161,1,2,2,2025-04-08,0.0,Weather Related,0.0,1.0,0.778,False
-225,524,McCowan Rd at Elson St,43.83496,-79.27602,1,129,119,0.84,129,1,1,1,2026-01-15,139.0,Weather Related,0.0,1.0,0.778,False
-226,647,River St at King St East,43.65673,-79.35625,1,121,121,0.826,72,1,1,0,2023-07-29,30.0,Mechanical,0.0,1.0,0.778,False
-227,659,New Cherry St at Lake Shore Blvd East,43.64836,-79.35646,1,114,226,0.442,202,1,2,0,2024-07-16,323.0,General Delay,0.0,1.0,0.778,False
-228,657,Downsview Park Trail at Downsview Park Station,43.75331,-79.47869,1,101,86,1.163,101,1,1,1,2026-01-15,230.0,Weather Related,0.0,1.0,0.778,True
-229,318,Markham Rd at Verne Cres North Side,43.79592,-79.24001,1,102,266,0.376,102,1,1,1,2025-12-09,0.0,Weather Related,0.0,1.0,0.778,False
-230,319,Martin Grove Rd at Bethridge Rd,43.70775,-79.57827,1,46,150,0.667,46,1,1,0,2024-08-17,300.0,Diversion,1.0,1.0,0.778,False
-231,305,Leslie St at Longwood Dr,43.74958,-79.3594,1,51,109,0.917,51,1,1,0,2022-01-18,60.0,Operations,0.0,1.0,0.778,False
-232,525,McCowan Rd at 16Th Ave,43.88502,-79.2887,1,129,118,0.847,96,1,1,1,2026-01-15,9.0,Weather Related,0.0,1.0,0.778,False
-233,644,170 Emmett Ave - West Park Healthcare Centre - Main Entrance,43.68966,-79.50605,1,405,18,5.556,935,1,1,1,2026-01-26,15.0,Weather Related,0.0,1.0,0.778,False
-234,559,St Clair Ave West at Lansdowne Ave,43.67621,-79.45068,1,47,362,0.276,47,1,1,1,2025-12-26,20.0,Weather Related,0.0,1.0,0.778,False
-235,560,Rogers Rd at Boon Ave,43.6847,-79.44931,1,161,213,0.469,47,1,1,0,2019-02-27,20.0,General Delay,0.0,1.0,0.778,False
-236,553,Opposite 44 Valley Woods Rd,43.75552,-79.33338,1,191,80,1.25,91,1,1,1,2026-01-25,0.0,Weather Related,0.0,1.0,0.778,False
-237,492,Antibes Dr (North) at Torresdale Ave,43.78067,-79.45088,1,125,95,1.053,125,1,1,1,2025-02-27,0.0,Weather Related,0.0,1.0,0.778,False
-238,491,Drewry Ave at Fairchild Ave,43.78616,-79.42167,1,125,183,0.546,125,1,1,1,2025-04-02,0.0,Weather Related,0.0,1.0,0.778,False
-239,509,Duncan Mill Rd at Lesmill Rd,43.76075,-79.35848,1,122,156,0.641,122,1,1,0,2022-10-18,89.0,Diversion,1.0,1.0,0.778,False
-240,548,Avenue Rd at Old Orchard Grove,43.7317,-79.41931,1,61,197,0.508,61,1,1,1,2025-02-13,23.0,Weather Related,0.0,1.0,0.778,False
-241,533,South Kingsway at Ormskirk Ave,43.63867,-79.47656,1,77,132,0.758,77,1,1,0,2018-02-07,210.0,Diversion,1.0,1.0,0.778,False
-242,104,Danforth Ave at Eastwood Ave,43.69532,-79.26908,1,20,121,0.826,20,1,1,1,2025-02-13,18.0,Weather Related,0.0,1.0,0.778,False
-243,595,Angus Glen Community Centre Loop at Major Mackenzie Dr East,43.89459,-79.33737,1,68,125,0.8,68,1,1,0,2023-03-04,39.0,Diversion,1.0,1.0,0.778,False
-244,594,Warden Ave at Major Mackenzie Dr East,43.89211,-79.34308,1,68,84,1.19,68,1,1,0,2023-09-13,105.0,Diversion,1.0,1.0,0.778,False
-245,471,Yonge Blvd at Felbrigg Ave,43.73666,-79.40993,1,97,88,1.136,97,1,1,1,2025-02-19,18.0,Weather Related,0.0,1.0,0.778,False
-246,452,Warden Ave at Upton Rd,43.7183,-79.28367,1,68,450,0.222,68,1,1,1,2026-02-18,0.0,Weather Related,0.0,1.0,0.778,False
-247,204,Willowridge Rd at Richgrove Dr,43.67575,-79.5686,1,111,165,0.606,111,1,1,0,2022-01-19,0.0,General Delay,0.0,1.0,0.778,False
-248,7,Bathurst St at College St,43.65645,-79.40764,1,307,20,5.0,127,1,1,1,2026-09-02,24.0,Weather Related,0.0,1.0,0.778,False
-249,74,Jones Ave at Sproat Ave,43.66778,-79.33499,1,83,141,0.709,56,1,1,1,2026-01-27,25.0,Weather Related,0.0,1.0,0.778,False
-250,589,Roywood Dr at Fenside Dr South Side,43.76514,-79.32992,1,122,160,0.625,122,1,1,0,2019-02-27,12.0,Mechanical,0.0,1.0,0.778,False
-251,270,Brimorton Dr at Mid Pines Rd,43.77117,-79.21184,1,154,174,0.575,154,1,3,3,2026-01-15,64.0,Weather Related,0.0,1.0,0.778,False
-252,76,Lonsdale Rd at Avenue Rd East Side,43.69057,-79.40268,1,13,101,0.99,13,1,1,1,2025-04-02,24.0,Weather Related,0.0,1.0,0.778,False
+203,73,Jones Ave at Myrtle Ave,43.67128,-79.33647,1,83,141,0.709,83,1,1,1,2026-02-18,23.0,Weather Related,0.0,1.0,0.778,False
+204,74,Jones Ave at Sproat Ave,43.66778,-79.33499,1,83,141,0.709,56,1,1,1,2026-01-27,25.0,Weather Related,0.0,1.0,0.778,False
+205,660,Lawrence Ave East at The Bridle Path,43.73357,-79.36493,1,162,72,1.389,162,1,1,0,2024-02-15,238.0,Diversion,1.0,1.0,0.778,False
+206,305,Leslie St at Longwood Dr,43.74958,-79.3594,1,51,109,0.917,51,1,1,0,2022-01-18,60.0,Operations,0.0,1.0,0.778,False
+207,306,Leslie St at Old Cummer Ave North Side,43.79465,-79.36959,1,151,118,0.847,42,1,1,1,2026-03-13,16.0,Weather Related,0.0,1.0,0.778,False
+208,76,Lonsdale Rd at Avenue Rd East Side,43.69057,-79.40268,1,13,101,0.99,13,1,1,1,2025-04-02,24.0,Weather Related,0.0,1.0,0.778,False
+209,309,Maple Leaf Dr at Bourdon Ave,43.71118,-79.49611,1,59,112,0.893,59,1,1,1,2025-02-27,0.0,Weather Related,0.0,1.0,0.778,False
+210,585,Markham Rd at Highway 7,43.87423,-79.26003,1,102,129,0.775,102,1,1,1,2026-01-15,24.0,Weather Related,0.0,1.0,0.778,False
+211,605,Markham Rd at Select Ave,43.83346,-79.25098,1,102,274,0.365,53,1,1,0,2020-01-18,5.0,Mechanical,0.0,1.0,0.778,False
+212,318,Markham Rd at Verne Cres North Side,43.79592,-79.24001,1,102,266,0.376,102,1,1,1,2025-12-09,0.0,Weather Related,0.0,1.0,0.778,False
+213,319,Martin Grove Rd at Bethridge Rd,43.70775,-79.57827,1,46,150,0.667,46,1,1,0,2024-08-17,300.0,Diversion,1.0,1.0,0.778,False
+214,324,Martin Grove Rd at Vulcan St,43.70477,-79.5769,1,46,150,0.667,46,1,1,0,2019-07-17,382.0,Diversion,1.0,1.0,0.778,False
+215,525,McCowan Rd at 16Th Ave,43.88502,-79.2887,1,129,118,0.847,96,1,1,1,2026-01-15,9.0,Weather Related,0.0,1.0,0.778,False
+216,524,McCowan Rd at Elson St,43.83496,-79.27602,1,129,119,0.84,129,1,1,1,2026-01-15,139.0,Weather Related,0.0,1.0,0.778,False
+217,186,McNicoll Ave at Innislawn Rd,43.80751,-79.31633,1,42,190,0.526,42,1,1,1,2026-01-15,16.0,Weather Related,0.0,1.0,0.778,False
+218,327,Midland Ave at Boarhill Dr,43.79994,-79.28455,1,57,187,0.535,57,1,1,0,2023-03-08,0.0,General Delay,0.0,1.0,0.778,False
+219,331,Midland Ave at Salome Dr,43.78164,-79.2764,1,57,187,0.535,904,1,1,1,2025-01-28,0.0,Weather Related,0.0,1.0,0.778,False
+220,333,Midland Ave at Silver Star Blvd,43.8081,-79.28879,1,57,187,0.535,939,1,1,1,2026-01-15,0.0,Weather Related,0.0,1.0,0.778,False
+221,495,Milner Ave at Scunthorpe Rd,43.78886,-79.2401,1,132,97,1.031,132,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
+222,580,Morningview Trail at Rangeley Dr,43.81703,-79.20153,1,131,82,1.22,131,1,1,1,2026-01-15,13.0,Weather Related,0.0,1.0,0.778,False
+223,335,Mt Pleasant Rd at Soudan Ave,43.70633,-79.39049,1,74,116,0.862,82,1,2,2,2026-09-03,128.0,Weather Related,0.0,1.0,0.778,False
+224,519,Murison Blvd at Split Maple Crt South Side,43.79964,-79.20315,1,132,194,0.515,132,1,1,1,2025-04-02,24.0,Weather Related,0.0,1.0,0.778,False
+225,659,New Cherry St at Lake Shore Blvd East,43.64836,-79.35646,1,114,226,0.442,202,1,2,0,2024-07-16,323.0,General Delay,0.0,1.0,0.778,False
+226,553,Opposite 44 Valley Woods Rd,43.75552,-79.33338,1,191,80,1.25,91,1,1,1,2026-01-25,0.0,Weather Related,0.0,1.0,0.778,False
+227,563,Parkside Dr at High Park Blvd,43.64488,-79.45622,1,80,98,1.02,80,1,1,0,2021-12-11,197.0,Diversion,1.0,1.0,0.778,False
+228,380,Pharmacy Ave at Rannock St,43.72896,-79.29898,1,67,182,0.549,91,1,1,0,2023-03-04,25.0,General Delay,0.0,1.0,0.778,False
+229,383,Pharmacy Ave at Surrey Ave,43.73739,-79.30227,1,67,157,0.637,67,1,1,1,2026-01-25,0.0,Weather Related,0.0,1.0,0.778,False
+230,384,Pharmacy Ave at Teesdale Place,43.69699,-79.28538,1,67,182,0.549,67,1,1,1,2026-03-13,0.0,Weather Related,0.0,1.0,0.778,False
+231,647,River St at King St East,43.65673,-79.35625,1,121,121,0.826,72,1,1,0,2023-07-29,30.0,Mechanical,0.0,1.0,0.778,False
+232,560,Rogers Rd at Boon Ave,43.6847,-79.44931,1,161,213,0.469,47,1,1,0,2019-02-27,20.0,General Delay,0.0,1.0,0.778,False
+233,649,Roselawn Ave at Times Rd,43.7033,-79.4458,1,164,90,1.111,929,1,1,1,2025-04-08,10.0,Weather Related,0.0,1.0,0.778,False
+234,589,Roywood Dr at Fenside Dr South Side,43.76514,-79.32992,1,122,160,0.625,122,1,1,0,2019-02-27,12.0,Mechanical,0.0,1.0,0.778,False
+235,520,Sheffield St at Hafis Rd,43.70626,-79.47105,1,59,220,0.455,59,1,1,1,2026-09-03,117.0,Weather Related,0.0,1.0,0.778,False
+236,533,South Kingsway at Ormskirk Ave,43.63867,-79.47656,1,77,132,0.758,77,1,1,0,2018-02-07,210.0,Diversion,1.0,1.0,0.778,False
+237,559,St Clair Ave West at Lansdowne Ave,43.67621,-79.45068,1,47,362,0.276,47,1,1,1,2025-12-26,20.0,Weather Related,0.0,1.0,0.778,False
+238,651,Stanley Greene Blvd at Downsview Park Blvd,43.73616,-79.47907,1,101,134,0.746,101,1,1,1,2025-02-17,26.0,Weather Related,0.0,1.0,0.778,False
+239,406,Stephen Dr at Berry Rd,43.63744,-79.48708,1,66,171,0.585,66,1,1,0,2024-03-22,352.0,Diversion,1.0,1.0,0.778,False
+240,407,Summerhill Ave at Maclennan Ave,43.68573,-79.37769,1,82,91,1.099,82,1,1,0,2024-02-15,733.0,General Delay,0.0,1.0,0.778,False
+241,584,The Bridle Walk at Major Mackenzie Dr East,43.89991,-79.30903,1,129,59,1.695,102,1,1,1,2026-01-16,0.0,Weather Related,0.0,1.0,0.778,False
+242,555,Thistle Down Blvd at Kenhill Dr,43.74127,-79.55379,1,118,48,2.083,118,1,1,0,2024-08-17,0.0,General Delay,0.0,1.0,0.778,False
+243,199,Trethewey Dr at Paulson Rd,43.69374,-79.4822,1,158,168,0.595,32,1,1,0,2024-01-12,182.0,Diversion,1.0,1.0,0.778,False
+244,436,Upper Canada Dr at Fairmeadow Ave,43.75798,-79.39933,1,78,97,1.031,78,1,1,0,2017-01-11,190.0,Diversion,1.0,1.0,0.778,False
+245,638,Varsity Rd at Grandpark Crt North Side,43.66166,-79.4986,1,55,240,0.417,55,1,1,0,2020-01-18,30.0,Diversion,1.0,1.0,0.778,False
+246,437,Vaughan Rd at Maplewood Ave,43.68565,-79.42183,1,90,309,0.324,90,1,1,1,2025-02-20,0.0,Weather Related,0.0,1.0,0.778,False
+247,447,Warden Ave at Bertrand Ave,43.73308,-79.28972,1,68,225,0.444,68,1,1,1,2025-12-10,0.0,Weather Related,0.0,1.0,0.778,False
+248,594,Warden Ave at Major Mackenzie Dr East,43.89211,-79.34308,1,68,84,1.19,68,1,1,0,2023-09-13,105.0,Diversion,1.0,1.0,0.778,False
+249,597,Warden Ave at Roper Rd,43.7141,-79.28191,1,68,226,0.442,68,1,2,2,2025-02-12,60.0,Weather Related,0.0,1.0,0.778,False
+250,452,Warden Ave at Upton Rd,43.7183,-79.28367,1,68,450,0.222,68,1,1,1,2026-02-18,0.0,Weather Related,0.0,1.0,0.778,False
+251,204,Willowridge Rd at Richgrove Dr,43.67575,-79.5686,1,111,165,0.606,111,1,1,0,2022-01-19,0.0,General Delay,0.0,1.0,0.778,False
+252,471,Yonge Blvd at Felbrigg Ave,43.73666,-79.40993,1,97,88,1.136,97,1,1,1,2025-02-19,18.0,Weather Related,0.0,1.0,0.778,False
 253,136,Kennedy Station at Bus Bay 5,43.7322,-79.26453,23,"12, 20, 21, 34, 38, 43, 57, 86, 113, 116, 129, 131, 133, 154, 300, 334, 343, 386, 903, 905, 938, 943, 986",5727,0.314,"12, 20, 21, 34, 43, 86, 113, 116, 133, 154, 903, 986",18,23,16,2026-02-18,658.0,Weather Related,0.043,0.783,0.773,True
-254,236,Keele St at Ingram Dr,43.69916,-79.47647,5,"41, 59, 164, 341, 941",581,0.688,"41, 59",4,4,2,2026-01-16,261.0,Weather Related,0.25,0.8,0.764,False
-255,353,Sheppard Ave West at Northover St,43.7414,-79.50195,5,"84, 108, 120, 384, 984",1200,0.333,"84, 108, 984",4,5,4,2026-01-15,240.0,Weather Related,0.2,0.8,0.764,False
-256,379,Pharmacy Ave at Ellesmere Rd,43.75895,-79.31021,5,"67, 95, 395, 995, 996",852,0.469,"67, 95, 995, 996",4,4,3,2026-01-16,10.0,Weather Related,0.0,0.8,0.764,False
-257,552,York Mills Rd at Valley Woods Rd,43.75928,-79.33332,5,"95, 191, 395, 995, 996",847,0.472,"91, 95, 122",4,4,3,2026-03-13,45.0,Weather Related,0.25,0.8,0.764,False
+254,362,Albion Rd at Shendale Dr East Side,43.7233,-79.54838,5,"73, 96, 118, 396, 996",1771,0.226,"73, 96, 118, 996",4,7,0,2024-12-31,1462.0,Diversion,0.857,0.8,0.764,False
+255,103,Danforth Rd at Pilkington Dr,43.70589,-79.26969,5,"16, 17, 113, 117, 300",1009,0.396,"12, 62, 65, 69, 92, 135",4,8,6,2025-12-23,177.0,Weather Related,0.0,0.8,0.764,False
+256,236,Keele St at Ingram Dr,43.69916,-79.47647,5,"41, 59, 164, 341, 941",581,0.688,"41, 59",4,4,2,2026-01-16,261.0,Weather Related,0.25,0.8,0.764,False
+257,557,Middlefield Rd at Steeles Ave East,43.83272,-79.26785,5,"53, 130, 353, 830, 953",643,0.622,"53, 130",4,4,3,2026-03-13,25.0,Weather Related,0.0,0.8,0.764,False
 258,329,Midland Ave at Lawrence Ave East,43.75154,-79.265,5,"54, 57, 154, 354, 954",1024,0.391,"57, 133, 903",4,4,4,2026-02-13,0.0,Weather Related,0.0,0.8,0.764,False
-259,103,Danforth Rd at Pilkington Dr,43.70589,-79.26969,5,"16, 17, 113, 117, 300",1009,0.396,"12, 62, 65, 69, 92, 135",4,8,6,2025-12-23,177.0,Weather Related,0.0,0.8,0.764,False
-260,557,Middlefield Rd at Steeles Ave East,43.83272,-79.26785,5,"53, 130, 353, 830, 953",643,0.622,"53, 130",4,4,3,2026-03-13,25.0,Weather Related,0.0,0.8,0.764,False
-261,362,Albion Rd at Shendale Dr East Side,43.7233,-79.54838,5,"73, 96, 118, 396, 996",1771,0.226,"73, 96, 118, 996",4,7,0,2024-12-31,1462.0,Diversion,0.857,0.8,0.764,False
+259,379,Pharmacy Ave at Ellesmere Rd,43.75895,-79.31021,5,"67, 95, 395, 995, 996",852,0.469,"67, 95, 995, 996",4,4,3,2026-01-16,10.0,Weather Related,0.0,0.8,0.764,False
+260,353,Sheppard Ave West at Northover St,43.7414,-79.50195,5,"84, 108, 120, 384, 984",1200,0.333,"84, 108, 984",4,5,4,2026-01-15,240.0,Weather Related,0.2,0.8,0.764,False
+261,552,York Mills Rd at Valley Woods Rd,43.75928,-79.33332,5,"95, 191, 395, 995, 996",847,0.472,"91, 95, 122",4,4,3,2026-03-13,45.0,Weather Related,0.25,0.8,0.764,False
 262,613,Kipling Station at Bus Bay 5,43.63747,-79.53572,16,"40, 44, 45, 46, 49, 111, 112, 123, 145, 149, 300, 345, 900, 927, 944, 945",2667,0.45,"45, 46, 112, 188, 300, 900, 927, 945",12,14,6,2026-02-24,134.0,Weather Related,0.0,0.75,0.743,True
 263,114,Don Mills Station at Bus Bay 11,43.77527,-79.34659,12,"10, 24, 25, 85, 167, 169, 185, 325, 385, 904, 925, 985",2459,0.366,"25, 85, 167, 185",9,13,6,2026-01-25,207.0,Weather Related,0.0,0.75,0.741,True
 264,118,Dufferin St at Lawrence Ave West,43.71456,-79.45482,8,"29, 52, 59, 329, 352, 400, 929, 952",1607,0.373,"29, 41, 52, 929, 952",6,7,6,2026-01-16,444.0,Weather Related,0.143,0.75,0.737,False
 265,354,Sheppard Ave West at Jane St,43.73933,-79.51318,8,"35, 84, 99, 120, 335, 384, 935, 984",1530,0.392,"35, 84, 935",6,6,4,2026-01-15,32.0,Weather Related,0.0,0.75,0.737,False
 266,619,Victoria Park Station at Bus Bay 5,43.69444,-79.28888,8,"12, 24, 67, 117, 300, 324, 404, 924",947,0.634,"12, 24",6,6,3,2026-01-05,21.0,Weather Related,0.0,0.75,0.737,True
-267,510,Brimley Rd at Steeles Ave East,43.82825,-79.28718,4,"21, 53, 353, 953",758,0.396,"21, 53",3,4,2,2025-12-26,632.0,Diversion,0.5,0.75,0.73,False
-268,61,Dufferin St at Jane Osler Blvd - Yorkdale Shopping Centre,43.7254,-79.45721,4,"18, 29, 329, 929",1063,0.282,"29, 129, 929",3,5,3,2026-01-15,41.0,Weather Related,0.0,0.75,0.73,False
-269,304,Scarlett Rd at Lawrence Ave West,43.6981,-79.5229,4,"52, 79, 352, 952",956,0.314,"52, 79, 952",3,5,4,2026-01-16,55.0,Weather Related,0.0,0.75,0.73,False
-270,536,McNicoll Ave at Markham Rd,43.82375,-79.24878,4,"42, 102, 134, 902",793,0.378,"42, 902",3,4,3,2026-02-18,45.0,Weather Related,0.0,0.75,0.73,False
-271,550,Bayview Ave at Lawrence Ave East - York University Glendon C,43.7276,-79.38208,4,"11, 52, 162, 352",714,0.42,11,3,5,0,2022-02-17,396.0,General Delay,0.2,0.75,0.73,False
+267,550,Bayview Ave at Lawrence Ave East - York University Glendon C,43.7276,-79.38208,4,"11, 52, 162, 352",714,0.42,11,3,5,0,2022-02-17,396.0,General Delay,0.2,0.75,0.73,False
+268,242,Birchmount Rd at Kingston Rd,43.69322,-79.26236,4,"12, 69, 117, 316",424,0.708,"12, 69",3,4,2,2025-12-23,878.0,Diversion,0.5,0.75,0.73,False
+269,510,Brimley Rd at Steeles Ave East,43.82825,-79.28718,4,"21, 53, 353, 953",758,0.396,"21, 53",3,4,2,2025-12-26,632.0,Diversion,0.5,0.75,0.73,False
+270,61,Dufferin St at Jane Osler Blvd - Yorkdale Shopping Centre,43.7254,-79.45721,4,"18, 29, 329, 929",1063,0.282,"29, 129, 929",3,5,3,2026-01-15,41.0,Weather Related,0.0,0.75,0.73,False
+271,210,Kipling Ave at Belfield Rd - Etobicoke North GO Station,43.70477,-79.56338,4,"45, 145, 345, 945",449,0.668,"45, 945",3,4,1,2026-01-15,221.0,Diversion,0.5,0.75,0.73,True
 272,269,Lawrence Ave West at Avenue Rd,43.72248,-79.41445,4,"52, 61, 352, 952",1215,0.247,"52, 61",3,3,2,2026-09-02,45.0,Weather Related,0.333,0.75,0.73,False
-273,400,Sheppard Ave East at Old Leslie St - Leslie Station,43.77122,-79.36645,4,"51, 151, 185, 385",710,0.423,"34, 51, 95",3,4,3,2026-01-25,374.0,Weather Related,0.0,0.75,0.73,True
-274,429,Steeles Ave East at Bayview Ave West Side,43.80312,-79.39745,4,"11, 53, 353, 953",683,0.439,"11, 53, 953",3,6,6,2026-03-13,792.0,Weather Related,0.0,0.75,0.73,False
-275,210,Kipling Ave at Belfield Rd - Etobicoke North GO Station,43.70477,-79.56338,4,"45, 145, 345, 945",449,0.668,"45, 945",3,4,1,2026-01-15,221.0,Diversion,0.5,0.75,0.73,True
-276,242,Birchmount Rd at Kingston Rd,43.69322,-79.26236,4,"12, 69, 117, 316",424,0.708,"12, 69",3,4,2,2025-12-23,878.0,Diversion,0.5,0.75,0.73,False
+273,536,McNicoll Ave at Markham Rd,43.82375,-79.24878,4,"42, 102, 134, 902",793,0.378,"42, 902",3,4,3,2026-02-18,45.0,Weather Related,0.0,0.75,0.73,False
+274,304,Scarlett Rd at Lawrence Ave West,43.6981,-79.5229,4,"52, 79, 352, 952",956,0.314,"52, 79, 952",3,5,4,2026-01-16,55.0,Weather Related,0.0,0.75,0.73,False
+275,400,Sheppard Ave East at Old Leslie St - Leslie Station,43.77122,-79.36645,4,"51, 151, 185, 385",710,0.423,"34, 51, 95",3,4,3,2026-01-25,374.0,Weather Related,0.0,0.75,0.73,True
+276,429,Steeles Ave East at Bayview Ave West Side,43.80312,-79.39745,4,"11, 53, 353, 953",683,0.439,"11, 53, 953",3,6,6,2026-03-13,792.0,Weather Related,0.0,0.75,0.73,False
 277,328,Ellesmere Rd at Midland Ave,43.76792,-79.27094,11,"38, 57, 95, 129, 131, 133, 395, 903, 938, 995, 996",2013,0.397,"57, 95, 395, 903, 904, 939, 996",8,10,8,2026-02-18,67.0,Weather Related,0.0,0.727,0.722,False
 278,91,Pioneer Village Station Bus Bay 4,43.77687,-79.50946,11,"35, 41, 60, 84, 106, 108, 166, 335, 353, 935, 960",2435,0.329,"35, 41, 60, 106, 108, 935, 960",8,12,7,2026-02-24,625.0,Weather Related,0.083,0.727,0.722,True
 279,615,Scarborough Centre Station at Bus Bay 9,43.77452,-79.25762,18,"9, 16, 21, 38, 43, 129, 130, 131, 132, 133, 134, 169, 406, 903, 904, 938, 939, 996",2586,0.503,"21, 38, 43, 129, 130, 131, 133, 134, 903, 904",13,15,7,2026-02-18,93.0,Weather Related,0.0,0.722,0.72,True
 280,343,Eglinton Ave East at Victoria Park Ave,43.72399,-79.30213,7,"24, 34, 70, 91, 324, 334, 924",1699,0.294,"24, 34, 70",5,5,3,2026-01-29,145.0,Weather Related,0.4,0.714,0.711,False
-281,393,Sheppard Ave East at Brian Dr West Side,43.77474,-79.33169,7,"24, 85, 167, 169, 385, 904, 985",933,0.536,"167, 904, 985",5,5,3,2026-02-18,842.0,Weather Related,0.0,0.714,0.711,False
-282,147,Eglinton Ave West at Marlee Ave,43.69804,-79.43931,7,"34, 63, 90, 109, 164, 334, 363",895,0.559,"23, 63, 90, 110",5,5,3,2026-01-25,53.0,Weather Related,0.0,0.714,0.711,False
-283,496,Steeles Ave East at Warden Ave,43.81989,-79.32458,7,"17, 53, 68, 324, 353, 953, 968",1373,0.364,"17, 60, 68",5,5,2,2026-01-15,52.0,Diversion,0.4,0.714,0.711,False
-284,611,Jane Station at Bus Bay 4,43.64999,-79.48391,7,"26, 27, 55, 149, 300, 335, 935",828,0.604,"55, 935",5,5,2,2026-04-25,100.0,Operations,0.0,0.714,0.711,True
-285,127,Dufferin St at King St West,43.63804,-79.42701,3,"29, 329, 929",1108,0.181,"29, 929",2,2,1,2025-04-02,30.0,General Delay,0.0,0.667,0.685,False
-286,128,Dufferin St at St Clair Ave West,43.67793,-79.44304,3,"29, 329, 929",554,0.361,29,2,2,1,2025-02-06,4.0,Mechanical,0.0,0.667,0.685,False
-287,105,Davisville Ave at Acacia Rd,43.70005,-79.38821,3,"11, 28, 74",933,0.214,"11, 28",2,2,2,2026-02-05,0.0,Weather Related,0.0,0.667,0.685,False
-288,620,Dufferin St at Queen St West,43.64221,-79.4286,3,"29, 329, 929",554,0.361,"29, 929",2,3,1,2025-12-26,178.0,Diversion,0.667,0.667,0.685,False
-289,39,Old Mill Station at Bus Bay 2,43.64972,-79.49502,3,"66, 149, 300",420,0.476,66,2,2,1,2026-03-13,49.0,Operations,0.0,0.667,0.685,True
-290,314,Markham Rd at Nugget Ave,43.79865,-79.24149,3,"102, 131, 902",580,0.345,"131, 902",2,2,2,2026-02-18,37.0,Weather Related,0.0,0.667,0.685,False
-291,629,Renforth Station,43.6636,-79.59053,3,"32, 112, 334",513,0.39,"32, 112",2,2,2,2026-02-24,11.0,Weather Related,0.0,0.667,0.685,True
-292,35,Yonge St at Bloor St West - Bloor Station,43.67042,-79.3867,3,"97, 300, 320",226,0.885,300,2,2,1,2025-02-16,333.0,Diversion,0.5,0.667,0.685,True
-293,131,Dundas St West at Shaver Ave South,43.63212,-79.54458,3,"111, 112, 123",654,0.306,"112, 123",2,2,1,2025-02-16,42.0,Mechanical,0.0,0.667,0.685,False
-294,133,Eglinton Ave East at Bermondsey Rd,43.72581,-79.31392,3,"34, 91, 334",390,0.513,"34, 91",2,2,1,2025-01-28,130.0,Diversion,0.5,0.667,0.685,False
-295,291,Lawrence Ave East at Orton Park Rd,43.76407,-79.20551,3,"54, 354, 954",462,0.433,"54, 86",2,2,0,2023-12-18,29.0,General Delay,0.0,0.667,0.685,False
-296,168,Finch Ave West at Milvan Dr,43.75094,-79.55225,3,"119, 166, 336",144,1.389,36,2,2,0,2022-02-17,22.0,Mechanical,0.0,0.667,0.685,False
-297,164,Finch Ave East at Seneca Hill Dr - Opposite Seneca College,43.79344,-79.35063,3,"39, 339, 939",823,0.243,"39, 939",2,3,0,2024-01-12,9.0,General Delay,0.0,0.667,0.685,False
-298,599,Steeles Ave East at Staines Rd,43.84073,-79.23277,3,"53, 353, 953",212,0.943,"53, 925",2,2,2,2026-02-13,33.0,Weather Related,0.0,0.667,0.685,False
-299,444,Victoria Park Ave at Sloane Ave,43.7387,-79.30842,3,"24, 91, 324",406,0.493,91,2,2,1,2025-04-02,352.0,General Delay,0.0,0.667,0.685,False
-300,223,Finch Ave West at Wilmington Ave,43.77011,-79.46125,3,"36, 104, 336",717,0.279,"36, 104",2,2,1,2025-02-27,254.0,Diversion,0.5,0.667,0.685,False
+281,147,Eglinton Ave West at Marlee Ave,43.69804,-79.43931,7,"34, 63, 90, 109, 164, 334, 363",895,0.559,"23, 63, 90, 110",5,5,3,2026-01-25,53.0,Weather Related,0.0,0.714,0.711,False
+282,611,Jane Station at Bus Bay 4,43.64999,-79.48391,7,"26, 27, 55, 149, 300, 335, 935",828,0.604,"55, 935",5,5,2,2026-04-25,100.0,Operations,0.0,0.714,0.711,True
+283,393,Sheppard Ave East at Brian Dr West Side,43.77474,-79.33169,7,"24, 85, 167, 169, 385, 904, 985",933,0.536,"167, 904, 985",5,5,3,2026-02-18,842.0,Weather Related,0.0,0.714,0.711,False
+284,496,Steeles Ave East at Warden Ave,43.81989,-79.32458,7,"17, 53, 68, 324, 353, 953, 968",1373,0.364,"17, 60, 68",5,5,2,2026-01-15,52.0,Diversion,0.4,0.714,0.711,False
+285,11,Bathurst St at Dupont St,43.67314,-79.41435,3,"7, 26, 307",363,0.551,7,2,2,2,2025-02-16,10.0,Weather Related,0.0,0.667,0.685,False
+286,18,Bathurst St at Horsham Ave,43.76855,-79.44168,3,"7, 160, 307",342,0.585,160,2,2,2,2025-02-27,0.0,Weather Related,0.0,0.667,0.685,False
+287,571,Colonel Samuel Park at Opposite Humber College Cottages C-M,43.59504,-79.51637,3,"44, 345, 944",1055,0.19,44,2,2,1,2025-04-02,10.0,Investigation,0.0,0.667,0.685,False
+288,105,Davisville Ave at Acacia Rd,43.70005,-79.38821,3,"11, 28, 74",933,0.214,"11, 28",2,2,2,2026-02-05,0.0,Weather Related,0.0,0.667,0.685,False
+289,127,Dufferin St at King St West,43.63804,-79.42701,3,"29, 329, 929",1108,0.181,"29, 929",2,2,1,2025-04-02,30.0,General Delay,0.0,0.667,0.685,False
+290,620,Dufferin St at Queen St West,43.64221,-79.4286,3,"29, 329, 929",554,0.361,"29, 929",2,3,1,2025-12-26,178.0,Diversion,0.667,0.667,0.685,False
+291,128,Dufferin St at St Clair Ave West,43.67793,-79.44304,3,"29, 329, 929",554,0.361,29,2,2,1,2025-02-06,4.0,Mechanical,0.0,0.667,0.685,False
+292,131,Dundas St West at Shaver Ave South,43.63212,-79.54458,3,"111, 112, 123",654,0.306,"112, 123",2,2,1,2025-02-16,42.0,Mechanical,0.0,0.667,0.685,False
+293,133,Eglinton Ave East at Bermondsey Rd,43.72581,-79.31392,3,"34, 91, 334",390,0.513,"34, 91",2,2,1,2025-01-28,130.0,Diversion,0.5,0.667,0.685,False
+294,164,Finch Ave East at Seneca Hill Dr - Opposite Seneca College,43.79344,-79.35063,3,"39, 339, 939",823,0.243,"39, 939",2,3,0,2024-01-12,9.0,General Delay,0.0,0.667,0.685,False
+295,168,Finch Ave West at Milvan Dr,43.75094,-79.55225,3,"119, 166, 336",144,1.389,36,2,2,0,2022-02-17,22.0,Mechanical,0.0,0.667,0.685,False
+296,223,Finch Ave West at Wilmington Ave,43.77011,-79.46125,3,"36, 104, 336",717,0.279,"36, 104",2,2,1,2025-02-27,254.0,Diversion,0.5,0.667,0.685,False
+297,564,Ian MacDonald Blvd at The Chimneystack Rd,43.77649,-79.50124,3,"41, 335, 341",263,0.76,"41, 60",2,2,1,2026-01-15,18.0,Mechanical,0.0,0.667,0.685,False
+298,246,Kingston Rd at Ravine Dr,43.73163,-79.22481,3,"12, 86, 102",474,0.422,"12, 102",2,2,2,2026-01-15,37.0,Weather Related,0.0,0.667,0.685,False
+299,284,Lawrence Ave East at Ben Stanton Blvd East Side,43.75684,-79.23935,3,"54, 154, 354",986,0.203,"54, 154",2,2,1,2026-01-16,5.0,Diversion,0.5,0.667,0.685,False
+300,291,Lawrence Ave East at Orton Park Rd,43.76407,-79.20551,3,"54, 354, 954",462,0.433,"54, 86",2,2,0,2023-12-18,29.0,General Delay,0.0,0.667,0.685,False
 301,256,Le Page Crt at Keele St,43.75775,-79.48957,3,"41, 101, 341",328,0.61,"41, 107",2,2,1,2025-01-28,20.0,Collision - Ttc,0.0,0.667,0.685,False
-302,246,Kingston Rd at Ravine Dr,43.73163,-79.22481,3,"12, 86, 102",474,0.422,"12, 102",2,2,2,2026-01-15,37.0,Weather Related,0.0,0.667,0.685,False
-303,571,Colonel Samuel Park at Opposite Humber College Cottages C-M,43.59504,-79.51637,3,"44, 345, 944",1055,0.19,44,2,2,1,2025-04-02,10.0,Investigation,0.0,0.667,0.685,False
-304,284,Lawrence Ave East at Ben Stanton Blvd East Side,43.75684,-79.23935,3,"54, 154, 354",986,0.203,"54, 154",2,2,1,2026-01-16,5.0,Diversion,0.5,0.667,0.685,False
-305,564,Ian MacDonald Blvd at The Chimneystack Rd,43.77649,-79.50124,3,"41, 335, 341",263,0.76,"41, 60",2,2,1,2026-01-15,18.0,Mechanical,0.0,0.667,0.685,False
-306,565,McNicoll Ave at McCowan Rd,43.81797,-79.27198,3,"42, 129, 316",474,0.422,129,2,2,2,2025-12-09,0.0,Weather Related,0.0,0.667,0.685,False
+302,314,Markham Rd at Nugget Ave,43.79865,-79.24149,3,"102, 131, 902",580,0.345,"131, 902",2,2,2,2026-02-18,37.0,Weather Related,0.0,0.667,0.685,False
+303,565,McNicoll Ave at McCowan Rd,43.81797,-79.27198,3,"42, 129, 316",474,0.422,129,2,2,2,2025-12-09,0.0,Weather Related,0.0,0.667,0.685,False
+304,338,Oakwood Ave at St Clair Ave West,43.67964,-79.43544,3,"63, 161, 363",1052,0.19,"63, 161",2,3,2,2025-02-27,28.0,Weather Related,0.0,0.667,0.685,False
+305,39,Old Mill Station at Bus Bay 2,43.64972,-79.49502,3,"66, 149, 300",420,0.476,66,2,2,1,2026-03-13,49.0,Operations,0.0,0.667,0.685,True
+306,629,Renforth Station,43.6636,-79.59053,3,"32, 112, 334",513,0.39,"32, 112",2,2,2,2026-02-24,11.0,Weather Related,0.0,0.667,0.685,True
 307,357,Sheppard Ave West at Rivalda Rd,43.73481,-79.53374,3,"84, 384, 984",426,0.469,"84, 927",2,2,1,2025-02-13,33.0,Operations,0.0,0.667,0.685,False
-308,338,Oakwood Ave at St Clair Ave West,43.67964,-79.43544,3,"63, 161, 363",1052,0.19,"63, 161",2,3,2,2025-02-27,28.0,Weather Related,0.0,0.667,0.685,False
+308,599,Steeles Ave East at Staines Rd,43.84073,-79.23277,3,"53, 353, 953",212,0.943,"53, 925",2,2,2,2026-02-13,33.0,Weather Related,0.0,0.667,0.685,False
 309,339,Vaughan Rd at Oakwood Ave,43.69245,-79.44053,3,"63, 90, 363",541,0.37,"63, 90",2,2,1,2026-03-13,40.0,General Delay,0.0,0.667,0.685,False
-310,11,Bathurst St at Dupont St,43.67314,-79.41435,3,"7, 26, 307",363,0.551,7,2,2,2,2025-02-16,10.0,Weather Related,0.0,0.667,0.685,False
-311,18,Bathurst St at Horsham Ave,43.76855,-79.44168,3,"7, 160, 307",342,0.585,160,2,2,2,2025-02-27,0.0,Weather Related,0.0,0.667,0.685,False
-312,227,Elmhurst Dr at Islington Ave,43.72321,-79.55873,6,"37, 96, 337, 396, 937, 996",838,0.477,"36, 96",4,4,3,2026-02-10,15.0,Weather Related,0.0,0.667,0.679,False
-313,62,Dufferin St at Finch Ave West,43.76888,-79.46684,6,"36, 104, 105, 329, 336, 939",920,0.435,"36, 104, 939",4,5,1,2026-02-10,710.0,Diversion,0.6,0.667,0.679,False
+310,444,Victoria Park Ave at Sloane Ave,43.7387,-79.30842,3,"24, 91, 324",406,0.493,91,2,2,1,2025-04-02,352.0,General Delay,0.0,0.667,0.685,False
+311,35,Yonge St at Bloor St West - Bloor Station,43.67042,-79.3867,3,"97, 300, 320",226,0.885,300,2,2,1,2025-02-16,333.0,Diversion,0.5,0.667,0.685,True
+312,62,Dufferin St at Finch Ave West,43.76888,-79.46684,6,"36, 104, 105, 329, 336, 939",920,0.435,"36, 104, 939",4,5,1,2026-02-10,710.0,Diversion,0.6,0.667,0.679,False
+313,227,Elmhurst Dr at Islington Ave,43.72321,-79.55873,6,"37, 96, 337, 396, 937, 996",838,0.477,"36, 96",4,4,3,2026-02-10,15.0,Weather Related,0.0,0.667,0.679,False
 314,263,Steeles Ave West at Islington Ave,43.76427,-79.57488,9,"37, 60, 166, 337, 353, 373, 384, 937, 960",987,0.608,"37, 600",6,13,10,2026-01-15,378.0,Weather Related,0.154,0.667,0.676,False
-315,275,St Clair Ave West at Jane St,43.66635,-79.49133,8,"27, 40, 55, 79, 189, 335, 340, 935",1326,0.377,"30, 35, 40, 55, 79",5,8,7,2026-01-16,528.0,Weather Related,0.125,0.625,0.646,False
-316,326,McCowan Rd at Ellesmere Rd,43.77198,-79.25119,8,"16, 38, 95, 133, 316, 395, 406, 995",1134,0.441,"16, 38, 95, 133",5,5,5,2026-01-15,164.0,Weather Related,0.0,0.625,0.646,False
-317,85,O'Connor Dr at Rivercourt Blvd,43.69355,-79.34886,5,"8, 25, 72, 100, 325",1153,0.26,"8, 25",3,3,3,2026-02-10,25.0,Weather Related,0.0,0.6,0.639,False
-318,233,Jane St at Woolner Ave,43.67089,-79.49336,5,"27, 79, 189, 335, 935",1020,0.294,"71, 79, 189",3,3,1,2025-12-10,197.0,Diversion,0.667,0.6,0.639,False
-319,351,Rogers Rd at Keele St,43.68188,-79.47184,5,"41, 161, 168, 341, 941",636,0.472,"89, 161, 989",3,3,3,2026-01-16,0.0,Weather Related,0.0,0.6,0.639,False
-320,179,Trethewey Dr at Jane St,43.69826,-79.50231,5,"35, 79, 158, 335, 935",1540,0.195,"32, 35",3,3,2,2026-01-15,20.0,Weather Related,0.0,0.6,0.639,False
-321,296,Lawrence Ave West at Bathurst St,43.7191,-79.42992,5,"7, 52, 307, 352, 952",946,0.317,7,3,3,3,2026-01-15,0.0,Weather Related,0.0,0.6,0.639,False
-322,609,Dundas West Station at Bus Bay 1,43.65692,-79.4532,5,"40, 168, 300, 340, 402",767,0.391,"40, 168",3,3,1,2025-01-28,35.0,Mechanical,0.0,0.6,0.639,True
-323,55,Coxwell Station at Bus Bay 1,43.68315,-79.32301,5,"22, 70, 300, 322, 404",1094,0.274,"22, 31, 70, 300",3,4,4,2025-12-29,15.0,Weather Related,0.0,0.6,0.639,True
-324,294,Lawrence Ave East at Warden Ave,43.74535,-79.29477,5,"54, 68, 354, 954, 968",768,0.391,"54, 968",3,4,3,2026-01-26,16.0,Weather Related,0.0,0.6,0.639,False
-325,531,Steeles Ave E at McCowan Rd West Side,43.83088,-79.27568,5,"53, 129, 316, 353, 953",1455,0.206,129,3,3,2,2026-01-16,145.0,Weather Related,0.0,0.6,0.639,False
-326,465,Wilson Ave at Ridge Rd West Side,43.72376,-79.49463,5,"96, 118, 119, 165, 396",1620,0.185,"96, 165, 396",3,4,4,2025-12-26,80.0,Weather Related,0.0,0.6,0.639,False
-327,150,Eglinton Ave West at Scarlett Rd,43.68385,-79.51229,5,"32, 73, 79, 334, 405",430,0.698,"32, 73, 79",3,3,1,2026-03-13,44.0,Mechanical,0.0,0.6,0.639,False
-328,522,Warden Ave at Danforth Rd South Side,43.6962,-79.27441,5,"68, 69, 113, 135, 300",581,0.516,135,3,3,3,2026-01-25,42.0,Weather Related,0.0,0.6,0.639,False
+315,326,McCowan Rd at Ellesmere Rd,43.77198,-79.25119,8,"16, 38, 95, 133, 316, 395, 406, 995",1134,0.441,"16, 38, 95, 133",5,5,5,2026-01-15,164.0,Weather Related,0.0,0.625,0.646,False
+316,275,St Clair Ave West at Jane St,43.66635,-79.49133,8,"27, 40, 55, 79, 189, 335, 340, 935",1326,0.377,"30, 35, 40, 55, 79",5,8,7,2026-01-16,528.0,Weather Related,0.125,0.625,0.646,False
+317,55,Coxwell Station at Bus Bay 1,43.68315,-79.32301,5,"22, 70, 300, 322, 404",1094,0.274,"22, 31, 70, 300",3,4,4,2025-12-29,15.0,Weather Related,0.0,0.6,0.639,True
+318,609,Dundas West Station at Bus Bay 1,43.65692,-79.4532,5,"40, 168, 300, 340, 402",767,0.391,"40, 168",3,3,1,2025-01-28,35.0,Mechanical,0.0,0.6,0.639,True
+319,150,Eglinton Ave West at Scarlett Rd,43.68385,-79.51229,5,"32, 73, 79, 334, 405",430,0.698,"32, 73, 79",3,3,1,2026-03-13,44.0,Mechanical,0.0,0.6,0.639,False
+320,72,Front St West at Bay St,43.64632,-79.37854,5,"19, 97, 114, 121, 320",1288,0.233,"6, 72, 97",3,4,1,2025-02-18,257.0,Diversion,0.5,0.6,0.639,False
+321,233,Jane St at Woolner Ave,43.67089,-79.49336,5,"27, 79, 189, 335, 935",1020,0.294,"71, 79, 189",3,3,1,2025-12-10,197.0,Diversion,0.667,0.6,0.639,False
+322,541,Kingston Rd at Brimley Rd West Side,43.71838,-79.24067,5,"12, 69, 86, 102, 316",317,0.946,"12, 69, 201",3,3,3,2026-05-24,292.0,Weather Related,0.0,0.6,0.639,False
+323,294,Lawrence Ave East at Warden Ave,43.74535,-79.29477,5,"54, 68, 354, 954, 968",768,0.391,"54, 968",3,4,3,2026-01-26,16.0,Weather Related,0.0,0.6,0.639,False
+324,296,Lawrence Ave West at Bathurst St,43.7191,-79.42992,5,"7, 52, 307, 352, 952",946,0.317,7,3,3,3,2026-01-15,0.0,Weather Related,0.0,0.6,0.639,False
+325,498,McCowan Rd at Finch Ave East,43.80816,-79.26675,5,"39, 129, 316, 339, 939",1039,0.289,"39, 129",3,3,3,2026-02-19,49.0,Weather Related,0.0,0.6,0.639,False
+326,85,O'Connor Dr at Rivercourt Blvd,43.69355,-79.34886,5,"8, 25, 72, 100, 325",1153,0.26,"8, 25",3,3,3,2026-02-10,25.0,Weather Related,0.0,0.6,0.639,False
+327,351,Rogers Rd at Keele St,43.68188,-79.47184,5,"41, 161, 168, 341, 941",636,0.472,"89, 161, 989",3,3,3,2026-01-16,0.0,Weather Related,0.0,0.6,0.639,False
+328,392,Sheppard Ave East at Birchmount Rd,43.78104,-79.29811,5,"17, 85, 385, 904, 985",732,0.41,"17, 904",3,3,3,2026-02-18,76.0,Weather Related,0.0,0.6,0.639,False
 329,396,Sheppard Ave East at Markham Rd,43.79388,-79.23883,5,"85, 102, 385, 902, 985",973,0.308,"85, 134",3,3,0,2023-03-04,11.0,General Delay,0.0,0.6,0.639,False
-330,541,Kingston Rd at Brimley Rd West Side,43.71838,-79.24067,5,"12, 69, 86, 102, 316",317,0.946,"12, 69, 201",3,3,3,2026-05-24,292.0,Weather Related,0.0,0.6,0.639,False
-331,392,Sheppard Ave East at Birchmount Rd,43.78104,-79.29811,5,"17, 85, 385, 904, 985",732,0.41,"17, 904",3,3,3,2026-02-18,76.0,Weather Related,0.0,0.6,0.639,False
-332,72,Front St West at Bay St,43.64632,-79.37854,5,"19, 97, 114, 121, 320",1288,0.233,"6, 72, 97",3,4,1,2025-02-18,257.0,Diversion,0.5,0.6,0.639,False
-333,431,Steeles Ave West at Dufferin St,43.78721,-79.47,5,"60, 105, 329, 353, 960",889,0.337,"14, 60, 960",3,4,3,2026-01-15,0.0,Weather Related,0.0,0.6,0.639,False
-334,498,McCowan Rd at Finch Ave East,43.80816,-79.26675,5,"39, 129, 316, 339, 939",1039,0.289,"39, 129",3,3,3,2026-02-19,49.0,Weather Related,0.0,0.6,0.639,False
-335,299,Weston Rd at Little Ave,43.70052,-79.51928,5,"52, 79, 89, 158, 352",1161,0.258,89,3,3,3,2026-02-03,0.0,Weather Related,0.0,0.6,0.639,False
+330,531,Steeles Ave E at McCowan Rd West Side,43.83088,-79.27568,5,"53, 129, 316, 353, 953",1455,0.206,129,3,3,2,2026-01-16,145.0,Weather Related,0.0,0.6,0.639,False
+331,431,Steeles Ave West at Dufferin St,43.78721,-79.47,5,"60, 105, 329, 353, 960",889,0.337,"14, 60, 960",3,4,3,2026-01-15,0.0,Weather Related,0.0,0.6,0.639,False
+332,179,Trethewey Dr at Jane St,43.69826,-79.50231,5,"35, 79, 158, 335, 935",1540,0.195,"32, 35",3,3,2,2026-01-15,20.0,Weather Related,0.0,0.6,0.639,False
+333,522,Warden Ave at Danforth Rd South Side,43.6962,-79.27441,5,"68, 69, 113, 135, 300",581,0.516,135,3,3,3,2026-01-25,42.0,Weather Related,0.0,0.6,0.639,False
+334,299,Weston Rd at Little Ave,43.70052,-79.51928,5,"52, 79, 89, 158, 352",1161,0.258,89,3,3,3,2026-02-03,0.0,Weather Related,0.0,0.6,0.639,False
+335,465,Wilson Ave at Ridge Rd West Side,43.72376,-79.49463,5,"96, 118, 119, 165, 396",1620,0.185,"96, 165, 396",3,4,4,2025-12-26,80.0,Weather Related,0.0,0.6,0.639,False
 336,188,Morningside Ave at Ellesmere Rd,43.78492,-79.19543,10,"12, 38, 95, 116, 154, 334, 395, 905, 938, 995",1814,0.331,"38, 95, 116, 905, 995",6,8,5,2026-03-13,243.0,Weather Related,0.125,0.6,0.624,False
-337,126,Dufferin St at Glengrove Ave,43.70901,-79.45362,2,"29, 329",311,0.322,29,1,1,1,2025-12-10,8.0,Weather Related,0.0,0.5,0.622,False
-338,119,Dufferin St at Bowie Ave,43.69802,-79.45127,2,"29, 329",311,0.322,29,1,1,0,2015-03-03,1.0,Mechanical,0.0,0.5,0.622,False
-339,99,Coxwell Ave at Fairford Ave,43.67552,-79.32045,2,"22, 322",260,0.385,22,1,1,1,2025-02-19,0.0,Weather Related,0.0,0.5,0.622,False
-340,117,16 The Donway East - Opposite Don Mills Collegiate,43.73605,-79.34064,2,"51, 403",65,1.538,25,1,1,1,2026-01-15,13.0,Weather Related,0.0,0.5,0.622,False
-341,66,Dupont St at Dovercourt Rd,43.66967,-79.43272,2,"26, 161",307,0.326,161,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.5,0.622,False
-342,566,McNicoll Ave at Midland Ave,43.81457,-79.2922,2,"42, 57",375,0.267,42,1,1,1,2026-01-15,9.0,Weather Related,0.0,0.5,0.622,False
-343,556,Mimico Ave at Lake Shore Blvd West West Side,43.61382,-79.48938,2,"76, 80",407,0.246,76,1,1,0,2019-03-04,6.0,Utilized Off Route,0.0,0.5,0.622,False
-344,570,Corporate Dr at Lee Centre Dr (West) West Side,43.78048,-79.24728,2,"134, 903",335,0.299,134,1,1,1,2025-12-26,0.0,Weather Related,0.0,0.5,0.622,False
-345,311,Markham Rd at Blakemanor Blvd South Side,43.75089,-79.2222,2,"102, 902",556,0.18,102,1,1,0,2023-03-10,410.0,Diversion,1.0,0.5,0.622,False
-346,229,Islington Ave at St Andrews Blvd,43.70133,-79.54866,2,"37, 337",255,0.392,37,1,1,0,2023-03-04,0.0,Collision - Ttc,0.0,0.5,0.622,False
-347,322,Martin Grove Rd at Longbourne Dr,43.68103,-79.56611,2,"46, 111",233,0.429,111,1,1,0,2022-01-18,0.0,General Delay,0.0,0.5,0.622,False
-348,67,Dupont St at Lansdowne Ave,43.66672,-79.44648,2,"26, 47",458,0.218,47,1,1,1,2025-02-16,20.0,Weather Related,0.0,0.5,0.622,False
-349,108,Don Mills Rd at Bond Ave,43.74647,-79.34606,2,"25, 325",288,0.347,25,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
-350,107,Dawes Rd at Park Vista,43.69793,-79.29706,2,"23, 404",494,0.202,23,1,1,0,2019-04-14,337.0,Diversion,1.0,0.5,0.622,False
-351,109,Don Mills Rd at Cliffwood Rd (North),43.80617,-79.35578,2,"25, 325",286,0.35,25,1,1,0,2024-02-15,0.0,General Delay,0.0,0.5,0.622,False
-352,315,Markham Rd at Painted Post Dr,43.76754,-79.22831,2,"102, 902",556,0.18,902,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.5,0.622,False
-353,375,Neptune Dr at Rajah St,43.73191,-79.43872,2,"109, 400",131,0.763,109,1,1,0,2022-01-20,0.0,General Delay,0.0,0.5,0.622,False
-354,568,Progress Ave at Milner Ave,43.78949,-79.23355,2,"132, 134",255,0.392,134,1,1,1,2026-01-15,15.0,Weather Related,0.0,0.5,0.622,False
-355,575,Exhibition Loop,43.63633,-79.41537,2,"307, 363",50,2.0,29,1,1,0,2024-07-16,8.0,Utilized Off Route,0.0,0.5,0.622,False
-356,65,Dupont St at Christie St,43.67161,-79.42152,2,"26, 126",192,0.521,126,1,1,0,2015-02-17,826.0,Diversion,1.0,0.5,0.622,False
-357,281,Lansdowne Ave at Dundas St West,43.64996,-79.43972,2,"47, 402",724,0.138,47,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.5,0.622,False
-358,282,Lansdowne Ave at Queen St West,43.64079,-79.43666,2,"47, 402",543,0.184,47,1,1,1,2025-02-06,0.0,Weather Related,0.0,0.5,0.622,False
-359,280,Lansdowne Ave at Davenport Rd,43.67137,-79.44829,2,"47, 127",460,0.217,47,1,1,1,2025-02-08,19.0,Weather Related,0.0,0.5,0.622,False
-360,279,Lake Shore Blvd West at Thirtieth St,43.59547,-79.52966,2,"110, 345",74,1.351,110,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.5,0.622,False
-361,360,St Clair Ave East at Inglewood Dr,43.68966,-79.38666,2,"74, 88",286,0.35,88,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.5,0.622,False
-362,277,East Ave at Tudor Glen Cres,43.78998,-79.13563,2,"85, 385",148,0.676,85,1,1,0,2016-04-04,249.0,Diversion,1.0,0.5,0.622,False
-363,361,Albion Rd at Arcot Blvd North Side,43.72704,-79.55211,2,"73, 118",263,0.38,118,1,1,0,2020-01-12,735.0,Diversion,1.0,0.5,0.622,False
-364,77,Main St at Gerrard St East,43.68399,-79.30015,2,"64, 135",314,0.318,64,1,1,1,2025-02-18,0.0,Weather Related,0.0,0.5,0.622,False
-365,391,Sheppard Ave East at Aragon Ave,43.77943,-79.30445,2,"85, 385",291,0.344,85,1,1,1,2026-01-29,0.0,Weather Related,0.0,0.5,0.622,False
-366,409,Victoria Park Ave at Patrick Blvd North Side,43.77794,-79.32426,2,"24, 169",293,0.341,24,1,1,1,2026-02-21,10.0,Weather Related,0.0,0.5,0.622,False
-367,239,Kennedy Rd at Radnor Ave,43.74594,-79.27361,2,"43, 343",361,0.277,43,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.5,0.622,False
-368,385,The Queensway at The East Mall,43.61648,-79.54631,2,"80, 123",268,0.373,123,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.5,0.622,False
-369,517,McCowan Rd at Milliken Wells Shopping Centre,43.82592,-79.27554,2,"129, 316",422,0.237,129,1,1,0,2020-02-06,17.0,General Delay,0.0,0.5,0.622,False
-370,527,Park Lawn Rd at Lake Shore Blvd West,43.62278,-79.48131,2,"66, 80",271,0.369,66,1,1,1,2025-02-16,0.0,Weather Related,0.0,0.5,0.622,False
-371,540,Littles Rd at Sewells Rd North Side,43.8191,-79.20534,2,"39, 131",233,0.429,39,1,2,2,2025-02-18,34.0,Weather Related,0.0,0.5,0.622,False
-372,241,Kennedy Rd at Wickware Gate,43.75372,-79.27674,2,"43, 343",361,0.277,43,1,1,1,2026-02-18,0.0,Weather Related,0.0,0.5,0.622,False
-373,423,Humber College Blvd at Finch Ave West South Side,43.73394,-79.60985,2,"96, 927",384,0.26,96,1,1,0,2022-08-15,49.0,Diversion,1.0,0.5,0.622,False
-374,438,Victoria Park Ave at Curlew Dr South Side,43.74747,-79.3118,2,"24, 324",346,0.289,24,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
+337,484,1183 Finch Ave West,43.76513,-79.48311,2,"36, 336",419,0.239,106,1,1,1,2026-09-02,20.0,Weather Related,0.0,0.5,0.622,False
+338,117,16 The Donway East - Opposite Don Mills Collegiate,43.73605,-79.34064,2,"51, 403",65,1.538,25,1,1,1,2026-01-15,13.0,Weather Related,0.0,0.5,0.622,False
+339,286,2216 Lawrence Ave East,43.74911,-79.27901,2,"54, 354",397,0.252,"54, 600",1,2,2,2025-02-17,46.0,Weather Related,0.0,0.5,0.622,False
+340,60,4610 Dufferin St,43.77199,-79.4669,2,"105, 329",87,1.149,939,1,1,1,2025-02-19,14.0,Weather Related,0.0,0.5,0.622,False
+341,361,Albion Rd at Arcot Blvd North Side,43.72704,-79.55211,2,"73, 118",263,0.38,118,1,1,0,2020-01-12,735.0,Diversion,1.0,0.5,0.622,False
+342,206,Albion Rd at Carrier Dr,43.74552,-79.61427,2,"73, 96",265,0.377,96,1,1,1,2026-01-16,20.0,Weather Related,0.0,0.5,0.622,False
+343,3,Bathurst St at Alcina Ave,43.68017,-79.41722,2,"7, 307",267,0.375,7,1,1,1,2025-04-08,10.0,Weather Related,0.0,0.5,0.622,False
+344,628,Bathurst St at Ava Rd,43.6989,-79.4257,2,"7, 307",267,0.375,7,1,1,1,2025-02-13,10.0,Weather Related,0.0,0.5,0.622,False
+345,34,Bloor St East at Sherbourne St,43.67245,-79.37676,2,"75, 300",456,0.219,75,1,1,0,2022-04-15,246.0,Diversion,1.0,0.5,0.622,False
+346,37,Bloor St West at Dovercourt Rd,43.66126,-79.42917,2,"161, 300",210,0.476,161,1,1,0,2023-02-23,14.0,Mechanical,0.0,0.5,0.622,False
+347,507,Brimley Rd at Oakridge Dr,43.72541,-79.24346,2,"12, 316",182,0.549,12,1,1,1,2025-12-23,25.0,Weather Related,0.0,0.5,0.622,False
+348,51,Christie Station North Side,43.66406,-79.41841,2,"126, 300",166,0.602,126,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.5,0.622,True
+349,570,Corporate Dr at Lee Centre Dr (West) West Side,43.78048,-79.24728,2,"134, 903",335,0.299,134,1,1,1,2025-12-26,0.0,Weather Related,0.0,0.5,0.622,False
+350,501,Cosburn Ave at Greenwood Ave,43.69201,-79.33781,2,"87, 322",260,0.385,87,1,1,0,2019-02-13,5.0,Investigation,0.0,0.5,0.622,False
+351,502,Cosburn Ave at Roosevelt Rd West Side,43.6932,-79.33264,2,"87, 322",260,0.385,87,1,1,0,2021-12-17,18.0,General Delay,0.0,0.5,0.622,False
+352,99,Coxwell Ave at Fairford Ave,43.67552,-79.32045,2,"22, 322",260,0.385,22,1,1,1,2025-02-19,0.0,Weather Related,0.0,0.5,0.622,False
+353,271,Coxwell Ave at O'Connor Dr,43.69764,-79.3293,2,"8, 70",492,0.203,70,1,1,1,2025-12-10,15.0,Weather Related,0.0,0.5,0.622,False
+354,215,Davenport Rd at Symington Ave,43.67073,-79.453,2,"127, 168",276,0.362,168,1,1,0,2023-03-08,0.0,General Delay,0.0,0.5,0.622,False
+355,107,Dawes Rd at Park Vista,43.69793,-79.29706,2,"23, 404",494,0.202,23,1,1,0,2019-04-14,337.0,Diversion,1.0,0.5,0.622,False
+356,108,Don Mills Rd at Bond Ave,43.74647,-79.34606,2,"25, 325",288,0.347,25,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
+357,109,Don Mills Rd at Cliffwood Rd (North),43.80617,-79.35578,2,"25, 325",286,0.35,25,1,1,0,2024-02-15,0.0,General Delay,0.0,0.5,0.622,False
+358,308,Doncliffe Loop at Glen Echo Rd,43.73467,-79.40028,2,"74, 103",154,0.649,74,1,1,0,2018-04-15,25.0,Utilized Off Route,0.0,0.5,0.622,False
+359,119,Dufferin St at Bowie Ave,43.69802,-79.45127,2,"29, 329",311,0.322,29,1,1,0,2015-03-03,1.0,Mechanical,0.0,0.5,0.622,False
+360,126,Dufferin St at Glengrove Ave,43.70901,-79.45362,2,"29, 329",311,0.322,29,1,1,1,2025-12-10,8.0,Weather Related,0.0,0.5,0.622,False
+361,669,Dundas St West at Cordova Ave East Side,43.64876,-79.5284,2,"40, 50",235,0.426,40,1,1,1,2026-01-15,22.0,Weather Related,0.0,0.5,0.622,False
+362,511,Dundas St West at Highway 427,43.62903,-79.55498,2,"112, 123",230,0.435,900,1,1,0,2023-02-15,216.0,Diversion,1.0,0.5,0.622,False
+363,64,Dupont St at Bedford Rd,43.67612,-79.40058,2,"19, 26",288,0.347,19,1,1,1,2026-01-25,25.0,Weather Related,0.0,0.5,0.622,False
+364,65,Dupont St at Christie St,43.67161,-79.42152,2,"26, 126",192,0.521,126,1,1,0,2015-02-17,826.0,Diversion,1.0,0.5,0.622,False
+365,66,Dupont St at Dovercourt Rd,43.66967,-79.43272,2,"26, 161",307,0.326,161,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.5,0.622,False
+366,67,Dupont St at Lansdowne Ave,43.66672,-79.44648,2,"26, 47",458,0.218,47,1,1,1,2025-02-16,20.0,Weather Related,0.0,0.5,0.622,False
+367,277,East Ave at Tudor Glen Cres,43.78998,-79.13563,2,"85, 385",148,0.676,85,1,1,0,2016-04-04,249.0,Diversion,1.0,0.5,0.622,False
+368,139,Eglinton Ave East at Rosemount Dr,43.73082,-79.27388,2,"34, 334",151,0.662,334,1,1,0,2019-10-27,30.0,Diversion,1.0,0.5,0.622,False
+369,142,Eglinton Ave West at Castle Knock Rd,43.70406,-79.4114,2,"34, 334",153,0.654,32,1,1,0,2020-12-09,11.0,Mechanical,0.0,0.5,0.622,False
+370,143,Eglinton Ave West at Glen Cedar Rd,43.69973,-79.43112,2,"34, 334",174,0.575,32,1,1,1,2025-11-09,12.0,Weather Related,0.0,0.5,0.622,False
+371,670,Eglinton Ave West at Russell Rd,43.68106,-79.53341,2,"32, 334",252,0.397,32,1,1,1,2025-12-23,30.0,Weather Related,0.0,0.5,0.622,False
+372,575,Exhibition Loop,43.63633,-79.41537,2,"307, 363",50,2.0,29,1,1,0,2024-07-16,8.0,Utilized Off Route,0.0,0.5,0.622,False
+373,165,Finch Ave East at Trudy Rd East Side,43.79083,-79.36296,2,"39, 339",345,0.29,131,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.5,0.622,False
+374,176,Guildwood Pkwy at Chancery Lane,43.7479,-79.1948,2,"116, 334",428,0.234,905,1,1,1,2025-12-10,8.0,Weather Related,0.0,0.5,0.622,False
 375,177,Guildwood Pkwy at Schubert Dr,43.75027,-79.18632,2,"116, 334",286,0.35,116,1,1,1,2026-09-02,7.0,Weather Related,0.0,0.5,0.622,False
-376,472,Yonge St at Alcorn Ave - Summerhill Station,43.6822,-79.39178,2,"97, 320",156,0.641,97,1,1,1,2025-09-04,0.0,Weather Related,0.0,0.5,0.622,True
+376,423,Humber College Blvd at Finch Ave West South Side,43.73394,-79.60985,2,"96, 927",384,0.26,96,1,1,0,2022-08-15,49.0,Diversion,1.0,0.5,0.622,False
 377,424,Humber College Blvd at Lynmont Rd,43.73196,-79.59597,2,"96, 336",340,0.294,96,1,1,1,2025-04-08,0.0,Weather Related,0.0,0.5,0.622,False
-378,165,Finch Ave East at Trudy Rd East Side,43.79083,-79.36296,2,"39, 339",345,0.29,131,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.5,0.622,False
-379,528,Yorkland Blvd (South) at Consumers Rd West Side,43.77241,-79.33226,2,"24, 167",127,0.787,167,1,1,1,2026-02-21,78.0,Weather Related,0.0,0.5,0.622,False
-380,271,Coxwell Ave at O'Connor Dr,43.69764,-79.3293,2,"8, 70",492,0.203,70,1,1,1,2025-12-10,15.0,Weather Related,0.0,0.5,0.622,False
-381,286,2216 Lawrence Ave East,43.74911,-79.27901,2,"54, 354",397,0.252,"54, 600",1,2,2,2025-02-17,46.0,Weather Related,0.0,0.5,0.622,False
-382,377,Parliament St at Gerrard St East,43.662,-79.36702,2,"65, 365",486,0.206,65,1,1,0,2023-11-09,9.0,Mechanical,0.0,0.5,0.622,False
-383,378,Parliament St at King St East,43.65272,-79.36322,2,"65, 365",487,0.205,121,1,1,0,2019-01-31,1.0,Diversion,1.0,0.5,0.622,False
-384,586,Sheppard Ave East at Rainbow Ridge Ave,43.80728,-79.16292,2,"85, 385",148,0.676,85,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.5,0.622,False
-385,579,Morningview Trail at Sewells Rd,43.81986,-79.20086,2,"39, 131",202,0.495,39,1,1,1,2025-12-26,237.0,Weather Related,0.0,0.5,0.622,False
-386,330,Midland Ave at Progress Ave,43.77295,-79.273,2,"43, 57",284,0.352,57,1,1,0,2023-07-24,65.0,Diversion,1.0,0.5,0.622,False
-387,308,Doncliffe Loop at Glen Echo Rd,43.73467,-79.40028,2,"74, 103",154,0.649,74,1,1,0,2018-04-15,25.0,Utilized Off Route,0.0,0.5,0.622,False
-388,336,Mt Pleasant Rd at St Clair Ave East North Side,43.69044,-79.38316,2,"74, 88",286,0.35,88,1,1,0,2022-01-18,0.0,Security,0.0,0.5,0.622,False
-389,340,O'Connor Dr at Amsterdam Ave,43.71414,-79.30596,2,"70, 91",208,0.481,70,1,1,1,2026-01-27,0.0,Weather Related,0.0,0.5,0.622,False
-390,344,Ossington Ave at Churchill Ave,43.65194,-79.42174,2,"63, 363",403,0.248,63,1,1,1,2026-03-31,176.0,Weather Related,0.0,0.5,0.622,False
-391,87,Rathburn Rd at Haliburton Ave,43.65899,-79.54653,2,"46, 48",252,0.397,46,1,1,0,2022-02-17,395.0,General Delay,0.0,0.5,0.622,False
-392,89,Rathburn Rd at The West Mall,43.65294,-79.57267,2,"48, 112",285,0.351,112,1,1,0,2022-02-02,144.0,Diversion,1.0,0.5,0.622,False
+378,178,Islington Ave at Ambleside Ave,43.62921,-79.51696,2,"110, 337",265,0.377,110,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.5,0.622,False
+379,229,Islington Ave at St Andrews Blvd,43.70133,-79.54866,2,"37, 337",255,0.392,37,1,1,0,2023-03-04,0.0,Collision - Ttc,0.0,0.5,0.622,False
+380,239,Kennedy Rd at Radnor Ave,43.74594,-79.27361,2,"43, 343",361,0.277,43,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.5,0.622,False
+381,241,Kennedy Rd at Wickware Gate,43.75372,-79.27674,2,"43, 343",361,0.277,43,1,1,1,2026-02-18,0.0,Weather Related,0.0,0.5,0.622,False
+382,252,Kipling Ave at Jutland Rd,43.62711,-79.52916,2,"44, 345",314,0.318,188,1,1,0,2018-01-12,8.0,General Delay,0.0,0.5,0.622,False
+383,279,Lake Shore Blvd West at Thirtieth St,43.59547,-79.52966,2,"110, 345",74,1.351,110,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.5,0.622,False
+384,280,Lansdowne Ave at Davenport Rd,43.67137,-79.44829,2,"47, 127",460,0.217,47,1,1,1,2025-02-08,19.0,Weather Related,0.0,0.5,0.622,False
+385,281,Lansdowne Ave at Dundas St West,43.64996,-79.43972,2,"47, 402",724,0.138,47,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.5,0.622,False
+386,282,Lansdowne Ave at Queen St West,43.64079,-79.43666,2,"47, 402",543,0.184,47,1,1,1,2025-02-06,0.0,Weather Related,0.0,0.5,0.622,False
+387,540,Littles Rd at Sewells Rd North Side,43.8191,-79.20534,2,"39, 131",233,0.429,39,1,2,2,2025-02-18,34.0,Weather Related,0.0,0.5,0.622,False
+388,184,Main St at Doncaster Ave,43.69171,-79.30332,2,"62, 87",486,0.206,87,1,1,0,2023-03-04,720.0,General Delay,0.0,0.5,0.622,False
+389,77,Main St at Gerrard St East,43.68399,-79.30015,2,"64, 135",314,0.318,64,1,1,1,2025-02-18,0.0,Weather Related,0.0,0.5,0.622,False
+390,311,Markham Rd at Blakemanor Blvd South Side,43.75089,-79.2222,2,"102, 902",556,0.18,102,1,1,0,2023-03-10,410.0,Diversion,1.0,0.5,0.622,False
+391,315,Markham Rd at Painted Post Dr,43.76754,-79.22831,2,"102, 902",556,0.18,902,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.5,0.622,False
+392,322,Martin Grove Rd at Longbourne Dr,43.68103,-79.56611,2,"46, 111",233,0.429,111,1,1,0,2022-01-18,0.0,General Delay,0.0,0.5,0.622,False
 393,325,Martin Grove Rd at Waterbury Dr,43.68787,-79.56932,2,"46, 52",420,0.238,111,1,1,0,2022-01-18,13.0,Mechanical,0.0,0.5,0.622,False
-394,602,Strachan Ave at East Liberty St,43.63944,-79.41108,2,"63, 363",205,0.488,63,1,1,1,2025-01-28,0.0,Weather Related,0.0,0.5,0.622,False
-395,596,Opposite 2900 Warden Ave - Bridlewood Mall,43.79826,-79.31703,2,"68, 324",238,0.42,68,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.5,0.622,False
-396,3,Bathurst St at Alcina Ave,43.68017,-79.41722,2,"7, 307",267,0.375,7,1,1,1,2025-04-08,10.0,Weather Related,0.0,0.5,0.622,False
-397,645,Steeles Ave East at Ferrier St East Side,43.81853,-79.32938,2,"53, 353",392,0.255,53,1,1,0,2024-03-22,6.0,Collision - Ttc,0.0,0.5,0.622,False
-398,670,Eglinton Ave West at Russell Rd,43.68106,-79.53341,2,"32, 334",252,0.397,32,1,1,1,2025-12-23,30.0,Weather Related,0.0,0.5,0.622,False
-399,672,Yonge St at Gerrard St West South Side,43.65876,-79.38197,2,"97, 320",312,0.321,97,1,1,1,2025-04-08,0.0,Weather Related,0.0,0.5,0.622,False
-400,628,Bathurst St at Ava Rd,43.6989,-79.4257,2,"7, 307",267,0.375,7,1,1,1,2025-02-13,10.0,Weather Related,0.0,0.5,0.622,False
-401,501,Cosburn Ave at Greenwood Ave,43.69201,-79.33781,2,"87, 322",260,0.385,87,1,1,0,2019-02-13,5.0,Investigation,0.0,0.5,0.622,False
-402,500,Neilson Rd at McLevin Ave,43.80913,-79.22154,2,"133, 334",209,0.478,133,1,1,0,2023-03-04,10.0,Mechanical,0.0,0.5,0.622,False
-403,631,Sheppard Ave East at Wilfred Ave,43.7651,-79.39468,2,"185, 385",128,0.781,185,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
-404,617,St George Station at Bus Bay 2,43.66885,-79.39809,2,"26, 300",166,0.602,26,1,1,1,2025-02-18,0.0,Weather Related,0.0,0.5,0.622,True
-405,34,Bloor St East at Sherbourne St,43.67245,-79.37676,2,"75, 300",456,0.219,75,1,1,0,2022-04-15,246.0,Diversion,1.0,0.5,0.622,False
-406,64,Dupont St at Bedford Rd,43.67612,-79.40058,2,"19, 26",288,0.347,19,1,1,1,2026-01-25,25.0,Weather Related,0.0,0.5,0.622,False
-407,667,Steeles Ave E at Fenton Rd West Side,43.82723,-79.29208,2,"53, 353",385,0.26,53,1,1,0,2024-07-16,19.0,Mechanical,0.0,0.5,0.622,False
-408,669,Dundas St West at Cordova Ave East Side,43.64876,-79.5284,2,"40, 50",235,0.426,40,1,1,1,2026-01-15,22.0,Weather Related,0.0,0.5,0.622,False
-409,37,Bloor St West at Dovercourt Rd,43.66126,-79.42917,2,"161, 300",210,0.476,161,1,1,0,2023-02-23,14.0,Mechanical,0.0,0.5,0.622,False
-410,623,The Queensway at South Kingsway,43.63534,-79.47396,2,"77, 80",166,0.602,77,1,1,0,2024-02-15,15.0,General Delay,0.0,0.5,0.622,False
-411,625,Parliament St at Dundas St East,43.65945,-79.36598,2,"65, 365",243,0.412,65,1,1,0,2022-02-18,12.0,Diversion,1.0,0.5,0.622,False
-412,60,4610 Dufferin St,43.77199,-79.4669,2,"105, 329",87,1.149,939,1,1,1,2025-02-19,14.0,Weather Related,0.0,0.5,0.622,False
-413,503,Morningside Ave at Old Finch Ave,43.81917,-79.21792,2,"39, 116",425,0.235,133,1,1,1,2025-12-28,0.0,Weather Related,0.0,0.5,0.622,False
-414,454,Wellesley St East at Sherbourne St,43.66704,-79.37465,2,"75, 94",498,0.201,94,1,1,0,2023-05-29,17.0,Security,0.0,0.5,0.622,False
-415,511,Dundas St West at Highway 427,43.62903,-79.55498,2,"112, 123",230,0.435,900,1,1,0,2023-02-15,216.0,Diversion,1.0,0.5,0.622,False
-416,507,Brimley Rd at Oakridge Dr,43.72541,-79.24346,2,"12, 316",182,0.549,12,1,1,1,2025-12-23,25.0,Weather Related,0.0,0.5,0.622,False
-417,222,Opposite 625 Finch Ave West,43.77176,-79.45321,2,"36, 336",419,0.239,36,1,1,1,2026-02-21,10.0,Weather Related,0.0,0.5,0.622,False
-418,484,1183 Finch Ave West,43.76513,-79.48311,2,"36, 336",419,0.239,106,1,1,1,2026-09-02,20.0,Weather Related,0.0,0.5,0.622,False
-419,502,Cosburn Ave at Roosevelt Rd West Side,43.6932,-79.33264,2,"87, 322",260,0.385,87,1,1,0,2021-12-17,18.0,General Delay,0.0,0.5,0.622,False
-420,442,Victoria Park Ave at Pawnee Ave,43.79818,-79.33383,2,"24, 39",307,0.326,24,1,1,0,2019-12-01,7.0,Mechanical,0.0,0.5,0.622,False
-421,206,Albion Rd at Carrier Dr,43.74552,-79.61427,2,"73, 96",265,0.377,96,1,1,1,2026-01-16,20.0,Weather Related,0.0,0.5,0.622,False
-422,215,Davenport Rd at Symington Ave,43.67073,-79.453,2,"127, 168",276,0.362,168,1,1,0,2023-03-08,0.0,General Delay,0.0,0.5,0.622,False
-423,448,Warden Ave at Comstock Rd,43.72164,-79.28508,2,"68, 968",288,0.347,68,1,1,1,2025-12-26,36.0,Weather Related,0.0,0.5,0.622,False
-424,446,Warden Ave at Ashtonbee Rd,43.73071,-79.28876,2,"68, 968",288,0.347,68,1,1,1,2025-01-28,0.0,Weather Related,0.0,0.5,0.622,False
-425,139,Eglinton Ave East at Rosemount Dr,43.73082,-79.27388,2,"34, 334",151,0.662,334,1,1,0,2019-10-27,30.0,Diversion,1.0,0.5,0.622,False
-426,143,Eglinton Ave West at Glen Cedar Rd,43.69973,-79.43112,2,"34, 334",174,0.575,32,1,1,1,2025-11-09,12.0,Weather Related,0.0,0.5,0.622,False
-427,252,Kipling Ave at Jutland Rd,43.62711,-79.52916,2,"44, 345",314,0.318,188,1,1,0,2018-01-12,8.0,General Delay,0.0,0.5,0.622,False
-428,397,Sheppard Ave East at Massie St West Side,43.79251,-79.24523,2,"85, 385",291,0.344,85,1,1,0,2018-04-14,16.0,Investigation,0.0,0.5,0.622,False
-429,478,Yonge St at Kempford Blvd,43.77707,-79.41502,2,"97, 320",147,0.68,97,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
-430,474,Yonge St at William Carson Cres,43.74731,-79.40746,2,"97, 320",147,0.68,320,1,2,0,2017-02-26,142.0,Investigation,0.5,0.5,0.622,False
-431,176,Guildwood Pkwy at Chancery Lane,43.7479,-79.1948,2,"116, 334",428,0.234,905,1,1,1,2025-12-10,8.0,Weather Related,0.0,0.5,0.622,False
-432,142,Eglinton Ave West at Castle Knock Rd,43.70406,-79.4114,2,"34, 334",153,0.654,32,1,1,0,2020-12-09,11.0,Mechanical,0.0,0.5,0.622,False
-433,184,Main St at Doncaster Ave,43.69171,-79.30332,2,"62, 87",486,0.206,87,1,1,0,2023-03-04,720.0,General Delay,0.0,0.5,0.622,False
-434,178,Islington Ave at Ambleside Ave,43.62921,-79.51696,2,"110, 337",265,0.377,110,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.5,0.622,False
-435,51,Christie Station North Side,43.66406,-79.41841,2,"126, 300",166,0.602,126,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.5,0.622,True
+394,517,McCowan Rd at Milliken Wells Shopping Centre,43.82592,-79.27554,2,"129, 316",422,0.237,129,1,1,0,2020-02-06,17.0,General Delay,0.0,0.5,0.622,False
+395,566,McNicoll Ave at Midland Ave,43.81457,-79.2922,2,"42, 57",375,0.267,42,1,1,1,2026-01-15,9.0,Weather Related,0.0,0.5,0.622,False
+396,330,Midland Ave at Progress Ave,43.77295,-79.273,2,"43, 57",284,0.352,57,1,1,0,2023-07-24,65.0,Diversion,1.0,0.5,0.622,False
+397,556,Mimico Ave at Lake Shore Blvd West West Side,43.61382,-79.48938,2,"76, 80",407,0.246,76,1,1,0,2019-03-04,6.0,Utilized Off Route,0.0,0.5,0.622,False
+398,503,Morningside Ave at Old Finch Ave,43.81917,-79.21792,2,"39, 116",425,0.235,133,1,1,1,2025-12-28,0.0,Weather Related,0.0,0.5,0.622,False
+399,579,Morningview Trail at Sewells Rd,43.81986,-79.20086,2,"39, 131",202,0.495,39,1,1,1,2025-12-26,237.0,Weather Related,0.0,0.5,0.622,False
+400,336,Mt Pleasant Rd at St Clair Ave East North Side,43.69044,-79.38316,2,"74, 88",286,0.35,88,1,1,0,2022-01-18,0.0,Security,0.0,0.5,0.622,False
+401,500,Neilson Rd at McLevin Ave,43.80913,-79.22154,2,"133, 334",209,0.478,133,1,1,0,2023-03-04,10.0,Mechanical,0.0,0.5,0.622,False
+402,375,Neptune Dr at Rajah St,43.73191,-79.43872,2,"109, 400",131,0.763,109,1,1,0,2022-01-20,0.0,General Delay,0.0,0.5,0.622,False
+403,340,O'Connor Dr at Amsterdam Ave,43.71414,-79.30596,2,"70, 91",208,0.481,70,1,1,1,2026-01-27,0.0,Weather Related,0.0,0.5,0.622,False
+404,596,Opposite 2900 Warden Ave - Bridlewood Mall,43.79826,-79.31703,2,"68, 324",238,0.42,68,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.5,0.622,False
+405,222,Opposite 625 Finch Ave West,43.77176,-79.45321,2,"36, 336",419,0.239,36,1,1,1,2026-02-21,10.0,Weather Related,0.0,0.5,0.622,False
+406,344,Ossington Ave at Churchill Ave,43.65194,-79.42174,2,"63, 363",403,0.248,63,1,1,1,2026-03-31,176.0,Weather Related,0.0,0.5,0.622,False
+407,527,Park Lawn Rd at Lake Shore Blvd West,43.62278,-79.48131,2,"66, 80",271,0.369,66,1,1,1,2025-02-16,0.0,Weather Related,0.0,0.5,0.622,False
+408,625,Parliament St at Dundas St East,43.65945,-79.36598,2,"65, 365",243,0.412,65,1,1,0,2022-02-18,12.0,Diversion,1.0,0.5,0.622,False
+409,377,Parliament St at Gerrard St East,43.662,-79.36702,2,"65, 365",486,0.206,65,1,1,0,2023-11-09,9.0,Mechanical,0.0,0.5,0.622,False
+410,378,Parliament St at King St East,43.65272,-79.36322,2,"65, 365",487,0.205,121,1,1,0,2019-01-31,1.0,Diversion,1.0,0.5,0.622,False
+411,568,Progress Ave at Milner Ave,43.78949,-79.23355,2,"132, 134",255,0.392,134,1,1,1,2026-01-15,15.0,Weather Related,0.0,0.5,0.622,False
+412,87,Rathburn Rd at Haliburton Ave,43.65899,-79.54653,2,"46, 48",252,0.397,46,1,1,0,2022-02-17,395.0,General Delay,0.0,0.5,0.622,False
+413,89,Rathburn Rd at The West Mall,43.65294,-79.57267,2,"48, 112",285,0.351,112,1,1,0,2022-02-02,144.0,Diversion,1.0,0.5,0.622,False
+414,391,Sheppard Ave East at Aragon Ave,43.77943,-79.30445,2,"85, 385",291,0.344,85,1,1,1,2026-01-29,0.0,Weather Related,0.0,0.5,0.622,False
+415,397,Sheppard Ave East at Massie St West Side,43.79251,-79.24523,2,"85, 385",291,0.344,85,1,1,0,2018-04-14,16.0,Investigation,0.0,0.5,0.622,False
+416,586,Sheppard Ave East at Rainbow Ridge Ave,43.80728,-79.16292,2,"85, 385",148,0.676,85,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.5,0.622,False
+417,631,Sheppard Ave East at Wilfred Ave,43.7651,-79.39468,2,"185, 385",128,0.781,185,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
+418,360,St Clair Ave East at Inglewood Dr,43.68966,-79.38666,2,"74, 88",286,0.35,88,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.5,0.622,False
+419,617,St George Station at Bus Bay 2,43.66885,-79.39809,2,"26, 300",166,0.602,26,1,1,1,2025-02-18,0.0,Weather Related,0.0,0.5,0.622,True
+420,667,Steeles Ave E at Fenton Rd West Side,43.82723,-79.29208,2,"53, 353",385,0.26,53,1,1,0,2024-07-16,19.0,Mechanical,0.0,0.5,0.622,False
+421,645,Steeles Ave East at Ferrier St East Side,43.81853,-79.32938,2,"53, 353",392,0.255,53,1,1,0,2024-03-22,6.0,Collision - Ttc,0.0,0.5,0.622,False
+422,602,Strachan Ave at East Liberty St,43.63944,-79.41108,2,"63, 363",205,0.488,63,1,1,1,2025-01-28,0.0,Weather Related,0.0,0.5,0.622,False
+423,623,The Queensway at South Kingsway,43.63534,-79.47396,2,"77, 80",166,0.602,77,1,1,0,2024-02-15,15.0,General Delay,0.0,0.5,0.622,False
+424,385,The Queensway at The East Mall,43.61648,-79.54631,2,"80, 123",268,0.373,123,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.5,0.622,False
+425,438,Victoria Park Ave at Curlew Dr South Side,43.74747,-79.3118,2,"24, 324",346,0.289,24,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
+426,409,Victoria Park Ave at Patrick Blvd North Side,43.77794,-79.32426,2,"24, 169",293,0.341,24,1,1,1,2026-02-21,10.0,Weather Related,0.0,0.5,0.622,False
+427,442,Victoria Park Ave at Pawnee Ave,43.79818,-79.33383,2,"24, 39",307,0.326,24,1,1,0,2019-12-01,7.0,Mechanical,0.0,0.5,0.622,False
+428,446,Warden Ave at Ashtonbee Rd,43.73071,-79.28876,2,"68, 968",288,0.347,68,1,1,1,2025-01-28,0.0,Weather Related,0.0,0.5,0.622,False
+429,448,Warden Ave at Comstock Rd,43.72164,-79.28508,2,"68, 968",288,0.347,68,1,1,1,2025-12-26,36.0,Weather Related,0.0,0.5,0.622,False
+430,454,Wellesley St East at Sherbourne St,43.66704,-79.37465,2,"75, 94",498,0.201,94,1,1,0,2023-05-29,17.0,Security,0.0,0.5,0.622,False
+431,472,Yonge St at Alcorn Ave - Summerhill Station,43.6822,-79.39178,2,"97, 320",156,0.641,97,1,1,1,2025-09-04,0.0,Weather Related,0.0,0.5,0.622,True
+432,672,Yonge St at Gerrard St West South Side,43.65876,-79.38197,2,"97, 320",312,0.321,97,1,1,1,2025-04-08,0.0,Weather Related,0.0,0.5,0.622,False
+433,478,Yonge St at Kempford Blvd,43.77707,-79.41502,2,"97, 320",147,0.68,97,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.5,0.622,False
+434,474,Yonge St at William Carson Cres,43.74731,-79.40746,2,"97, 320",147,0.68,320,1,2,0,2017-02-26,142.0,Investigation,0.5,0.5,0.622,False
+435,528,Yorkland Blvd (South) at Consumers Rd West Side,43.77241,-79.33226,2,"24, 167",127,0.787,167,1,1,1,2026-02-21,78.0,Weather Related,0.0,0.5,0.622,False
 436,145,Eglinton Ave West at Jane St,43.68455,-79.49862,7,"27, 32, 35, 73, 334, 335, 935",1135,0.352,"32, 35",4,4,3,2026-01-15,34.0,Weather Related,0.0,0.571,0.611,False
 437,421,Ellesmere Rd at Kennedy Rd,43.76604,-79.28091,7,"43, 95, 343, 395, 943, 995, 996",1189,0.336,"43, 129, 903, 995",4,5,5,2026-01-16,40.0,Weather Related,0.0,0.571,0.611,False
 438,411,Weston Rd at Albion Rd South Side,43.71711,-79.53767,9,"73, 89, 96, 118, 165, 373, 396, 989, 996",2375,0.211,"36, 89, 96, 165",5,5,1,2026-01-16,337.0,Operations,0.2,0.556,0.593,False
-439,224,Gervais Dr at Wynford Dr South Side,43.72316,-79.33648,4,"54, 100, 162, 191",442,0.452,100,2,2,2,2026-01-25,0.0,Weather Related,0.0,0.5,0.587,False
-440,298,Lawrence Ave West at Culford Rd,43.70636,-79.48754,4,"52, 59, 352, 952",833,0.24,52,2,2,2,2026-01-15,18.0,Weather Related,0.0,0.5,0.587,False
-441,666,Finch Ave West at Signet Dr,43.75328,-79.53603,4,"84, 99, 119, 336",178,1.124,"36, 99",2,2,1,2026-01-16,21.0,Mechanical,0.0,0.5,0.587,False
-442,622,Queens Quay East at Dockside Dr,43.64496,-79.36557,4,"65, 75, 114, 365",723,0.277,"19, 72",2,2,0,2023-05-30,27.0,Collision - Ttc,0.0,0.5,0.587,False
+439,207,Albion Rd at Martin Grove Rd,43.74199,-79.59406,4,"46, 73, 396, 927",527,0.38,927,2,2,1,2025-04-02,10.0,Investigation,0.0,0.5,0.587,False
+440,148,Eglinton Ave West at Martin Grove Rd,43.67461,-79.56295,4,"32, 46, 111, 334",642,0.312,"32, 111",2,2,2,2026-01-15,0.0,Weather Related,0.0,0.5,0.587,False
+441,419,Ellesmere Rd at Brimley Rd,43.76999,-79.26129,4,"21, 95, 395, 995",589,0.34,"95, 129",2,2,1,2026-01-16,354.0,General Delay,0.0,0.5,0.587,False
+442,163,Finch Ave East at Pharmacy Ave,43.7943,-79.326,4,"39, 167, 339, 939",723,0.277,"39, 939",2,2,0,2024-12-23,21.0,Investigation,0.0,0.5,0.587,False
 443,661,Finch Ave West and Islington Ave,43.74615,-79.56872,4,"37, 336, 337, 937",230,0.87,36,2,2,0,2024-08-17,7.0,General Delay,0.0,0.5,0.587,False
-444,483,Sherway Gardens Rd at Sherway Gate (Mall) West Side,43.61,-79.5582,4,"15, 80, 123, 315",1113,0.18,"15, 123",2,2,1,2025-02-13,49.0,Mechanical,0.0,0.5,0.587,False
+444,542,Finch Ave West at Kipling Ave,43.74321,-79.58222,4,"45, 336, 345, 945",585,0.342,"36, 45",2,3,2,2026-01-15,35.0,Weather Related,0.333,0.5,0.587,False
 445,167,Finch Ave West at Martin Grove Rd,43.73676,-79.59232,4,"46, 336, 396, 927",440,0.455,"46, 927",2,2,2,2026-01-26,32.0,Weather Related,0.0,0.5,0.587,False
-446,163,Finch Ave East at Pharmacy Ave,43.7943,-79.326,4,"39, 167, 339, 939",723,0.277,"39, 939",2,2,0,2024-12-23,21.0,Investigation,0.0,0.5,0.587,False
-447,207,Albion Rd at Martin Grove Rd,43.74199,-79.59406,4,"46, 73, 396, 927",527,0.38,927,2,2,1,2025-04-02,10.0,Investigation,0.0,0.5,0.587,False
-448,148,Eglinton Ave West at Martin Grove Rd,43.67461,-79.56295,4,"32, 46, 111, 334",642,0.312,"32, 111",2,2,2,2026-01-15,0.0,Weather Related,0.0,0.5,0.587,False
-449,419,Ellesmere Rd at Brimley Rd,43.76999,-79.26129,4,"21, 95, 395, 995",589,0.34,"95, 129",2,2,1,2026-01-16,354.0,General Delay,0.0,0.5,0.587,False
-450,382,Pharmacy Ave at Steeles Ave East,43.81678,-79.33658,4,"53, 167, 353, 953",582,0.344,"53, 167",2,2,1,2026-01-16,107.0,General Delay,0.0,0.5,0.587,False
+446,666,Finch Ave West at Signet Dr,43.75328,-79.53603,4,"84, 99, 119, 336",178,1.124,"36, 99",2,2,1,2026-01-16,21.0,Mechanical,0.0,0.5,0.587,False
+447,224,Gervais Dr at Wynford Dr South Side,43.72316,-79.33648,4,"54, 100, 162, 191",442,0.452,100,2,2,2,2026-01-25,0.0,Weather Related,0.0,0.5,0.587,False
+448,298,Lawrence Ave West at Culford Rd,43.70636,-79.48754,4,"52, 59, 352, 952",833,0.24,52,2,2,2,2026-01-15,18.0,Weather Related,0.0,0.5,0.587,False
+449,310,Maple Leaf Dr at Jane St,43.7093,-79.50533,4,"35, 59, 335, 935",637,0.314,"35, 59",2,2,2,2025-02-13,42.0,Weather Related,0.0,0.5,0.587,False
+450,323,Martin Grove Rd at Mercury Rd,43.72612,-79.58674,4,"46, 96, 396, 996",477,0.419,"46, 96",2,3,1,2026-01-16,125.0,Operations,0.0,0.5,0.587,False
 451,79,McCowan Rd at Commander Blvd,43.79618,-79.26192,4,"129, 130, 169, 316",687,0.291,"129, 130",2,2,2,2026-01-15,52.0,Weather Related,0.0,0.5,0.587,False
-452,542,Finch Ave West at Kipling Ave,43.74321,-79.58222,4,"45, 336, 345, 945",585,0.342,"36, 45",2,3,2,2026-01-15,35.0,Weather Related,0.333,0.5,0.587,False
-453,310,Maple Leaf Dr at Jane St,43.7093,-79.50533,4,"35, 59, 335, 935",637,0.314,"35, 59",2,2,2,2025-02-13,42.0,Weather Related,0.0,0.5,0.587,False
-454,323,Martin Grove Rd at Mercury Rd,43.72612,-79.58674,4,"46, 96, 396, 996",477,0.419,"46, 96",2,3,1,2026-01-16,125.0,Operations,0.0,0.5,0.587,False
-455,101,Yonge St at Cummer Ave,43.78725,-79.41636,6,"42, 53, 60, 97, 125, 320",1359,0.221,"42, 60",3,4,2,2026-02-21,78.0,Mechanical,0.0,0.5,0.568,False
-456,75,St Clair Ave East at Kingston Rd West Side,43.72264,-79.23616,6,"9, 12, 69, 86, 102, 902",1461,0.205,"69, 86, 902",3,3,3,2026-02-10,0.0,Weather Related,0.0,0.5,0.568,False
-457,627,Humber College Bus Terminal,43.7288,-79.6047,6,"37, 96, 336, 906, 927, 996",1149,0.261,"96, 996",3,3,1,2025-04-02,90.0,Mechanical,0.333,0.5,0.568,False
-458,450,Warden Ave at Finch Ave East,43.79654,-79.31566,6,"39, 68, 324, 339, 939, 968",902,0.333,"39, 53, 68",3,3,1,2025-12-09,342.0,Diversion,0.333,0.5,0.568,False
-459,290,McCowan Rd at Lawrence Ave East (Scarborough General Hospita,43.75532,-79.24603,6,"16, 54, 154, 316, 354, 954",814,0.369,"54, 154",3,4,4,2025-02-27,0.0,Weather Related,0.0,0.5,0.568,False
-460,458,Jane St at Bala Ave,43.69054,-79.50078,6,"35, 73, 89, 335, 935, 989",1415,0.212,"32, 935",3,3,2,2026-01-15,54.0,Weather Related,0.0,0.5,0.568,False
-461,48,Caledonia Rd at Lawrence Ave West,43.71156,-79.46664,6,"18, 52, 59, 352, 400, 952",874,0.343,47,3,4,3,2026-02-06,40.0,Weather Related,0.0,0.5,0.568,False
-462,312,Markham Rd at Ellesmere Rd,43.77639,-79.23162,8,"38, 95, 102, 133, 395, 902, 938, 995",1474,0.271,"38, 95, 102",4,5,2,2026-01-15,34.0,Mechanical,0.0,0.5,0.556,False
-463,402,Sheppard Ave East at Yonge St,43.76148,-79.411,8,"84, 97, 98, 185, 320, 384, 385, 984",830,0.482,"84, 95, 185, 984",4,8,7,2026-02-18,93.0,Weather Related,0.0,0.5,0.556,False
-464,22,Bathurst St at Wilson Ave,43.73758,-79.43411,8,"7, 96, 160, 165, 307, 396, 400, 996",1751,0.228,"96, 160, 996",4,4,3,2026-02-10,20.0,Weather Related,0.0,0.5,0.556,False
-465,612,Keele Station at Bus Bay 4,43.65537,-79.4598,8,"41, 80, 89, 189, 300, 341, 941, 989",896,0.446,"41, 89, 941",4,4,2,2026-01-21,32.0,Weather Related,0.0,0.5,0.556,True
+452,382,Pharmacy Ave at Steeles Ave East,43.81678,-79.33658,4,"53, 167, 353, 953",582,0.344,"53, 167",2,2,1,2026-01-16,107.0,General Delay,0.0,0.5,0.587,False
+453,622,Queens Quay East at Dockside Dr,43.64496,-79.36557,4,"65, 75, 114, 365",723,0.277,"19, 72",2,2,0,2023-05-30,27.0,Collision - Ttc,0.0,0.5,0.587,False
+454,483,Sherway Gardens Rd at Sherway Gate (Mall) West Side,43.61,-79.5582,4,"15, 80, 123, 315",1113,0.18,"15, 123",2,2,1,2025-02-13,49.0,Mechanical,0.0,0.5,0.587,False
+455,48,Caledonia Rd at Lawrence Ave West,43.71156,-79.46664,6,"18, 52, 59, 352, 400, 952",874,0.343,47,3,4,3,2026-02-06,40.0,Weather Related,0.0,0.5,0.568,False
+456,627,Humber College Bus Terminal,43.7288,-79.6047,6,"37, 96, 336, 906, 927, 996",1149,0.261,"96, 996",3,3,1,2025-04-02,90.0,Mechanical,0.333,0.5,0.568,False
+457,458,Jane St at Bala Ave,43.69054,-79.50078,6,"35, 73, 89, 335, 935, 989",1415,0.212,"32, 935",3,3,2,2026-01-15,54.0,Weather Related,0.0,0.5,0.568,False
+458,290,McCowan Rd at Lawrence Ave East (Scarborough General Hospita,43.75532,-79.24603,6,"16, 54, 154, 316, 354, 954",814,0.369,"54, 154",3,4,4,2025-02-27,0.0,Weather Related,0.0,0.5,0.568,False
+459,75,St Clair Ave East at Kingston Rd West Side,43.72264,-79.23616,6,"9, 12, 69, 86, 102, 902",1461,0.205,"69, 86, 902",3,3,3,2026-02-10,0.0,Weather Related,0.0,0.5,0.568,False
+460,450,Warden Ave at Finch Ave East,43.79654,-79.31566,6,"39, 68, 324, 339, 939, 968",902,0.333,"39, 53, 68",3,3,1,2025-12-09,342.0,Diversion,0.333,0.5,0.568,False
+461,101,Yonge St at Cummer Ave,43.78725,-79.41636,6,"42, 53, 60, 97, 125, 320",1359,0.221,"42, 60",3,4,2,2026-02-21,78.0,Mechanical,0.0,0.5,0.568,False
+462,22,Bathurst St at Wilson Ave,43.73758,-79.43411,8,"7, 96, 160, 165, 307, 396, 400, 996",1751,0.228,"96, 160, 996",4,4,3,2026-02-10,20.0,Weather Related,0.0,0.5,0.556,False
+463,612,Keele Station at Bus Bay 4,43.65537,-79.4598,8,"41, 80, 89, 189, 300, 341, 941, 989",896,0.446,"41, 89, 941",4,4,2,2026-01-21,32.0,Weather Related,0.0,0.5,0.556,True
+464,312,Markham Rd at Ellesmere Rd,43.77639,-79.23162,8,"38, 95, 102, 133, 395, 902, 938, 995",1474,0.271,"38, 95, 102",4,5,2,2026-01-15,34.0,Mechanical,0.0,0.5,0.556,False
+465,402,Sheppard Ave East at Yonge St,43.76148,-79.411,8,"84, 97, 98, 185, 320, 384, 385, 984",830,0.482,"84, 95, 185, 984",4,8,7,2026-02-18,93.0,Weather Related,0.0,0.5,0.556,False
 466,481,Steeles Ave East Loop,43.79828,-79.41855,8,"53, 60, 97, 98, 320, 353, 953, 960",1683,0.238,"24, 37, 60, 929, 945, 960",4,6,4,2026-01-15,47.0,Weather Related,0.0,0.5,0.556,False
 467,41,Brimley Rd at Eglinton Ave East,43.73675,-79.24787,10,"12, 16, 21, 86, 116, 300, 316, 334, 386, 905",1490,0.336,"21, 116, 334",5,5,3,2025-12-26,49.0,Weather Related,0.0,0.5,0.547,False
-468,232,Jane St at Rita Dr North Side,43.74342,-79.51405,3,"35, 99, 335",387,0.258,35,1,1,1,2025-11-10,0.0,Weather Related,0.0,0.333,0.518,False
-469,401,Sheppard Ave East at Shorting Rd,43.79189,-79.24873,3,"85, 385, 985",388,0.258,85,1,1,0,2019-02-27,16.0,Investigation,0.0,0.333,0.518,False
-470,102,Danforth Ave at Sibley Ave,43.69023,-79.29263,3,"20, 113, 300",312,0.321,113,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.333,0.518,False
-471,545,Weston Rd at Gunns Rd,43.67568,-79.47015,3,"41, 89, 341",375,0.267,89,1,1,1,2025-12-29,0.0,Weather Related,0.0,0.333,0.518,False
-472,122,Dufferin St at College St,43.6527,-79.43259,3,"29, 329, 929",554,0.181,29,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.333,0.518,False
-473,288,Lawrence Ave East at Greenbrae Circt,43.75819,-79.23313,3,"54, 154, 354",493,0.203,54,1,1,1,2026-03-13,15.0,Weather Related,0.0,0.333,0.518,False
-474,287,Lawrence Ave East at Curlew Dr West Side,43.7413,-79.3196,3,"54, 91, 354",518,0.193,54,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.333,0.518,False
-475,283,Lawrence Ave East at Barrymore Rd,43.75429,-79.2515,3,"54, 154, 354",493,0.203,54,1,1,0,2023-02-24,10.0,Emergency Services,0.0,0.333,0.518,False
-476,83,Midland Ave at Danforth Rd,43.72484,-79.25393,3,"16, 20, 300",383,0.261,20,1,1,0,2022-02-18,12.0,Mechanical,0.0,0.333,0.518,False
-477,639,Martin Grove Rd at Betteridge Lane North Side,43.73917,-79.59286,3,"46, 396, 927",407,0.246,46,1,1,1,2025-02-16,0.0,Weather Related,0.0,0.333,0.518,False
-478,93,William R Allen Rd at Overbrook Pl,43.76111,-79.46544,3,"104, 105, 329",263,0.38,107,1,1,0,2022-12-13,659.0,Diversion,1.0,0.333,0.518,False
-479,577,700 Arrow Rd,43.74571,-79.5296,3,"84, 99, 119",163,0.613,60,1,1,0,2020-01-06,1.0,Late Leaving Garage,0.0,0.333,0.518,False
-480,590,Lynedock Cres at Fenside Dr East Side,43.76186,-79.32816,3,"95, 122, 395",591,0.169,122,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
-481,14,Bathurst St at Fairlawn Ave,43.72469,-79.4309,3,"7, 307, 400",276,0.362,7,1,1,0,2016-03-01,30.0,General Delay,0.0,0.333,0.518,False
-482,6,Bathurst St at Codsell Ave,43.75856,-79.4392,3,"7, 160, 307",342,0.292,7,1,2,0,2024-03-22,0.0,General Delay,0.5,0.333,0.518,False
-483,5,Bathurst St at Cedarcroft Blvd South Side,43.78351,-79.44559,3,"7, 160, 307",342,0.292,307,1,1,1,2025-01-11,0.0,Weather Related,0.0,0.333,0.518,False
-484,0,Anglesey Blvd at Royal York Rd West Side,43.66586,-79.52024,3,"48, 73, 373",351,0.285,52,1,1,1,2025-02-13,20.0,Weather Related,0.0,0.333,0.518,False
-485,230,Islington Ave at Vanhill Ave,43.75729,-79.56984,3,"37, 337, 937",192,0.521,37,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.333,0.518,False
-486,373,Meadowvale Rd at Kingston Rd,43.78878,-79.16223,3,"86, 386, 986",273,0.366,68,1,1,0,2024-09-24,0.0,Investigation,0.0,0.333,0.518,False
-487,320,Martin Grove Rd at Garfella Dr,43.74423,-79.59516,3,"46, 396, 927",407,0.246,46,1,1,0,2022-02-02,11.0,Mechanical,0.0,0.333,0.518,False
-488,272,Coxwell Ave at Springdale Blvd,43.68731,-79.32524,3,"70, 322, 404",355,0.282,70,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
+468,577,700 Arrow Rd,43.74571,-79.5296,3,"84, 99, 119",163,0.613,60,1,1,0,2020-01-06,1.0,Late Leaving Garage,0.0,0.333,0.518,False
+469,532,900 York Mills Rd,43.75523,-79.35026,3,"95, 122, 395",347,0.288,95,1,1,0,2018-11-15,14.0,General Delay,0.0,0.333,0.518,False
+470,0,Anglesey Blvd at Royal York Rd West Side,43.66586,-79.52024,3,"48, 73, 373",351,0.285,52,1,1,1,2025-02-13,20.0,Weather Related,0.0,0.333,0.518,False
+471,494,Baldoon Rd at Crow Trail,43.81333,-79.23167,3,"39, 134, 339",159,0.629,134,1,2,0,2023-03-04,962.0,General Delay,0.0,0.333,0.518,False
+472,5,Bathurst St at Cedarcroft Blvd South Side,43.78351,-79.44559,3,"7, 160, 307",342,0.292,307,1,1,1,2025-01-11,0.0,Weather Related,0.0,0.333,0.518,False
+473,6,Bathurst St at Codsell Ave,43.75856,-79.4392,3,"7, 160, 307",342,0.292,7,1,2,0,2024-03-22,0.0,General Delay,0.5,0.333,0.518,False
+474,13,Bathurst St at Ellerslie Ave North Side,43.76591,-79.44083,3,"7, 160, 307",342,0.292,7,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
+475,14,Bathurst St at Fairlawn Ave,43.72469,-79.4309,3,"7, 307, 400",276,0.362,7,1,1,0,2016-03-01,30.0,General Delay,0.0,0.333,0.518,False
+476,19,Bathurst St at Melrose Ave,43.72724,-79.4315,3,"7, 307, 400",276,0.362,7,1,1,1,2025-02-27,10.0,Weather Related,0.0,0.333,0.518,False
+477,209,Belfield Rd at Attwell Dr East Side,43.69785,-79.59273,3,"112, 145, 927",283,0.353,112,1,1,0,2022-02-04,148.0,Diversion,1.0,0.333,0.518,False
+478,415,Birchmount Rd at Sadler Dr North Side,43.70941,-79.26902,3,"16, 17, 117",310,0.323,117,1,1,1,2025-02-16,25.0,Weather Related,0.0,0.333,0.518,False
+479,272,Coxwell Ave at Springdale Blvd,43.68731,-79.32524,3,"70, 322, 404",355,0.282,70,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
+480,102,Danforth Ave at Sibley Ave,43.69023,-79.29263,3,"20, 113, 300",312,0.321,113,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.333,0.518,False
+481,608,Donlands Station at Bus Bay 3,43.68105,-79.33778,3,"51, 83, 300",420,0.238,83,1,1,1,2025-02-13,14.0,Weather Related,0.0,0.333,0.518,True
+482,122,Dufferin St at College St,43.6527,-79.43259,3,"29, 329, 929",554,0.181,29,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.333,0.518,False
+483,134,Eglinton Ave East at Birchmount Rd,43.72996,-79.27786,3,"17, 34, 334",331,0.302,17,1,2,2,2025-12-26,49.0,Weather Related,0.0,0.333,0.518,False
+484,135,Eglinton Ave East at Forman Ave,43.70965,-79.38454,3,"34, 334, 354",171,0.585,56,1,1,1,2025-02-18,40.0,Weather Related,0.0,0.333,0.518,False
+485,140,Eglinton Ave East at Sutherland Dr,43.71308,-79.36715,3,"34, 334, 354",171,0.585,56,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.333,0.518,False
+486,154,Evans Ave at Brown's Line,43.61062,-79.54923,3,"15, 123, 315",654,0.153,123,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.333,0.518,False
+487,221,Finch Ave West at Goldfinch Crt East Side,43.77226,-79.45049,3,"36, 336, 939",570,0.175,36,1,1,0,2022-02-17,19.0,General Delay,0.0,0.333,0.518,False
+488,230,Islington Ave at Vanhill Ave,43.75729,-79.56984,3,"37, 337, 937",192,0.521,37,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.333,0.518,False
 489,231,Jane St at Giltspur Dr North Side,43.7348,-79.5116,3,"35, 120, 335",416,0.24,120,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.333,0.518,False
-490,13,Bathurst St at Ellerslie Ave North Side,43.76591,-79.44083,3,"7, 160, 307",342,0.292,7,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
-491,19,Bathurst St at Melrose Ave,43.72724,-79.4315,3,"7, 307, 400",276,0.362,7,1,1,1,2025-02-27,10.0,Weather Related,0.0,0.333,0.518,False
-492,415,Birchmount Rd at Sadler Dr North Side,43.70941,-79.26902,3,"16, 17, 117",310,0.323,117,1,1,1,2025-02-16,25.0,Weather Related,0.0,0.333,0.518,False
-493,455,Wellesley St East at Yonge St,43.66492,-79.38458,3,"94, 97, 320",511,0.196,320,1,1,1,2025-01-11,0.0,Weather Related,0.0,0.333,0.518,False
-494,427,Renforth Dr at Eglinton Ave West,43.66631,-79.58717,3,"32, 112, 334",202,0.495,112,1,1,1,2026-01-15,11.0,Weather Related,0.0,0.333,0.518,False
-495,209,Belfield Rd at Attwell Dr East Side,43.69785,-79.59273,3,"112, 145, 927",283,0.353,112,1,1,0,2022-02-04,148.0,Diversion,1.0,0.333,0.518,False
-496,140,Eglinton Ave East at Sutherland Dr,43.71308,-79.36715,3,"34, 334, 354",171,0.585,56,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.333,0.518,False
-497,135,Eglinton Ave East at Forman Ave,43.70965,-79.38454,3,"34, 334, 354",171,0.585,56,1,1,1,2025-02-18,40.0,Weather Related,0.0,0.333,0.518,False
-498,134,Eglinton Ave East at Birchmount Rd,43.72996,-79.27786,3,"17, 34, 334",331,0.302,17,1,2,2,2025-12-26,49.0,Weather Related,0.0,0.333,0.518,False
-499,433,Steeles Ave West at Torresdale Ave,43.79069,-79.45317,3,"60, 353, 960",556,0.18,60,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.333,0.518,False
-500,251,Kipling Ave at Greensboro Dr,43.70238,-79.56206,3,"45, 145, 345",349,0.287,45,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.333,0.518,False
-501,237,Keele St at Maple Leaf Dr,43.71478,-79.47941,3,"41, 341, 400",256,0.391,941,1,1,1,2026-01-15,15.0,Weather Related,0.0,0.333,0.518,False
-502,234,Keele St at Donald Ave,43.68525,-79.46917,3,"41, 341, 941",316,0.316,41,1,1,1,2025-12-10,10.0,Weather Related,0.0,0.333,0.518,False
-503,248,Kipling Ave at Bethridge Rd,43.70912,-79.56545,3,"45, 345, 945",369,0.271,945,1,1,1,2026-01-15,12.0,Weather Related,0.0,0.333,0.518,False
-504,532,900 York Mills Rd,43.75523,-79.35026,3,"95, 122, 395",347,0.288,95,1,1,0,2018-11-15,14.0,General Delay,0.0,0.333,0.518,False
-505,534,Weston Rd at Garyray Dr,43.76769,-79.54593,3,"165, 373, 384",198,0.505,165,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.333,0.518,False
-506,538,Steeles Ave West at Highway 27 West Side,43.75532,-79.61468,3,"60, 927, 960",316,0.316,46,1,1,0,2022-01-18,11.0,Mechanical,0.0,0.333,0.518,False
-507,243,Kingston Rd at Chine Dr,43.71411,-79.24507,3,"12, 69, 316",315,0.317,12,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.333,0.518,False
-508,154,Evans Ave at Brown's Line,43.61062,-79.54923,3,"15, 123, 315",654,0.153,123,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.333,0.518,False
-509,247,Kingston Rd at Ridgemoor Ave,43.70615,-79.25117,3,"12, 69, 316",315,0.317,12,1,1,1,2025-02-17,100.0,Weather Related,0.0,0.333,0.518,False
-510,630,Laird Dr at Millwood Rd,43.70331,-79.36077,3,"51, 88, 156",278,0.36,88,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.333,0.518,False
+490,486,Jane St at Outlook Ave,43.67888,-79.49667,3,"27, 171, 335",315,0.317,27,1,1,1,2026-02-18,10.0,Weather Related,0.0,0.333,0.518,False
+491,232,Jane St at Rita Dr North Side,43.74342,-79.51405,3,"35, 99, 335",387,0.258,35,1,1,1,2025-11-10,0.0,Weather Related,0.0,0.333,0.518,False
+492,234,Keele St at Donald Ave,43.68525,-79.46917,3,"41, 341, 941",316,0.316,41,1,1,1,2025-12-10,10.0,Weather Related,0.0,0.333,0.518,False
+493,237,Keele St at Maple Leaf Dr,43.71478,-79.47941,3,"41, 341, 400",256,0.391,941,1,1,1,2026-01-15,15.0,Weather Related,0.0,0.333,0.518,False
+494,243,Kingston Rd at Chine Dr,43.71411,-79.24507,3,"12, 69, 316",315,0.317,12,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.333,0.518,False
+495,624,Kingston Rd at Queensbury Ave,43.68544,-79.27434,3,"12, 117, 316",313,0.319,12,1,1,1,2026-01-21,0.0,Weather Related,0.0,0.333,0.518,False
+496,247,Kingston Rd at Ridgemoor Ave,43.70615,-79.25117,3,"12, 69, 316",315,0.317,12,1,1,1,2025-02-17,100.0,Weather Related,0.0,0.333,0.518,False
+497,248,Kipling Ave at Bethridge Rd,43.70912,-79.56545,3,"45, 345, 945",369,0.271,945,1,1,1,2026-01-15,12.0,Weather Related,0.0,0.333,0.518,False
+498,251,Kipling Ave at Greensboro Dr,43.70238,-79.56206,3,"45, 145, 345",349,0.287,45,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.333,0.518,False
+499,633,Kipling Ave at Taber Rd,43.71942,-79.57039,3,"45, 345, 945",369,0.271,945,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.333,0.518,False
+500,630,Laird Dr at Millwood Rd,43.70331,-79.36077,3,"51, 88, 156",278,0.36,88,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.333,0.518,False
+501,283,Lawrence Ave East at Barrymore Rd,43.75429,-79.2515,3,"54, 154, 354",493,0.203,54,1,1,0,2023-02-24,10.0,Emergency Services,0.0,0.333,0.518,False
+502,287,Lawrence Ave East at Curlew Dr West Side,43.7413,-79.3196,3,"54, 91, 354",518,0.193,54,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.333,0.518,False
+503,288,Lawrence Ave East at Greenbrae Circt,43.75819,-79.23313,3,"54, 154, 354",493,0.203,54,1,1,1,2026-03-13,15.0,Weather Related,0.0,0.333,0.518,False
+504,590,Lynedock Cres at Fenside Dr East Side,43.76186,-79.32816,3,"95, 122, 395",591,0.169,122,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
+505,639,Martin Grove Rd at Betteridge Lane North Side,43.73917,-79.59286,3,"46, 396, 927",407,0.246,46,1,1,1,2025-02-16,0.0,Weather Related,0.0,0.333,0.518,False
+506,320,Martin Grove Rd at Garfella Dr,43.74423,-79.59516,3,"46, 396, 927",407,0.246,46,1,1,0,2022-02-02,11.0,Mechanical,0.0,0.333,0.518,False
+507,490,Martin Grove Rd at Royalcrest Rd,43.75226,-79.59914,3,"46, 396, 927",605,0.165,191,1,1,0,2018-04-16,120.0,Diversion,1.0,0.333,0.518,False
+508,373,Meadowvale Rd at Kingston Rd,43.78878,-79.16223,3,"86, 386, 986",273,0.366,68,1,1,0,2024-09-24,0.0,Investigation,0.0,0.333,0.518,False
+509,83,Midland Ave at Danforth Rd,43.72484,-79.25393,3,"16, 20, 300",383,0.261,20,1,1,0,2022-02-18,12.0,Mechanical,0.0,0.333,0.518,False
+510,504,Milner Ave at Neilson Rd,43.79575,-79.21639,3,"132, 133, 334",306,0.327,130,1,1,1,2025-12-28,0.0,Weather Related,0.0,0.333,0.518,False
 511,191,Morningside Ave at Military Trail,43.7891,-79.19377,3,"12, 116, 905",456,0.219,116,1,1,1,2026-01-15,8.0,Weather Related,0.0,0.333,0.518,False
-512,486,Jane St at Outlook Ave,43.67888,-79.49667,3,"27, 171, 335",315,0.317,27,1,1,1,2026-02-18,10.0,Weather Related,0.0,0.333,0.518,False
-513,512,Sheppard Ave East at Water Tower Gate,43.80327,-79.19478,3,"85, 385, 985",389,0.257,85,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.333,0.518,False
-514,490,Martin Grove Rd at Royalcrest Rd,43.75226,-79.59914,3,"46, 396, 927",605,0.165,191,1,1,0,2018-04-16,120.0,Diversion,1.0,0.333,0.518,False
-515,494,Baldoon Rd at Crow Trail,43.81333,-79.23167,3,"39, 134, 339",159,0.629,134,1,2,0,2023-03-04,962.0,General Delay,0.0,0.333,0.518,False
+512,654,Morningside Ave at Passmore Ave,43.83464,-79.24161,3,"53, 102, 953",343,0.292,102,1,1,0,2024-12-28,6.0,Mechanical,0.0,0.333,0.518,False
+513,427,Renforth Dr at Eglinton Ave West,43.66631,-79.58717,3,"32, 112, 334",202,0.495,112,1,1,1,2026-01-15,11.0,Weather Related,0.0,0.333,0.518,False
+514,401,Sheppard Ave East at Shorting Rd,43.79189,-79.24873,3,"85, 385, 985",388,0.258,85,1,1,0,2019-02-27,16.0,Investigation,0.0,0.333,0.518,False
+515,512,Sheppard Ave East at Water Tower Gate,43.80327,-79.19478,3,"85, 385, 985",389,0.257,85,1,1,1,2026-01-15,30.0,Weather Related,0.0,0.333,0.518,False
 516,497,Steeles Ave East at Mountcastle Gate,43.82057,-79.32048,3,"17, 53, 353",499,0.2,17,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.333,0.518,False
-517,461,Willowdale Ave at Sheppard Ave East,43.7642,-79.39979,3,"98, 185, 385",230,0.435,98,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.333,0.518,False
-518,460,Weston Rd at Northland Ave,43.67886,-79.47398,3,"41, 89, 341",375,0.267,89,1,1,1,2025-02-25,0.0,Weather Related,0.0,0.333,0.518,False
-519,221,Finch Ave West at Goldfinch Crt East Side,43.77226,-79.45049,3,"36, 336, 939",570,0.175,36,1,1,0,2022-02-17,19.0,General Delay,0.0,0.333,0.518,False
-520,504,Milner Ave at Neilson Rd,43.79575,-79.21639,3,"132, 133, 334",306,0.327,130,1,1,1,2025-12-28,0.0,Weather Related,0.0,0.333,0.518,False
-521,608,Donlands Station at Bus Bay 3,43.68105,-79.33778,3,"51, 83, 300",420,0.238,83,1,1,1,2025-02-13,14.0,Weather Related,0.0,0.333,0.518,True
-522,624,Kingston Rd at Queensbury Ave,43.68544,-79.27434,3,"12, 117, 316",313,0.319,12,1,1,1,2026-01-21,0.0,Weather Related,0.0,0.333,0.518,False
-523,633,Kipling Ave at Taber Rd,43.71942,-79.57039,3,"45, 345, 945",369,0.271,945,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.333,0.518,False
-524,654,Morningside Ave at Passmore Ave,43.83464,-79.24161,3,"53, 102, 953",343,0.292,102,1,1,0,2024-12-28,6.0,Mechanical,0.0,0.333,0.518,False
-525,643,Kingston Rd at Galloway Rd East Side,43.76201,-79.19474,5,"12, 86, 386, 905, 986",738,0.271,"12, 86",2,2,1,2025-12-10,18.0,General Delay,0.0,0.4,0.514,False
-526,662,Finch Ave West at Jane St,43.75727,-79.51775,5,"35, 99, 335, 336, 935",613,0.326,"35, 36",2,2,1,2026-02-24,20.0,Diversion,0.5,0.4,0.514,False
-527,301,Lawrence Ave West at Pine St,43.70176,-79.50811,5,"52, 79, 158, 352, 952",1094,0.183,"32, 79",2,2,1,2026-01-15,25.0,Mechanical,0.0,0.4,0.514,False
-528,44,Broadview Ave at Pottery Rd South Side,43.68385,-79.35688,5,"8, 25, 62, 87, 322",766,0.261,100,2,2,1,2025-02-08,16.0,Diversion,0.5,0.4,0.514,False
-529,149,Eglinton Ave West at Oakwood Ave,43.69714,-79.44276,5,"34, 63, 90, 334, 363",695,0.288,"32, 63",2,4,2,2026-01-16,25.0,Weather Related,0.0,0.4,0.514,False
+517,538,Steeles Ave West at Highway 27 West Side,43.75532,-79.61468,3,"60, 927, 960",316,0.316,46,1,1,0,2022-01-18,11.0,Mechanical,0.0,0.333,0.518,False
+518,433,Steeles Ave West at Torresdale Ave,43.79069,-79.45317,3,"60, 353, 960",556,0.18,60,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.333,0.518,False
+519,455,Wellesley St East at Yonge St,43.66492,-79.38458,3,"94, 97, 320",511,0.196,320,1,1,1,2025-01-11,0.0,Weather Related,0.0,0.333,0.518,False
+520,534,Weston Rd at Garyray Dr,43.76769,-79.54593,3,"165, 373, 384",198,0.505,165,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.333,0.518,False
+521,545,Weston Rd at Gunns Rd,43.67568,-79.47015,3,"41, 89, 341",375,0.267,89,1,1,1,2025-12-29,0.0,Weather Related,0.0,0.333,0.518,False
+522,460,Weston Rd at Northland Ave,43.67886,-79.47398,3,"41, 89, 341",375,0.267,89,1,1,1,2025-02-25,0.0,Weather Related,0.0,0.333,0.518,False
+523,93,William R Allen Rd at Overbrook Pl,43.76111,-79.46544,3,"104, 105, 329",263,0.38,107,1,1,0,2022-12-13,659.0,Diversion,1.0,0.333,0.518,False
+524,461,Willowdale Ave at Sheppard Ave East,43.7642,-79.39979,3,"98, 185, 385",230,0.435,98,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.333,0.518,False
+525,44,Broadview Ave at Pottery Rd South Side,43.68385,-79.35688,5,"8, 25, 62, 87, 322",766,0.261,100,2,2,1,2025-02-08,16.0,Diversion,0.5,0.4,0.514,False
+526,130,Dundas St West at East Mall Cres,43.63047,-79.54968,5,"111, 112, 123, 900, 927",983,0.203,"111, 927",2,2,2,2025-04-02,0.0,Weather Related,0.0,0.4,0.514,False
+527,219,Dundas St West at Runnymede Rd,43.6656,-79.48194,5,"30, 40, 71, 79, 340",1062,0.188,"40, 79",2,3,2,2025-09-25,25.0,Weather Related,0.0,0.4,0.514,False
+528,149,Eglinton Ave West at Oakwood Ave,43.69714,-79.44276,5,"34, 63, 90, 334, 363",695,0.288,"32, 63",2,4,2,2026-01-16,25.0,Weather Related,0.0,0.4,0.514,False
+529,662,Finch Ave West at Jane St,43.75727,-79.51775,5,"35, 99, 335, 336, 935",613,0.326,"35, 36",2,2,1,2026-02-24,20.0,Diversion,0.5,0.4,0.514,False
 530,238,Kennedy Rd at Lawrence Ave East,43.74949,-79.27495,5,"43, 54, 343, 354, 954",1024,0.195,"43, 131, 903",2,3,3,2026-01-15,0.0,Weather Related,0.0,0.4,0.514,False
-531,130,Dundas St West at East Mall Cres,43.63047,-79.54968,5,"111, 112, 123, 900, 927",983,0.203,"111, 927",2,2,2,2025-04-02,0.0,Weather Related,0.0,0.4,0.514,False
-532,219,Dundas St West at Runnymede Rd,43.6656,-79.48194,5,"30, 40, 71, 79, 340",1062,0.188,"40, 79",2,3,2,2025-09-25,25.0,Weather Related,0.0,0.4,0.514,False
-533,634,Weston Rd at St Clair Ave West,43.67249,-79.46775,5,"41, 89, 341, 941, 989",635,0.315,"35, 89",2,2,1,2025-02-18,4.0,Utilized Off Route,0.0,0.4,0.514,False
-534,197,Sheppard Ave West at Yukon Lane,43.75229,-79.46762,5,"84, 106, 107, 108, 384",803,0.249,"84, 106",2,2,2,2025-02-08,45.0,Weather Related,0.0,0.4,0.514,False
-535,193,Overlea Blvd at William Morgan Dr West Side,43.70794,-79.34164,5,"25, 72, 100, 325, 403",928,0.216,25,2,2,2,2026-01-15,0.0,Weather Related,0.0,0.4,0.514,False
-536,200,Tuscan Gate at Sheppard Ave West,43.75282,-79.48294,5,"84, 101, 106, 108, 384",897,0.223,"101, 108",2,2,2,2026-01-21,0.0,Weather Related,0.0,0.4,0.514,False
-537,567,McNicoll Ave at Milliken Blvd,43.81369,-79.29989,5,"17, 42, 43, 343, 943",853,0.234,"42, 43, 903",2,3,2,2026-01-15,40.0,Weather Related,0.0,0.4,0.514,False
-538,587,Nightstar Rd at Wharnsby Dr,43.82343,-79.22967,5,"53, 116, 133, 939, 953",839,0.238,116,2,2,2,2026-02-18,15.0,Weather Related,0.0,0.4,0.514,False
-539,358,Sheppard Ave West at Sentinel Rd,43.74478,-79.4924,5,"84, 106, 108, 384, 984",1012,0.198,"99, 108",2,2,1,2025-02-27,0.0,General Delay,0.0,0.4,0.514,False
-540,591,Parkwoods Village Dr at York Mills Rd,43.76172,-79.32435,5,"95, 122, 395, 995, 996",777,0.257,122,2,2,2,2026-01-15,32.0,Weather Related,0.0,0.4,0.514,False
-541,259,Old Weston Rd at St Clair Ave West,43.67351,-79.46301,5,"41, 127, 168, 341, 941",532,0.376,168,2,2,2,2026-02-24,20.0,Weather Related,0.0,0.4,0.514,False
-542,488,York Mills Rd at Bayview Ave,43.74783,-79.38441,7,"11, 95, 115, 122, 395, 995, 996",1040,0.288,"95, 995, 996",3,3,3,2026-02-10,0.0,Weather Related,0.0,0.429,0.511,False
+531,643,Kingston Rd at Galloway Rd East Side,43.76201,-79.19474,5,"12, 86, 386, 905, 986",738,0.271,"12, 86",2,2,1,2025-12-10,18.0,General Delay,0.0,0.4,0.514,False
+532,301,Lawrence Ave West at Pine St,43.70176,-79.50811,5,"52, 79, 158, 352, 952",1094,0.183,"32, 79",2,2,1,2026-01-15,25.0,Mechanical,0.0,0.4,0.514,False
+533,567,McNicoll Ave at Milliken Blvd,43.81369,-79.29989,5,"17, 42, 43, 343, 943",853,0.234,"42, 43, 903",2,3,2,2026-01-15,40.0,Weather Related,0.0,0.4,0.514,False
+534,587,Nightstar Rd at Wharnsby Dr,43.82343,-79.22967,5,"53, 116, 133, 939, 953",839,0.238,116,2,2,2,2026-02-18,15.0,Weather Related,0.0,0.4,0.514,False
+535,259,Old Weston Rd at St Clair Ave West,43.67351,-79.46301,5,"41, 127, 168, 341, 941",532,0.376,168,2,2,2,2026-02-24,20.0,Weather Related,0.0,0.4,0.514,False
+536,193,Overlea Blvd at William Morgan Dr West Side,43.70794,-79.34164,5,"25, 72, 100, 325, 403",928,0.216,25,2,2,2,2026-01-15,0.0,Weather Related,0.0,0.4,0.514,False
+537,591,Parkwoods Village Dr at York Mills Rd,43.76172,-79.32435,5,"95, 122, 395, 995, 996",777,0.257,122,2,2,2,2026-01-15,32.0,Weather Related,0.0,0.4,0.514,False
+538,358,Sheppard Ave West at Sentinel Rd,43.74478,-79.4924,5,"84, 106, 108, 384, 984",1012,0.198,"99, 108",2,2,1,2025-02-27,0.0,General Delay,0.0,0.4,0.514,False
+539,197,Sheppard Ave West at Yukon Lane,43.75229,-79.46762,5,"84, 106, 107, 108, 384",803,0.249,"84, 106",2,2,2,2025-02-08,45.0,Weather Related,0.0,0.4,0.514,False
+540,200,Tuscan Gate at Sheppard Ave West,43.75282,-79.48294,5,"84, 101, 106, 108, 384",897,0.223,"101, 108",2,2,2,2026-01-21,0.0,Weather Related,0.0,0.4,0.514,False
+541,634,Weston Rd at St Clair Ave West,43.67249,-79.46775,5,"41, 89, 341, 941, 989",635,0.315,"35, 89",2,2,1,2025-02-18,4.0,Utilized Off Route,0.0,0.4,0.514,False
+542,610,Cedarvale Station at Bus Bay 2,43.69937,-79.4362,7,"34, 63, 90, 109, 164, 334, 363",894,0.336,"32, 109",3,3,3,2026-01-25,39.0,Weather Related,0.0,0.429,0.511,True
 543,578,Lawrence Ave East at East Ave - Rouge Hill GO Station,43.78078,-79.1308,7,"38, 54, 85, 354, 385, 395, 954",783,0.383,"38, 54, 85",3,4,2,2025-12-26,617.0,Weather Related,0.0,0.429,0.511,True
-544,610,Cedarvale Station at Bus Bay 2,43.69937,-79.4362,7,"34, 63, 90, 109, 164, 334, 363",894,0.336,"32, 109",3,3,3,2026-01-25,39.0,Weather Related,0.0,0.429,0.511,True
-545,398,Sheppard Ave East at McCowan Rd,43.78963,-79.25882,9,"85, 129, 130, 131, 169, 316, 385, 939, 985",1178,0.34,"85, 129, 130, 169, 939",4,8,8,2026-02-22,130.0,Weather Related,0.0,0.444,0.509,False
-546,70,Eglinton Ave East at Midland Ave West Side,43.73493,-79.25857,9,"12, 20, 21, 57, 86, 116, 300, 334, 386",1416,0.282,"20, 38, 57, 129, 904",4,6,6,2026-02-10,40.0,Weather Related,0.0,0.444,0.509,False
+544,488,York Mills Rd at Bayview Ave,43.74783,-79.38441,7,"11, 95, 115, 122, 395, 995, 996",1040,0.288,"95, 995, 996",3,3,3,2026-02-10,0.0,Weather Related,0.0,0.429,0.511,False
+545,70,Eglinton Ave East at Midland Ave West Side,43.73493,-79.25857,9,"12, 20, 21, 57, 86, 116, 300, 334, 386",1416,0.282,"20, 38, 57, 129, 904",4,6,6,2026-02-10,40.0,Weather Related,0.0,0.444,0.509,False
+546,398,Sheppard Ave East at McCowan Rd,43.78963,-79.25882,9,"85, 129, 130, 131, 169, 316, 385, 939, 985",1178,0.34,"85, 129, 130, 169, 939",4,8,8,2026-02-22,130.0,Weather Related,0.0,0.444,0.509,False
 547,467,Wilson Ave at Keele St,43.72682,-79.48183,11,"41, 96, 101, 118, 119, 120, 165, 341, 396, 941, 996",1400,0.357,"41, 96, 120",5,5,5,2026-09-03,71.0,Weather Related,0.0,0.455,0.508,False
 548,153,Mount Dennis Station at Bus Bay 2,43.68771,-79.4883,13,"27, 32, 34, 35, 71, 73, 89, 161, 164, 168, 171, 334, 989",4791,0.125,"27, 32, 71, 164, 989",6,6,4,2026-02-24,66.0,Weather Related,0.0,0.462,0.507,True
 549,129,Dufferin St at Wilson Ave,43.73193,-79.45877,12,"29, 96, 101, 118, 119, 120, 165, 184, 329, 396, 929, 996",1729,0.289,"29, 96, 118, 119, 165, 996",5,6,4,2026-09-03,491.0,Weather Related,0.0,0.417,0.474,False
-550,194,Overlea Blvd at East York Town Centre (East Side),43.70672,-79.34496,8,"25, 72, 88, 100, 156, 325, 403, 925",1669,0.18,"72, 100, 925",3,3,3,2026-01-21,9.0,Weather Related,0.0,0.375,0.465,False
-551,217,Dundas St West at Keele St,43.66537,-79.46446,8,"40, 41, 89, 189, 340, 341, 941, 989",937,0.32,"40, 41, 189",3,3,1,2026-01-15,45.0,Collision - Ttc,0.0,0.375,0.465,False
-552,530,Jane St at Steeles Ave West,43.77548,-79.52168,8,"35, 60, 84, 166, 335, 353, 935, 960",897,0.334,"60, 935",3,3,1,2026-01-15,538.0,Diversion,0.333,0.375,0.465,False
-553,614,Royal York Station at Bus Bay 2,43.64831,-79.51108,8,"15, 48, 73, 76, 149, 300, 315, 373",1415,0.212,"48, 73, 76",3,3,1,2026-01-15,21.0,Mechanical,0.0,0.375,0.465,True
-554,258,Markham Rd at Eglinton Ave East,43.74317,-79.21894,8,"86, 102, 116, 334, 386, 902, 905, 986",1494,0.201,"86, 116, 902",3,3,2,2026-01-15,29.0,Weather Related,0.0,0.375,0.465,False
+550,217,Dundas St West at Keele St,43.66537,-79.46446,8,"40, 41, 89, 189, 340, 341, 941, 989",937,0.32,"40, 41, 189",3,3,1,2026-01-15,45.0,Collision - Ttc,0.0,0.375,0.465,False
+551,530,Jane St at Steeles Ave West,43.77548,-79.52168,8,"35, 60, 84, 166, 335, 353, 935, 960",897,0.334,"60, 935",3,3,1,2026-01-15,538.0,Diversion,0.333,0.375,0.465,False
+552,258,Markham Rd at Eglinton Ave East,43.74317,-79.21894,8,"86, 102, 116, 334, 386, 902, 905, 986",1494,0.201,"86, 116, 902",3,3,2,2026-01-15,29.0,Weather Related,0.0,0.375,0.465,False
+553,194,Overlea Blvd at East York Town Centre (East Side),43.70672,-79.34496,8,"25, 72, 88, 100, 156, 325, 403, 925",1669,0.18,"72, 100, 925",3,3,3,2026-01-21,9.0,Weather Related,0.0,0.375,0.465,False
+554,614,Royal York Station at Bus Bay 2,43.64831,-79.51108,8,"15, 48, 73, 76, 149, 300, 315, 373",1415,0.212,"48, 73, 76",3,3,1,2026-01-15,21.0,Mechanical,0.0,0.375,0.465,True
 555,20,Bathurst St at Sheppard Ave West,43.75546,-79.4385,6,"7, 84, 160, 307, 384, 984",1163,0.172,84,2,2,1,2026-01-15,138.0,Road Blocked - Non-Ttc Collision,0.0,0.333,0.457,False
-556,313,Markham Rd at Lawrence Ave East,43.75982,-79.2253,6,"54, 102, 154, 354, 902, 954",1132,0.177,"102, 154",2,2,1,2026-01-16,175.0,Diversion,0.5,0.333,0.457,False
-557,592,Pearson Airport Terminal 1 (Ground Level Column R4),43.68174,-79.61104,6,"52, 300, 334, 352, 900, 952",524,0.382,"101, 900",2,2,2,2025-02-22,0.0,Weather Related,0.0,0.333,0.457,False
-558,516,Steeles Ave West at Martin Grove Rd,43.7579,-79.60333,6,"46, 60, 353, 396, 927, 960",652,0.307,"46, 60",2,2,0,2022-01-18,27.0,Mechanical,0.0,0.333,0.457,False
-559,144,Eglinton Ave West at Islington Ave,43.67983,-79.53899,6,"32, 37, 334, 337, 405, 937",578,0.346,"32, 937",2,2,1,2026-01-16,0.0,General Delay,0.0,0.333,0.457,False
-560,137,Eglinton Ave East at Laird Dr East Side,43.71363,-79.36448,6,"34, 51, 88, 156, 334, 354",526,0.38,"51, 54",2,2,2,2026-01-16,40.0,Weather Related,0.0,0.333,0.457,False
-561,449,Warden Ave at Ellesmere Rd,43.76119,-79.30074,6,"68, 95, 395, 968, 995, 996",905,0.221,"68, 995",2,2,1,2026-01-15,10.0,Diversion,0.5,0.333,0.457,False
-562,403,Sheppard Ave West at Chesswood Dr,43.75616,-79.47454,6,"84, 101, 106, 107, 108, 384",885,0.226,"7, 101, 984",2,3,3,2026-09-03,640.0,Weather Related,0.0,0.333,0.457,False
-563,90,St Clair Ave East at Brimley Rd West Side,43.72163,-79.24189,6,"9, 12, 69, 102, 316, 902",1036,0.193,"9, 12",2,2,2,2026-01-16,0.0,Weather Related,0.0,0.333,0.457,False
-564,583,Bingham Loop,43.6815,-79.28487,6,"12, 117, 316, 322, 324, 404",694,0.288,"12, 69, 117, 322",2,5,5,2025-02-18,494.0,Weather Related,0.0,0.333,0.457,False
-565,161,Finch Ave East at Kennedy Rd,43.80127,-79.29651,6,"39, 43, 339, 343, 939, 943",937,0.213,"39, 939",2,2,2,2026-02-18,15.0,Weather Related,0.0,0.333,0.457,False
-566,663,Orton Park Rd at Ellesmere Rd,43.77955,-79.21713,6,"38, 95, 133, 154, 395, 995",1004,0.199,154,2,2,2,2026-01-14,53.0,Weather Related,0.0,0.333,0.457,False
-567,652,Morningside Ave at Passmore Ave - Amazon Fulfillment Centre,43.83464,-79.24161,4,"53, 102, 902, 953",755,0.132,102,1,1,1,2026-02-18,0.0,Weather Related,0.0,0.25,0.444,False
-568,653,Steeles Ave East at Morningside Ave,43.83822,-79.24387,4,"53, 102, 353, 953",451,0.222,960,1,1,1,2025-02-27,90.0,Weather Related,0.0,0.25,0.444,False
-569,228,Islington Ave at Rathburn Rd South Side,43.66222,-79.53146,4,"37, 48, 337, 937",553,0.181,37,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.25,0.444,False
-570,569,Progress Ave at Sheppard Ave East,43.79437,-79.23495,4,"85, 134, 385, 985",547,0.183,985,1,1,1,2025-02-25,12.0,Weather Related,0.0,0.25,0.444,False
-571,356,Sheppard Ave West at Oakdale Rd,43.73666,-79.52433,4,"84, 99, 119, 384",475,0.211,84,1,1,0,2021-11-28,0.0,Investigation,0.0,0.25,0.444,False
-572,408,Victoria Park Ave at Consumers Rd,43.772,-79.32203,4,"24, 167, 324, 924",656,0.152,24,1,1,1,2025-02-06,0.0,Weather Related,0.0,0.25,0.444,False
-573,341,O'Connor Dr at Glenwood Cres West Side,43.70233,-79.31615,4,"8, 70, 91, 93",528,0.189,91,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.25,0.444,False
-574,395,Sheppard Ave East at Kingston Rd,43.79909,-79.1469,4,"85, 95, 385, 395",288,0.347,95,1,2,2,2026-01-15,18.0,Weather Related,0.0,0.25,0.444,False
-575,547,Lawrence Ave East at Morning Dew Rd,43.77219,-79.16903,4,"54, 86, 354, 954",512,0.195,54,1,1,1,2025-12-23,0.0,Weather Related,0.0,0.25,0.444,False
-576,603,Jane St at Ardagh St,43.65576,-79.4871,4,"26, 27, 55, 335",455,0.22,"35, 935",1,2,0,2023-07-14,8.0,Diversion,1.0,0.25,0.444,False
-577,641,Eglinton Ave East at Mason Rd West Side,43.74168,-79.22572,4,"86, 116, 334, 386",643,0.156,116,1,1,1,2026-01-15,8.0,Weather Related,0.0,0.25,0.444,False
-578,289,Lawrence Ave East at Manse Rd East Side,43.77061,-79.17626,4,"54, 86, 354, 954",371,0.27,86,1,1,0,2020-02-18,1.0,Late Leaving Garage,0.0,0.25,0.444,False
-579,295,Lawrence Ave West at Apex Rd,43.71342,-79.45841,4,"52, 59, 352, 400",655,0.153,52,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.25,0.444,False
-580,302,Lawrence Ave West at Ralph St - Weston GO Station,43.70108,-79.51216,4,"52, 79, 158, 352",909,0.11,52,1,1,0,2024-06-27,23.0,Diversion,1.0,0.25,0.444,True
-581,618,Woodbine Station at Bus Bay 2,43.68645,-79.31238,4,"91, 92, 93, 300",461,0.217,92,1,1,0,2022-01-18,9.0,Operations,0.0,0.25,0.444,True
-582,673,Jane St at Grandravine Dr,43.74711,-79.51509,4,"35, 99, 335, 935",579,0.173,935,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.25,0.444,False
-583,10,Bathurst St at Antibes Dr,43.78108,-79.44508,4,"7, 125, 160, 307",623,0.161,125,1,1,1,2025-02-06,0.0,Weather Related,0.0,0.25,0.444,False
-584,636,Jane St at Alliance Ave,43.67624,-79.49583,4,"27, 171, 335, 935",557,0.18,35,1,1,0,2022-01-17,0.0,General Delay,0.0,0.25,0.444,False
-585,249,Kipling Ave at Birmingham St,43.60067,-79.51798,4,"44, 110, 345, 944",656,0.152,944,1,1,0,2020-02-06,8.0,Investigation,0.0,0.25,0.444,False
-586,159,Finch Ave East at Brimley Rd,43.80565,-79.27736,4,"21, 39, 339, 939",749,0.134,21,1,1,1,2025-12-26,22.0,Weather Related,0.0,0.25,0.444,False
-587,321,Martin Grove Rd at John Garland Blvd,43.73208,-79.58927,4,"46, 96, 396, 996",940,0.106,996,1,1,1,2025-09-25,0.0,Weather Related,0.0,0.25,0.444,False
-588,376,Highland Creek Overpass at Kingston Rd,43.78437,-79.16838,4,"38, 86, 386, 986",713,0.14,38,1,1,0,2023-03-06,82.0,Diversion,1.0,0.25,0.444,False
-589,285,Lawrence Ave East at Brimley Rd,43.75344,-79.25558,4,"21, 54, 154, 354",625,0.16,21,1,1,1,2026-01-15,15.0,Weather Related,0.0,0.25,0.444,False
-590,187,Midland Ave at Park St,43.71199,-79.24868,4,"12, 20, 69, 316",343,0.292,20,1,1,1,2025-02-19,20.0,Weather Related,0.0,0.25,0.444,False
-591,499,Evans Ave at Islington Ave,43.61817,-79.51158,4,"15, 110, 315, 337",517,0.193,15,1,1,1,2025-02-16,30.0,Weather Related,0.0,0.25,0.444,False
-592,173,Freshmeadow Dr at Don Mills Rd,43.8092,-79.35876,4,"25, 151, 325, 925",697,0.143,925,1,1,1,2025-12-19,9.0,Weather Related,0.0,0.25,0.444,False
-593,593,Seasons Dr at Canoe Cres (West),43.82927,-79.22826,4,"53, 133, 939, 953",283,0.353,53,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.25,0.444,False
-594,257,Long Branch Loop,43.59196,-79.54391,4,"110, 123, 315, 345",319,0.313,110,1,1,1,2025-02-13,32.0,Weather Related,0.0,0.25,0.444,False
-595,71,Ellesmere Rd at Dolly Varden Blvd West Side,43.77571,-79.23517,4,"38, 95, 133, 395",702,0.142,95,1,1,0,2017-01-10,13.0,Mechanical,0.0,0.25,0.444,False
-596,350,Rogers Rd at Kane Ave,43.6835,-79.4663,4,"41, 161, 168, 341",443,0.226,32,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.25,0.444,False
-597,342,O'Connor Dr at St Clair Ave East,43.70535,-79.31301,4,"8, 70, 91, 93",750,0.133,91,1,1,0,2023-11-08,20.0,General Delay,0.0,0.25,0.444,False
-598,554,John Garland Blvd at Kipling Ave,43.73539,-79.57843,4,"45, 96, 345, 945",517,0.193,96,1,1,0,2022-08-15,60.0,Road Blocked - Non-Ttc Collision,0.0,0.25,0.444,False
-599,245,Kingston Rd at Parkcrest Dr,43.73587,-79.22034,4,"12, 86, 102, 902",638,0.157,902,1,1,1,2026-02-18,0.0,Weather Related,0.0,0.25,0.444,False
-600,244,Kingston Rd at Kildonan Dr,43.68996,-79.26734,4,"12, 69, 117, 316",424,0.236,54,1,1,1,2026-01-15,18.0,Weather Related,0.0,0.25,0.444,False
-601,157,Finch Ave East at Birchmount Rd,43.79933,-79.30451,4,"17, 39, 339, 939",781,0.128,939,1,1,1,2026-02-18,15.0,Weather Related,0.0,0.25,0.444,False
-602,440,Victoria Park Ave at McNicoll Ave,43.80405,-79.33632,4,"24, 39, 42, 924",796,0.126,24,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.25,0.444,False
-603,529,Finchdene Sq (East) at Torham Pl South Side,43.81961,-79.23334,4,"134, 334, 339, 353",126,0.794,334,1,2,0,2019-10-27,60.0,Emergency Services,0.5,0.25,0.444,False
-604,441,Victoria Park Ave at Meighen Ave,43.70536,-79.29442,4,"23, 24, 324, 404",760,0.132,12,1,1,1,2025-02-18,0.0,Weather Related,0.0,0.25,0.444,False
-605,211,Brown's Line at Lake Shore Blvd West North Side,43.59337,-79.53933,4,"110, 123, 315, 345",182,0.549,123,1,1,1,2026-02-09,0.0,Weather Related,0.0,0.25,0.444,False
-606,464,Wilson Ave at Wendell Ave,43.71679,-79.52708,4,"96, 118, 165, 396",737,0.136,165,1,1,0,2024-01-12,10.0,Mechanical,0.0,0.25,0.444,False
-607,470,Wilson Ave at Yonge Blvd East Side,43.74129,-79.41498,4,"96, 97, 165, 396",685,0.146,97,1,1,1,2026-01-25,309.0,Weather Related,0.0,0.25,0.444,False
-608,192,Morningside Ave at Sheppard Ave East,43.80189,-79.1996,4,"85, 116, 385, 985",662,0.151,85,1,1,0,2022-06-11,90.0,Diversion,1.0,0.25,0.444,False
-609,432,Steeles Ave West at Hilda Ave,43.79604,-79.42924,4,"60, 97, 353, 960",604,0.166,960,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.25,0.444,False
+556,583,Bingham Loop,43.6815,-79.28487,6,"12, 117, 316, 322, 324, 404",694,0.288,"12, 69, 117, 322",2,5,5,2025-02-18,494.0,Weather Related,0.0,0.333,0.457,False
+557,137,Eglinton Ave East at Laird Dr East Side,43.71363,-79.36448,6,"34, 51, 88, 156, 334, 354",526,0.38,"51, 54",2,2,2,2026-01-16,40.0,Weather Related,0.0,0.333,0.457,False
+558,144,Eglinton Ave West at Islington Ave,43.67983,-79.53899,6,"32, 37, 334, 337, 405, 937",578,0.346,"32, 937",2,2,1,2026-01-16,0.0,General Delay,0.0,0.333,0.457,False
+559,161,Finch Ave East at Kennedy Rd,43.80127,-79.29651,6,"39, 43, 339, 343, 939, 943",937,0.213,"39, 939",2,2,2,2026-02-18,15.0,Weather Related,0.0,0.333,0.457,False
+560,313,Markham Rd at Lawrence Ave East,43.75982,-79.2253,6,"54, 102, 154, 354, 902, 954",1132,0.177,"102, 154",2,2,1,2026-01-16,175.0,Diversion,0.5,0.333,0.457,False
+561,663,Orton Park Rd at Ellesmere Rd,43.77955,-79.21713,6,"38, 95, 133, 154, 395, 995",1004,0.199,154,2,2,2,2026-01-14,53.0,Weather Related,0.0,0.333,0.457,False
+562,592,Pearson Airport Terminal 1 (Ground Level Column R4),43.68174,-79.61104,6,"52, 300, 334, 352, 900, 952",524,0.382,"101, 900",2,2,2,2025-02-22,0.0,Weather Related,0.0,0.333,0.457,False
+563,403,Sheppard Ave West at Chesswood Dr,43.75616,-79.47454,6,"84, 101, 106, 107, 108, 384",885,0.226,"7, 101, 984",2,3,3,2026-09-03,640.0,Weather Related,0.0,0.333,0.457,False
+564,90,St Clair Ave East at Brimley Rd West Side,43.72163,-79.24189,6,"9, 12, 69, 102, 316, 902",1036,0.193,"9, 12",2,2,2,2026-01-16,0.0,Weather Related,0.0,0.333,0.457,False
+565,516,Steeles Ave West at Martin Grove Rd,43.7579,-79.60333,6,"46, 60, 353, 396, 927, 960",652,0.307,"46, 60",2,2,0,2022-01-18,27.0,Mechanical,0.0,0.333,0.457,False
+566,449,Warden Ave at Ellesmere Rd,43.76119,-79.30074,6,"68, 95, 395, 968, 995, 996",905,0.221,"68, 995",2,2,1,2026-01-15,10.0,Diversion,0.5,0.333,0.457,False
+567,10,Bathurst St at Antibes Dr,43.78108,-79.44508,4,"7, 125, 160, 307",623,0.161,125,1,1,1,2025-02-06,0.0,Weather Related,0.0,0.25,0.444,False
+568,211,Brown's Line at Lake Shore Blvd West North Side,43.59337,-79.53933,4,"110, 123, 315, 345",182,0.549,123,1,1,1,2026-02-09,0.0,Weather Related,0.0,0.25,0.444,False
+569,641,Eglinton Ave East at Mason Rd West Side,43.74168,-79.22572,4,"86, 116, 334, 386",643,0.156,116,1,1,1,2026-01-15,8.0,Weather Related,0.0,0.25,0.444,False
+570,71,Ellesmere Rd at Dolly Varden Blvd West Side,43.77571,-79.23517,4,"38, 95, 133, 395",702,0.142,95,1,1,0,2017-01-10,13.0,Mechanical,0.0,0.25,0.444,False
+571,499,Evans Ave at Islington Ave,43.61817,-79.51158,4,"15, 110, 315, 337",517,0.193,15,1,1,1,2025-02-16,30.0,Weather Related,0.0,0.25,0.444,False
+572,157,Finch Ave East at Birchmount Rd,43.79933,-79.30451,4,"17, 39, 339, 939",781,0.128,939,1,1,1,2026-02-18,15.0,Weather Related,0.0,0.25,0.444,False
+573,159,Finch Ave East at Brimley Rd,43.80565,-79.27736,4,"21, 39, 339, 939",749,0.134,21,1,1,1,2025-12-26,22.0,Weather Related,0.0,0.25,0.444,False
+574,529,Finchdene Sq (East) at Torham Pl South Side,43.81961,-79.23334,4,"134, 334, 339, 353",126,0.794,334,1,2,0,2019-10-27,60.0,Emergency Services,0.5,0.25,0.444,False
+575,173,Freshmeadow Dr at Don Mills Rd,43.8092,-79.35876,4,"25, 151, 325, 925",697,0.143,925,1,1,1,2025-12-19,9.0,Weather Related,0.0,0.25,0.444,False
+576,376,Highland Creek Overpass at Kingston Rd,43.78437,-79.16838,4,"38, 86, 386, 986",713,0.14,38,1,1,0,2023-03-06,82.0,Diversion,1.0,0.25,0.444,False
+577,228,Islington Ave at Rathburn Rd South Side,43.66222,-79.53146,4,"37, 48, 337, 937",553,0.181,37,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.25,0.444,False
+578,636,Jane St at Alliance Ave,43.67624,-79.49583,4,"27, 171, 335, 935",557,0.18,35,1,1,0,2022-01-17,0.0,General Delay,0.0,0.25,0.444,False
+579,603,Jane St at Ardagh St,43.65576,-79.4871,4,"26, 27, 55, 335",455,0.22,"35, 935",1,2,0,2023-07-14,8.0,Diversion,1.0,0.25,0.444,False
+580,673,Jane St at Grandravine Dr,43.74711,-79.51509,4,"35, 99, 335, 935",579,0.173,935,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.25,0.444,False
+581,554,John Garland Blvd at Kipling Ave,43.73539,-79.57843,4,"45, 96, 345, 945",517,0.193,96,1,1,0,2022-08-15,60.0,Road Blocked - Non-Ttc Collision,0.0,0.25,0.444,False
+582,244,Kingston Rd at Kildonan Dr,43.68996,-79.26734,4,"12, 69, 117, 316",424,0.236,54,1,1,1,2026-01-15,18.0,Weather Related,0.0,0.25,0.444,False
+583,245,Kingston Rd at Parkcrest Dr,43.73587,-79.22034,4,"12, 86, 102, 902",638,0.157,902,1,1,1,2026-02-18,0.0,Weather Related,0.0,0.25,0.444,False
+584,249,Kipling Ave at Birmingham St,43.60067,-79.51798,4,"44, 110, 345, 944",656,0.152,944,1,1,0,2020-02-06,8.0,Investigation,0.0,0.25,0.444,False
+585,285,Lawrence Ave East at Brimley Rd,43.75344,-79.25558,4,"21, 54, 154, 354",625,0.16,21,1,1,1,2026-01-15,15.0,Weather Related,0.0,0.25,0.444,False
+586,289,Lawrence Ave East at Manse Rd East Side,43.77061,-79.17626,4,"54, 86, 354, 954",371,0.27,86,1,1,0,2020-02-18,1.0,Late Leaving Garage,0.0,0.25,0.444,False
+587,547,Lawrence Ave East at Morning Dew Rd,43.77219,-79.16903,4,"54, 86, 354, 954",512,0.195,54,1,1,1,2025-12-23,0.0,Weather Related,0.0,0.25,0.444,False
+588,295,Lawrence Ave West at Apex Rd,43.71342,-79.45841,4,"52, 59, 352, 400",655,0.153,52,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.25,0.444,False
+589,302,Lawrence Ave West at Ralph St - Weston GO Station,43.70108,-79.51216,4,"52, 79, 158, 352",909,0.11,52,1,1,0,2024-06-27,23.0,Diversion,1.0,0.25,0.444,True
+590,257,Long Branch Loop,43.59196,-79.54391,4,"110, 123, 315, 345",319,0.313,110,1,1,1,2025-02-13,32.0,Weather Related,0.0,0.25,0.444,False
+591,321,Martin Grove Rd at John Garland Blvd,43.73208,-79.58927,4,"46, 96, 396, 996",940,0.106,996,1,1,1,2025-09-25,0.0,Weather Related,0.0,0.25,0.444,False
+592,187,Midland Ave at Park St,43.71199,-79.24868,4,"12, 20, 69, 316",343,0.292,20,1,1,1,2025-02-19,20.0,Weather Related,0.0,0.25,0.444,False
+593,652,Morningside Ave at Passmore Ave - Amazon Fulfillment Centre,43.83464,-79.24161,4,"53, 102, 902, 953",755,0.132,102,1,1,1,2026-02-18,0.0,Weather Related,0.0,0.25,0.444,False
+594,192,Morningside Ave at Sheppard Ave East,43.80189,-79.1996,4,"85, 116, 385, 985",662,0.151,85,1,1,0,2022-06-11,90.0,Diversion,1.0,0.25,0.444,False
+595,341,O'Connor Dr at Glenwood Cres West Side,43.70233,-79.31615,4,"8, 70, 91, 93",528,0.189,91,1,1,1,2025-12-09,0.0,Weather Related,0.0,0.25,0.444,False
+596,342,O'Connor Dr at St Clair Ave East,43.70535,-79.31301,4,"8, 70, 91, 93",750,0.133,91,1,1,0,2023-11-08,20.0,General Delay,0.0,0.25,0.444,False
+597,569,Progress Ave at Sheppard Ave East,43.79437,-79.23495,4,"85, 134, 385, 985",547,0.183,985,1,1,1,2025-02-25,12.0,Weather Related,0.0,0.25,0.444,False
+598,350,Rogers Rd at Kane Ave,43.6835,-79.4663,4,"41, 161, 168, 341",443,0.226,32,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.25,0.444,False
+599,593,Seasons Dr at Canoe Cres (West),43.82927,-79.22826,4,"53, 133, 939, 953",283,0.353,53,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.25,0.444,False
+600,395,Sheppard Ave East at Kingston Rd,43.79909,-79.1469,4,"85, 95, 385, 395",288,0.347,95,1,2,2,2026-01-15,18.0,Weather Related,0.0,0.25,0.444,False
+601,356,Sheppard Ave West at Oakdale Rd,43.73666,-79.52433,4,"84, 99, 119, 384",475,0.211,84,1,1,0,2021-11-28,0.0,Investigation,0.0,0.25,0.444,False
+602,653,Steeles Ave East at Morningside Ave,43.83822,-79.24387,4,"53, 102, 353, 953",451,0.222,960,1,1,1,2025-02-27,90.0,Weather Related,0.0,0.25,0.444,False
+603,432,Steeles Ave West at Hilda Ave,43.79604,-79.42924,4,"60, 97, 353, 960",604,0.166,960,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.25,0.444,False
+604,408,Victoria Park Ave at Consumers Rd,43.772,-79.32203,4,"24, 167, 324, 924",656,0.152,24,1,1,1,2025-02-06,0.0,Weather Related,0.0,0.25,0.444,False
+605,440,Victoria Park Ave at McNicoll Ave,43.80405,-79.33632,4,"24, 39, 42, 924",796,0.126,24,1,1,1,2026-01-15,10.0,Weather Related,0.0,0.25,0.444,False
+606,441,Victoria Park Ave at Meighen Ave,43.70536,-79.29442,4,"23, 24, 324, 404",760,0.132,12,1,1,1,2025-02-18,0.0,Weather Related,0.0,0.25,0.444,False
+607,464,Wilson Ave at Wendell Ave,43.71679,-79.52708,4,"96, 118, 165, 396",737,0.136,165,1,1,0,2024-01-12,10.0,Mechanical,0.0,0.25,0.444,False
+608,470,Wilson Ave at Yonge Blvd East Side,43.74129,-79.41498,4,"96, 97, 165, 396",685,0.146,97,1,1,1,2026-01-25,309.0,Weather Related,0.0,0.25,0.444,False
+609,618,Woodbine Station at Bus Bay 2,43.68645,-79.31238,4,"91, 92, 93, 300",461,0.217,92,1,1,0,2022-01-18,9.0,Operations,0.0,0.25,0.444,True
 610,635,Yonge St at Patricia Ave,43.7902,-79.41804,4,"53, 60, 97, 320",794,0.126,53,1,1,1,2026-01-15,0.0,Weather Related,0.0,0.25,0.444,False
-611,410,Victoria Park Ave at Sheppard Ave East North Side,43.77599,-79.32337,9,"24, 85, 167, 169, 324, 385, 904, 924, 985",1198,0.25,"24, 904",3,3,3,2025-12-26,0.0,Weather Related,0.0,0.333,0.426,False
+611,112,Don Mills Rd at Green Belt Dr North Side,43.72748,-79.34069,9,"25, 54, 162, 191, 325, 354, 403, 925, 954",1094,0.274,"25, 925",3,7,3,2025-11-09,144.0,Weather Related,0.286,0.333,0.426,False
 612,203,Sheppard West Station at Bus Bay 3,43.74948,-79.46236,9,"84, 104, 105, 106, 107, 108, 329, 384, 984",1573,0.191,"84, 105, 108",3,3,1,2025-01-28,34.0,Collision - Ttc,0.0,0.333,0.426,True
-613,112,Don Mills Rd at Green Belt Dr North Side,43.72748,-79.34069,9,"25, 54, 162, 191, 325, 354, 403, 925, 954",1094,0.274,"25, 925",3,7,3,2025-11-09,144.0,Weather Related,0.286,0.333,0.426,False
-614,514,Steeles Ave East at Midland Ave,43.82572,-79.29732,7,"43, 53, 57, 343, 353, 943, 953",1035,0.193,"53, 57",2,2,1,2026-01-21,35.0,General Delay,0.0,0.286,0.411,False
-615,250,Kipling Ave at Dixon Rd,43.69451,-79.55871,7,"45, 52, 145, 345, 352, 945, 952",801,0.25,"45, 52",2,2,2,2026-01-15,29.0,Weather Related,0.0,0.286,0.411,False
-616,451,Warden Ave at Sheppard Ave East,43.77896,-79.30796,7,"68, 85, 324, 385, 904, 968, 985",853,0.234,68,2,2,2,2026-02-10,24.0,Weather Related,0.0,0.286,0.411,False
-617,468,Wilson Ave at Murray Rd,43.72956,-79.47156,7,"96, 101, 118, 119, 120, 165, 396",936,0.214,"118, 119, 120, 165",2,7,0,2024-07-16,498.0,Diversion,0.857,0.286,0.411,False
+613,410,Victoria Park Ave at Sheppard Ave East North Side,43.77599,-79.32337,9,"24, 85, 167, 169, 324, 385, 904, 924, 985",1198,0.25,"24, 904",3,3,3,2025-12-26,0.0,Weather Related,0.0,0.333,0.426,False
+614,267,Airport Rd at Jetliner Rd East Side,43.68582,-79.60659,7,"52, 300, 334, 352, 900, 906, 952",670,0.299,900,2,2,2,2026-01-21,25.0,Weather Related,0.0,0.286,0.411,False
+615,116,Don Mills Rd at Wynford Dr,43.72301,-79.33958,7,"25, 54, 162, 191, 325, 354, 403",862,0.232,"25, 100",2,2,2,2025-04-02,0.0,Weather Related,0.0,0.286,0.411,False
+616,69,Eglinton Ave East at Gilder Dr,43.73573,-79.25307,7,"12, 21, 86, 116, 300, 334, 386",920,0.217,21,2,2,2,2026-01-15,42.0,Weather Related,0.0,0.286,0.411,False
+617,366,Ellesmere Rd at Victoria Park Ave,43.75808,-79.31485,7,"24, 95, 324, 395, 924, 995, 996",1059,0.189,"24, 996",2,2,2,2026-03-13,0.0,Weather Related,0.0,0.286,0.411,False
 618,172,Finch Ave West at Weston Rd,43.75206,-79.54246,7,"119, 165, 166, 336, 373, 384, 989",764,0.262,"36, 336",2,2,1,2025-04-03,157.0,Operations,0.0,0.286,0.411,False
-619,366,Ellesmere Rd at Victoria Park Ave,43.75808,-79.31485,7,"24, 95, 324, 395, 924, 995, 996",1059,0.189,"24, 996",2,2,2,2026-03-13,0.0,Weather Related,0.0,0.286,0.411,False
-620,69,Eglinton Ave East at Gilder Dr,43.73573,-79.25307,7,"12, 21, 86, 116, 300, 334, 386",920,0.217,21,2,2,2,2026-01-15,42.0,Weather Related,0.0,0.286,0.411,False
-621,267,Airport Rd at Jetliner Rd East Side,43.68582,-79.60659,7,"52, 300, 334, 352, 900, 906, 952",670,0.299,900,2,2,2,2026-01-21,25.0,Weather Related,0.0,0.286,0.411,False
-622,307,Leslie St at York Mills Rd,43.75284,-79.35999,7,"51, 95, 115, 122, 395, 995, 996",927,0.216,"95, 122",2,2,1,2026-02-10,7.0,Emergency Services,0.0,0.286,0.411,False
-623,116,Don Mills Rd at Wynford Dr,43.72301,-79.33958,7,"25, 54, 162, 191, 325, 354, 403",862,0.232,"25, 100",2,2,2,2025-04-02,0.0,Weather Related,0.0,0.286,0.411,False
-624,604,Morningside Ave at Finch Ave East,43.81971,-79.22123,7,"39, 53, 116, 133, 353, 939, 953",1619,0.124,"116, 133",2,4,2,2026-01-15,61.0,Weather Related,0.0,0.286,0.411,False
+619,250,Kipling Ave at Dixon Rd,43.69451,-79.55871,7,"45, 52, 145, 345, 352, 945, 952",801,0.25,"45, 52",2,2,2,2026-01-15,29.0,Weather Related,0.0,0.286,0.411,False
+620,307,Leslie St at York Mills Rd,43.75284,-79.35999,7,"51, 95, 115, 122, 395, 995, 996",927,0.216,"95, 122",2,2,1,2026-02-10,7.0,Emergency Services,0.0,0.286,0.411,False
+621,604,Morningside Ave at Finch Ave East,43.81971,-79.22123,7,"39, 53, 116, 133, 353, 939, 953",1619,0.124,"116, 133",2,4,2,2026-01-15,61.0,Weather Related,0.0,0.286,0.411,False
+622,514,Steeles Ave East at Midland Ave,43.82572,-79.29732,7,"43, 53, 57, 343, 353, 943, 953",1035,0.193,"53, 57",2,2,1,2026-01-21,35.0,General Delay,0.0,0.286,0.411,False
+623,451,Warden Ave at Sheppard Ave East,43.77896,-79.30796,7,"68, 85, 324, 385, 904, 968, 985",853,0.234,68,2,2,2,2026-02-10,24.0,Weather Related,0.0,0.286,0.411,False
+624,468,Wilson Ave at Murray Rd,43.72956,-79.47156,7,"96, 101, 118, 119, 120, 165, 396",936,0.214,"118, 119, 120, 165",2,7,0,2024-07-16,498.0,Diversion,0.857,0.286,0.411,False
 625,141,Eglinton Ave West at Black Creek Dr,43.68843,-79.48299,12,"27, 32, 34, 35, 71, 73, 89, 161, 164, 168, 171, 334",1694,0.236,"29, 32, 71",4,4,2,2026-01-25,92.0,Diversion,0.5,0.333,0.407,False
-626,642,Kingston Rd at Celeste Dr East Side - Guildwood GO Station,43.757,-79.19935,5,"12, 86, 386, 905, 986",738,0.136,86,1,1,0,2023-03-07,24.0,Mechanical,0.0,0.2,0.389,True
-627,664,Sheppard Ave West at John Drury Dr,43.74814,-79.48286,5,"84, 101, 106, 108, 384",699,0.143,101,1,1,0,2022-01-18,20.0,General Delay,0.0,0.2,0.389,False
-628,297,Lawrence Ave West at Benton Rd,43.71021,-79.47191,5,"52, 59, 352, 400, 952",731,0.137,59,1,2,0,2024-08-17,60.0,General Delay,0.0,0.2,0.389,False
-629,43,Broadview Ave at Cosburn Ave North Side,43.68876,-79.35505,5,"8, 25, 87, 322, 925",932,0.107,8,1,1,1,2026-01-27,0.0,Weather Related,0.0,0.2,0.389,False
-630,94,Wilson Ave at Faywood Blvd,43.73482,-79.44605,5,"96, 104, 160, 165, 396",802,0.125,96,1,1,1,2025-09-25,0.0,Weather Related,0.0,0.2,0.389,False
-631,445,Victoria Park Ave at Steeles Ave East,43.81552,-79.34121,5,"24, 53, 353, 924, 953",1337,0.075,53,1,1,0,2024-07-16,115.0,Diversion,1.0,0.2,0.389,False
-632,115,Don Mills Rd at St Dennis Dr - Ontario Science Centre,43.71655,-79.33731,5,"25, 72, 325, 403, 925",743,0.135,144,1,1,0,2020-02-06,20.0,General Delay,0.0,0.2,0.389,False
-633,543,Humberline Dr at Finch Ave West South Side,43.73427,-79.61808,5,"37, 96, 336, 906, 996",681,0.147,36,1,1,0,2023-11-08,8.0,Operations,0.0,0.2,0.389,False
-634,558,Steeles Ave East at Markham Rd West Side,43.83645,-79.25188,5,"53, 102, 353, 902, 953",944,0.106,102,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.2,0.389,False
-635,292,Lawrence Ave East at Underhill Dr,43.74092,-79.32449,5,"54, 91, 191, 354, 954",759,0.132,91,1,1,1,2025-02-16,25.0,Weather Related,0.0,0.2,0.389,False
-636,201,Warden Ave at Burn Hill Rd,43.7003,-79.27625,5,"16, 17, 68, 69, 135",426,0.235,135,1,1,0,2024-12-28,20.0,Mechanical,0.0,0.2,0.389,False
-637,420,Ellesmere Rd at Helicon Gate West Side,43.7786,-79.22259,5,"38, 95, 133, 395, 995",888,0.113,133,1,1,1,2026-02-21,18.0,Weather Related,0.0,0.2,0.389,False
-638,439,Victoria Park Ave at Finch Ave East,43.79311,-79.33141,5,"24, 39, 339, 924, 939",980,0.102,939,1,1,0,2018-11-06,17.0,Diversion,1.0,0.2,0.389,False
-639,265,Victoria Park Ave at Gerrard St East North Side,43.68717,-79.28685,5,"12, 117, 135, 324, 404",440,0.227,135,1,1,1,2025-02-13,20.0,Weather Related,0.0,0.2,0.389,False
-640,303,Lawrence Ave West at Royal York Rd  East Side,43.69616,-79.53238,5,"52, 73, 352, 373, 405",613,0.163,52,1,1,1,2025-02-13,20.0,Weather Related,0.0,0.2,0.389,False
-641,546,Scarborough Golf Club Rd at Lawrence Ave East North Side,43.76249,-79.21571,5,"54, 154, 354, 406, 954",610,0.164,154,1,1,1,2026-08-31,645.0,Weather Related,0.0,0.2,0.389,False
+626,43,Broadview Ave at Cosburn Ave North Side,43.68876,-79.35505,5,"8, 25, 87, 322, 925",932,0.107,8,1,1,1,2026-01-27,0.0,Weather Related,0.0,0.2,0.389,False
+627,115,Don Mills Rd at St Dennis Dr - Ontario Science Centre,43.71655,-79.33731,5,"25, 72, 325, 403, 925",743,0.135,144,1,1,0,2020-02-06,20.0,General Delay,0.0,0.2,0.389,False
+628,420,Ellesmere Rd at Helicon Gate West Side,43.7786,-79.22259,5,"38, 95, 133, 395, 995",888,0.113,133,1,1,1,2026-02-21,18.0,Weather Related,0.0,0.2,0.389,False
+629,543,Humberline Dr at Finch Ave West South Side,43.73427,-79.61808,5,"37, 96, 336, 906, 996",681,0.147,36,1,1,0,2023-11-08,8.0,Operations,0.0,0.2,0.389,False
+630,642,Kingston Rd at Celeste Dr East Side - Guildwood GO Station,43.757,-79.19935,5,"12, 86, 386, 905, 986",738,0.136,86,1,1,0,2023-03-07,24.0,Mechanical,0.0,0.2,0.389,True
+631,292,Lawrence Ave East at Underhill Dr,43.74092,-79.32449,5,"54, 91, 191, 354, 954",759,0.132,91,1,1,1,2025-02-16,25.0,Weather Related,0.0,0.2,0.389,False
+632,297,Lawrence Ave West at Benton Rd,43.71021,-79.47191,5,"52, 59, 352, 400, 952",731,0.137,59,1,2,0,2024-08-17,60.0,General Delay,0.0,0.2,0.389,False
+633,303,Lawrence Ave West at Royal York Rd  East Side,43.69616,-79.53238,5,"52, 73, 352, 373, 405",613,0.163,52,1,1,1,2025-02-13,20.0,Weather Related,0.0,0.2,0.389,False
+634,546,Scarborough Golf Club Rd at Lawrence Ave East North Side,43.76249,-79.21571,5,"54, 154, 354, 406, 954",610,0.164,154,1,1,1,2026-08-31,645.0,Weather Related,0.0,0.2,0.389,False
+635,664,Sheppard Ave West at John Drury Dr,43.74814,-79.48286,5,"84, 101, 106, 108, 384",699,0.143,101,1,1,0,2022-01-18,20.0,General Delay,0.0,0.2,0.389,False
+636,558,Steeles Ave East at Markham Rd West Side,43.83645,-79.25188,5,"53, 102, 353, 902, 953",944,0.106,102,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.2,0.389,False
+637,439,Victoria Park Ave at Finch Ave East,43.79311,-79.33141,5,"24, 39, 339, 924, 939",980,0.102,939,1,1,0,2018-11-06,17.0,Diversion,1.0,0.2,0.389,False
+638,265,Victoria Park Ave at Gerrard St East North Side,43.68717,-79.28685,5,"12, 117, 135, 324, 404",440,0.227,135,1,1,1,2025-02-13,20.0,Weather Related,0.0,0.2,0.389,False
+639,445,Victoria Park Ave at Steeles Ave East,43.81552,-79.34121,5,"24, 53, 353, 924, 953",1337,0.075,53,1,1,0,2024-07-16,115.0,Diversion,1.0,0.2,0.389,False
+640,201,Warden Ave at Burn Hill Rd,43.7003,-79.27625,5,"16, 17, 68, 69, 135",426,0.235,135,1,1,0,2024-12-28,20.0,Mechanical,0.0,0.2,0.389,False
+641,94,Wilson Ave at Faywood Blvd,43.73482,-79.44605,5,"96, 104, 160, 165, 396",802,0.125,96,1,1,1,2025-09-25,0.0,Weather Related,0.0,0.2,0.389,False
 642,632,Don Mills Rd at Eglinton Ave East,43.72047,-79.33889,13,"25, 34, 54, 72, 100, 162, 191, 325, 334, 354, 403, 925, 954",2170,0.184,"25, 925",4,6,5,2026-02-18,8.0,Weather Related,0.0,0.308,0.382,False
-643,182,Lawrence Ave West at Jane St,43.70288,-79.50411,8,"35, 52, 79, 158, 335, 352, 935, 952",1411,0.142,952,2,2,2,2026-01-15,0.0,Weather Related,0.0,0.25,0.374,False
+643,113,Don Mills Rd at Lawrence Ave East,43.73714,-79.34355,8,"25, 54, 191, 325, 354, 403, 925, 954",1021,0.196,"25, 54",2,3,3,2026-01-15,16.0,Weather Related,0.0,0.25,0.374,False
 644,84,Ellesmere Rd at Neilson Rd - Scarborough Heatlh Network Cent,43.78264,-79.20502,8,"38, 95, 133, 154, 334, 395, 938, 995",1120,0.179,"95, 154",2,2,1,2026-01-21,0.0,Emergency Services,0.0,0.25,0.374,False
-645,113,Don Mills Rd at Lawrence Ave East,43.73714,-79.34355,8,"25, 54, 191, 325, 354, 403, 925, 954",1021,0.196,"25, 54",2,3,3,2026-01-15,16.0,Weather Related,0.0,0.25,0.374,False
+645,182,Lawrence Ave West at Jane St,43.70288,-79.50411,8,"35, 52, 79, 158, 335, 352, 935, 952",1411,0.142,952,2,2,2,2026-01-15,0.0,Weather Related,0.0,0.25,0.374,False
 646,462,Wilson Ave at Apex Lane,43.72866,-79.47614,8,"96, 101, 118, 119, 120, 165, 396, 996",1479,0.135,"165, 996",2,2,2,2026-09-02,20.0,Weather Related,0.0,0.25,0.374,False
-647,418,Ellesmere Rd at Bellamy Rd North,43.7744,-79.24162,6,"9, 38, 95, 133, 395, 995",1011,0.099,9,1,1,0,2018-04-16,15.0,Diversion,1.0,0.167,0.346,False
+647,29,Bellamy Rd North at Eglinton Ave East  - Eglinton GO Station,43.74039,-79.23229,6,"9, 86, 116, 334, 386, 905",971,0.103,86,1,1,1,2026-01-15,24.0,Weather Related,0.0,0.167,0.346,True
 648,45,Burnhamthorpe Rd at Kipling Ave,43.65096,-79.53952,6,"45, 46, 50, 145, 345, 945",732,0.137,50,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.167,0.346,False
-649,668,Pharmacy Ave at Sheppard Ave East,43.77768,-79.32013,6,"85, 167, 324, 385, 904, 985",647,0.155,904,1,1,1,2026-02-18,12.0,Weather Related,0.0,0.167,0.346,False
-650,29,Bellamy Rd North at Eglinton Ave East  - Eglinton GO Station,43.74039,-79.23229,6,"9, 86, 116, 334, 386, 905",971,0.103,86,1,1,1,2026-01-15,24.0,Weather Related,0.0,0.167,0.346,True
-651,463,Wilson Ave at Clayson Rd West Side,43.71783,-79.52297,6,"96, 118, 119, 165, 396, 996",918,0.109,96,1,1,0,2024-08-17,268.0,Diversion,1.0,0.167,0.346,False
-652,254,Kipling Ave at Westhumber Blvd,43.7281,-79.57483,6,"45, 96, 345, 396, 945, 996",772,0.13,45,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.167,0.346,False
-653,86,Peter Kaiser Gate at Steeles Ave West,43.7741,-79.52684,6,"35, 60, 84, 166, 353, 960",527,0.19,960,1,1,0,2024-01-02,15.0,Diversion,1.0,0.167,0.346,False
-654,190,Morningside Ave at Lawrence Ave East South Side,43.7684,-79.18621,6,"54, 86, 116, 334, 354, 954",750,0.133,954,1,1,1,2025-02-19,0.0,Weather Related,0.0,0.167,0.346,False
-655,576,Oak St at Weston Rd East Side,43.708,-79.53318,6,"59, 73, 89, 158, 373, 989",816,0.123,89,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.167,0.346,False
-656,456,Weston Rd at Bradstock Rd,43.73903,-79.53918,6,"84, 165, 373, 384, 984, 989",1142,0.088,984,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.167,0.346,False
-657,196,Sheppard Ave West at Bakersfield St Westside - Downsview Par,43.75432,-79.48059,6,"84, 101, 106, 108, 384, 984",977,0.102,106,1,1,1,2026-09-03,277.0,Weather Related,0.0,0.167,0.346,False
-658,253,Kipling Ave at Rathburn Rd,43.65984,-79.54336,6,"45, 46, 48, 145, 345, 945",750,0.133,945,1,1,1,2025-12-23,8.0,Weather Related,0.0,0.167,0.346,False
+649,418,Ellesmere Rd at Bellamy Rd North,43.7744,-79.24162,6,"9, 38, 95, 133, 395, 995",1011,0.099,9,1,1,0,2018-04-16,15.0,Diversion,1.0,0.167,0.346,False
+650,253,Kipling Ave at Rathburn Rd,43.65984,-79.54336,6,"45, 46, 48, 145, 345, 945",750,0.133,945,1,1,1,2025-12-23,8.0,Weather Related,0.0,0.167,0.346,False
+651,254,Kipling Ave at Westhumber Blvd,43.7281,-79.57483,6,"45, 96, 345, 396, 945, 996",772,0.13,45,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.167,0.346,False
+652,190,Morningside Ave at Lawrence Ave East South Side,43.7684,-79.18621,6,"54, 86, 116, 334, 354, 954",750,0.133,954,1,1,1,2025-02-19,0.0,Weather Related,0.0,0.167,0.346,False
+653,576,Oak St at Weston Rd East Side,43.708,-79.53318,6,"59, 73, 89, 158, 373, 989",816,0.123,89,1,1,1,2026-01-25,0.0,Weather Related,0.0,0.167,0.346,False
+654,86,Peter Kaiser Gate at Steeles Ave West,43.7741,-79.52684,6,"35, 60, 84, 166, 353, 960",527,0.19,960,1,1,0,2024-01-02,15.0,Diversion,1.0,0.167,0.346,False
+655,668,Pharmacy Ave at Sheppard Ave East,43.77768,-79.32013,6,"85, 167, 324, 385, 904, 985",647,0.155,904,1,1,1,2026-02-18,12.0,Weather Related,0.0,0.167,0.346,False
+656,196,Sheppard Ave West at Bakersfield St Westside - Downsview Par,43.75432,-79.48059,6,"84, 101, 106, 108, 384, 984",977,0.102,106,1,1,1,2026-09-03,277.0,Weather Related,0.0,0.167,0.346,False
+657,456,Weston Rd at Bradstock Rd,43.73903,-79.53918,6,"84, 165, 373, 384, 984, 989",1142,0.088,984,1,1,1,2026-01-16,0.0,Weather Related,0.0,0.167,0.346,False
+658,463,Wilson Ave at Clayson Rd West Side,43.71783,-79.52297,6,"96, 118, 119, 165, 396, 996",918,0.109,96,1,1,0,2024-08-17,268.0,Diversion,1.0,0.167,0.346,False
 659,189,Morningside Ave at Kingston Rd,43.77064,-79.18696,9,"12, 54, 86, 116, 334, 354, 386, 905, 986",1176,0.17,"86, 116",2,2,1,2025-02-18,210.0,Diversion,0.5,0.222,0.343,False
 660,355,Sheppard Ave West at Keele St,43.7448,-79.48624,9,"41, 84, 101, 106, 108, 341, 384, 941, 984",1109,0.18,"64, 84, 101",2,3,3,2026-01-16,30.0,Weather Related,0.0,0.222,0.343,False
 661,506,Bushby Dr at McCowan Rd - McCowan Rt Station,43.77514,-79.25178,13,"9, 16, 38, 129, 130, 131, 132, 133, 134, 169, 316, 406, 903",1287,0.233,"9, 134, 600, 903",3,5,5,2026-09-02,55.0,Weather Related,0.0,0.231,0.319,True
 662,674,Lawrence East,43.74951,-79.26998,10,"38, 54, 129, 131, 133, 154, 903, 938, 943, 954",1721,0.116,"54, 109",2,2,0,2022-01-19,366.0,Mechanical,0.0,0.2,0.316,False
-663,648,Weston Rd at Lawrence Ave West,43.70011,-79.51637,7,"52, 79, 89, 158, 352, 952, 989",1676,0.06,52,1,1,0,2024-06-27,23.0,Diversion,1.0,0.143,0.311,False
+663,582,Avon Loop at Weston Rd,43.68136,-79.47684,7,"41, 89, 161, 168, 341, 941, 989",1047,0.096,168,1,1,0,2022-01-19,0.0,Emergency Services,0.0,0.143,0.311,False
 664,274,Dixon Rd at Islington Ave East Side,43.69715,-79.54619,7,"37, 52, 337, 352, 405, 937, 952",683,0.146,37,1,1,1,2026-01-15,20.0,Weather Related,0.0,0.143,0.311,False
 665,675,Ellesmere,43.76667,-79.2765,7,"38, 129, 131, 133, 903, 938, 943",1149,0.087,903,1,1,1,2025-12-23,15.0,Weather Related,0.0,0.143,0.311,False
 666,487,Keele St at Lawrence Ave West,43.70881,-79.47825,7,"41, 52, 341, 352, 400, 941, 952",942,0.106,52,1,1,0,2022-01-19,20.0,Operations,0.0,0.143,0.311,False
-667,371,Kingston Rd at Cromwell Rd West Side,43.74956,-79.20614,7,"12, 86, 116, 334, 386, 406, 905",1092,0.092,116,1,1,0,2023-03-10,108.0,Diversion,1.0,0.143,0.311,False
-668,426,Military Trail at University of Toronto Scarborough,43.78593,-79.18677,7,"38, 95, 154, 395, 905, 938, 995",921,0.109,938,1,1,1,2025-12-29,0.0,Weather Related,0.0,0.143,0.311,False
-669,240,Kennedy Rd at Sheppard Ave East,43.78326,-79.28831,7,"43, 85, 343, 385, 904, 943, 985",892,0.112,43,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.143,0.311,False
-670,582,Avon Loop at Weston Rd,43.68136,-79.47684,7,"41, 89, 161, 168, 341, 941, 989",1047,0.096,168,1,1,0,2022-01-19,0.0,Emergency Services,0.0,0.143,0.311,False
+667,240,Kennedy Rd at Sheppard Ave East,43.78326,-79.28831,7,"43, 85, 343, 385, 904, 943, 985",892,0.112,43,1,1,1,2025-04-02,0.0,Weather Related,0.0,0.143,0.311,False
+668,371,Kingston Rd at Cromwell Rd West Side,43.74956,-79.20614,7,"12, 86, 116, 334, 386, 406, 905",1092,0.092,116,1,1,0,2023-03-10,108.0,Diversion,1.0,0.143,0.311,False
+669,426,Military Trail at University of Toronto Scarborough,43.78593,-79.18677,7,"38, 95, 154, 395, 905, 938, 995",921,0.109,938,1,1,1,2025-12-29,0.0,Weather Related,0.0,0.143,0.311,False
+670,648,Weston Rd at Lawrence Ave West,43.70011,-79.51637,7,"52, 79, 89, 158, 352, 952, 989",1676,0.06,52,1,1,0,2024-06-27,23.0,Diversion,1.0,0.143,0.311,False
 671,372,Kingston Rd at Lawrence Ave East,43.76732,-79.18987,8,"12, 54, 86, 354, 386, 905, 954, 986",1206,0.083,54,1,1,1,2025-12-26,20.0,Weather Related,0.0,0.125,0.283,False
-672,515,Steeles Ave West at Kipling Ave,43.75958,-79.58989,8,"45, 60, 337, 345, 353, 373, 945, 960",684,0.146,945,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.125,0.283,False
-673,469,Wilson Ave at Northgate Dr,43.73026,-79.46817,8,"96, 101, 118, 119, 120, 165, 184, 396",980,0.102,96,1,1,0,2023-11-07,10.0,Security,0.0,0.125,0.283,False
-674,78,Maniza Rd at Regent Rd,43.73148,-79.46275,8,"96, 101, 118, 119, 120, 165, 184, 396",514,0.195,165,1,1,0,2023-04-26,10.0,Diversion,1.0,0.125,0.283,False
+672,78,Maniza Rd at Regent Rd,43.73148,-79.46275,8,"96, 101, 118, 119, 120, 165, 184, 396",514,0.195,165,1,1,0,2023-04-26,10.0,Diversion,1.0,0.125,0.283,False
+673,515,Steeles Ave West at Kipling Ave,43.75958,-79.58989,8,"45, 60, 337, 345, 353, 373, 945, 960",684,0.146,945,1,1,1,2025-02-27,0.0,Weather Related,0.0,0.125,0.283,False
+674,469,Wilson Ave at Northgate Dr,43.73026,-79.46817,8,"96, 101, 118, 119, 120, 165, 184, 396",980,0.102,96,1,1,0,2023-11-07,10.0,Security,0.0,0.125,0.283,False
 675,646,Dundas St West at Kipling Ave,43.6404,-79.53492,9,"40, 44, 45, 46, 112, 145, 149, 300, 345",725,0.138,68,1,1,0,2022-12-16,0.0,Mechanical,0.0,0.111,0.259,False
 676,264,Victoria Park Ave at Danforth Ave,43.69122,-79.28836,9,"12, 20, 24, 67, 113, 117, 300, 324, 404",815,0.123,73,1,1,1,2025-02-13,8.0,Weather Related,0.0,0.111,0.259,False
 677,92,Triton Rd at Brimley Rd,43.77366,-79.26153,10,"21, 38, 43, 129, 131, 133, 903, 904, 938, 996",1820,0.055,"38, 904",1,2,2,2026-01-16,0.0,Weather Related,0.0,0.1,0.239,False

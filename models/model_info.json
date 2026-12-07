@@ -1,0 +1,36 @@
+{
+  "features": [
+    "rainfall_6H",
+    "rainfall_24H",
+    "rainfall_72H",
+    "max_gauge_3H",
+    "TEMP",
+    "DEW_POINT_TEMP",
+    "freezing_precip",
+    "hour_sin",
+    "hour_cos",
+    "era_2025",
+    "snow_on_ground",
+    "snow_yesterday",
+    "icing_6H"
+  ],
+  "thresholds": {
+    "rider": 0.5,
+    "ttc_staff": 0.7
+  },
+  "daily_calibration": {
+    "intercept": -2.284763482839794,
+    "slope": 1.2378412914929124,
+    "formula": "chance = 1 / (1 + exp(-(intercept + slope * logit(highest hourly risk of the day))))"
+  },
+  "hourly_calibration": {
+    "intercept": -3.2083500897461787,
+    "slope": 1.0806825905117516
+  },
+  "trained_on": "hours before 2025-07-01",
+  "sklearn_version": "1.9.0",
+  "test_scores": {
+    "hourly_roc_auc": 0.956,
+    "daily_roc_auc": 0.965
+  }
+}

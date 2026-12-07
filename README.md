@@ -22,7 +22,6 @@ Predicting when weather will delay TTC buses, and which stops need infrastructur
 - [Methodology](#methodology)
 - [Using the saved model](#using-the-saved-model)
 - [Limitations](#limitations)
-- [Future work](#future-work)
 - [References](#references)
 
 ---
@@ -235,16 +234,6 @@ chance_today = 1 / (1 + np.exp(-(c["intercept"] + c["slope"] * np.log(p / (1 - p
 - Results use the weather that actually happened; on forecasts the model will do somewhat worse.
 - Location within a storm is only partly predictable, and delay length could not be predicted.
 - The stop ranking compares older delays with today's (Nov–Dec 2026) schedule.
-
----
-
-## Future work
-- Refit the calibration on a full winter as more TTC-coded seasons become available.
-- Add local, gauge-level rain intensity for summer storms, and road condition and snow-clearing data.
-- Test the model on historical forecasts instead of observed weather.
-- Site checks of the top stop locations (grade, drainage, plowing).
-- Use all 53 rain gauges now that the City publishes locations for 10 more.
-- Extend to streetcars and the subway, and to climate projections.
 
 ---
 

@@ -1,7 +1,7 @@
 # Weather-Related Public Transit Delay Predictor
 
 Predicting when weather will delay TTC buses, and which stops need infrastructure fixes first.
-**Team Loon**, CME538 (University of Toronto): Dana Bou Saab, Connie Zhang, Michelle DeLoyde, Nikita Chiduku.
+**Team Loon**, CME538: Dana Bou Saab, Connie Zhang, Michelle DeLoyde, Nikita Chiduku.
 
 The final report and presentation are in [`deliverables/final-report/`](deliverables/final-report/).
 

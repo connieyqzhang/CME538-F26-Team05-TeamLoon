@@ -114,6 +114,7 @@ deliverables/
   deliverable-1/                   proposal and architecture diagram
   deliverable-2/                   progress report, figures, individual contributions
   final-report/                    final-report.pdf, presentation.pdf, workflow.png
+    figures/                       report and slide charts, saved by Delay Modelling v2 and Weather Delay Insights
 ```
 
 ### Data files
@@ -202,7 +203,7 @@ All four notebooks were rerun from top to bottom on 6 December 2026. Steps 1 and
   Weekday, month, season, yesterday's rain and the 1 and 3 hour rain totals were removed because they did not change the cross-validation score; the freezing rain flag was added because it raised it (0.887 to 0.890).
 - **Evaluation:** ROC-AUC, PR-AUC, daily alerts caught and real; baselines (never alert, two weather rules); bootstrap confidence intervals; error analysis of missed days and false alarms.
 - **Thresholds:** rider 0.5 and TTC staff 0.7, set in advance. As a check, thresholds were chosen on July–December 2025 and scored on January–September 2026: the rider choice (0.55) performed the same as 0.5.
-- **Risk levels instead of a percentage:** a logistic (Platt) calibration fitted on July–December 2025 was tested for turning the risk into a chance of a delay. It ran too low on 2026 days (days given about 18% had a delay 39% of the time), because validation had 8% delay days and 2026 had 17%. The ranking is reliable, so results are shown as Low (below 0.5), Medium (0.5 to 0.7) and High (0.7 or more).
+- **Risk levels instead of a percentage:** the risk score ranks hours and days well, but class weights and the 2025 label change mean it is not a percentage chance of a delay. Results are therefore shown as Low (below 0.5), Medium (0.5 to 0.7) and High (0.7 or more).
 
 ### Where model (location within a storm)
 500 m cells (2,558) on each storm day, ranked within the day by past delays nearby, bus stops, local rain compared with the city and gauge distance. Compared with ranking by past delays and by bus stops.

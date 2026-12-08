@@ -2,11 +2,6 @@
 
 Predicting when weather will delay TTC buses, and which stops need infrastructure fixes first. **Team Loon**, CME538 (University of Toronto): Dana Bou Saab, Connie Zhang, Michelle DeLoyde, Nikita Chiduku.
 
-<div align="center">
-
-  *Click the image to explore an interactive precipitation map for September 25, 2025*
-</div>
-
 ---
 
 ## Contents

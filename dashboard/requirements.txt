@@ -1,0 +1,11 @@
+streamlit>=1.40
+altair
+pydeck
+pandas
+numpy
+requests
+joblib
+openpyxl
+protobuf
+gtfs-realtime-bindings
+scikit-learn==1.9.0   # must match the version the model was saved with (see models/model_info.json)

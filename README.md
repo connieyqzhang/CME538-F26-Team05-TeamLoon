@@ -245,7 +245,7 @@ deliverables/
   deliverable-1/                   proposal and architecture diagram
   deliverable-2/                   progress report, figures, individual contributions
   final-report/                    final-report.pdf, presentation.pdf
-    figures/                       workflow diagram, report and slide charts
+    supporting-files/                       workflow diagram, report and slide charts
 ```
 
 ### Data files

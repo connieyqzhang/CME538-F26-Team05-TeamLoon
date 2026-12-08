@@ -271,7 +271,7 @@ deliverables/
 ---
 
 ## 12. Methodology
-![Workflow](deliverables/final-report/figures/workflow.png)
+![Workflow](deliverables/final-report/supporting-files/workflow.png)
 
 ### Data preparation
 - **Bus delays:** yearly files use different column names; all are mapped to the TTC's 2025 names. From 2025 only code MFWEA (weather) is kept; before 2025, delays are matched to @TTCnotices posts that mention weather on the same route within a time window. Delays against an entire route are dropped.
